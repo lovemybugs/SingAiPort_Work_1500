@@ -1,0 +1,19 @@
+[
+  {
+    "file": "02_环评文件受理公示_2019年9月12日.html",
+    "text_equal_ignoring_whitespace": true,
+    "body_characters": 440,
+    "images": 0,
+    "links": [
+      "https://www.mee.gov.cn/ywgz/hjyxpj/jsxmhjyxpj/xmslqk/201909/W020190912592383588785.pdf",
+      "01_新疆奎屯河引水工程环境影响报告书_2019年8月.pdf"
+    ]
+  },
+  {
+    "file": "03_奎屯河引水工程环评批复_环审2019年165号.html",
+    "text_equal_ignoring_whitespace": true,
+    "body_characters": 3776,
+    "images": 0,
+    "links": []
+  }
+]

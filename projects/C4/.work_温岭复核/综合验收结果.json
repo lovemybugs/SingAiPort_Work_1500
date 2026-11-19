@@ -1,0 +1,140 @@
+{
+  "checks_passed": true,
+  "score": 100,
+  "rubrics": 23,
+  "input_files": 9,
+  "single_table": true,
+  "sludge_remainder_t_y": "416.66666666666666666666667",
+  "thermal": [
+    {
+      "sludge_t_d": "35",
+      "minimum_industrial_t_d": "39.22333524994257777858904094",
+      "maximum_domestic_t_d": "625.7766647500574222214109591"
+    },
+    {
+      "sludge_t_d": "62.5",
+      "minimum_industrial_t_d": "132.7999468115582692308667383",
+      "maximum_domestic_t_d": "504.7000531884417307691332617"
+    }
+  ],
+  "maximum_domestic_t_d": "1130.476717938499152990544221",
+  "emissions": {
+    "NOx": {
+      "single": "100.8",
+      "retired_four": "23.644",
+      "phase1": "208.32",
+      "phase3": "100.8",
+      "both": "201.60",
+      "reported_first": "231.964",
+      "reported_both": "225.244"
+    },
+    "SO2": {
+      "single": "40.32",
+      "retired_four": "16.551",
+      "phase1": "141.12",
+      "phase3": "40.32",
+      "both": "80.64",
+      "reported_first": "157.671",
+      "reported_both": "97.191"
+    },
+    "烟尘": {
+      "single": "13.44",
+      "retired_four": "2.364",
+      "phase1": "26.88",
+      "phase3": "13.44",
+      "both": "26.88",
+      "reported_first": "29.244",
+      "reported_both": "29.244"
+    }
+  },
+  "pdf": [
+    {
+      "file": "01_一期提标改造环评报批稿_2026年8月.pdf",
+      "pages": 465,
+      "sha256": "4a8dd531b42fc83efe1489b253669e5142559a73d0d99870ffb247c410dfacbc",
+      "all_pages_parse": true
+    },
+    {
+      "file": "02_三号炉掺烧项目环评_送审稿7.9.pdf",
+      "pages": 432,
+      "sha256": "1338d935a2b75fa30c6336fd3104e1173d296420775f14e17d2ba46893050dcf",
+      "all_pages_parse": true
+    },
+    {
+      "file": "03_浙江省协同处置一般工业固体废物名录_第一批.pdf",
+      "pages": 6,
+      "sha256": "c8c674cb655bc173026e5bb0bc321f77b8dabc0cba5dc09a4113960a8d1ffd77",
+      "all_pages_parse": true
+    },
+    {
+      "file": "04_浙江省垃圾焚烧厂超低排放改造实施方案_正式稿.pdf",
+      "pages": 18,
+      "sha256": "7898cdfe16070f29b024597da47b55a4827e1cba4bdbae89c7754318eb332721",
+      "all_pages_parse": true
+    },
+    {
+      "file": "05_浙江省垃圾焚烧厂超低排放评估监测技术指南.pdf",
+      "pages": 26,
+      "sha256": "e1e951d53560f4054b528906723faf4f1e13f716721ec958e543fc47aa049e70",
+      "all_pages_parse": true
+    },
+    {
+      "file": "06_生活垃圾焚烧污染控制标准_GB18485_2014.pdf",
+      "pages": 13,
+      "sha256": "f7a8f14433748001b9992fabf5cfb39c165b9fe87cf18f6f2f258d44bf8a670d",
+      "all_pages_parse": true
+    },
+    {
+      "file": "07_生活垃圾焚烧污染控制标准_2019年修改单.pdf",
+      "pages": 5,
+      "sha256": "3da731255a2366a0ca10c405f1b0d4a0c70e0abb9be0b2eaf37c43cf63e1c3ce",
+      "all_pages_parse": true
+    }
+  ],
+  "browser": [
+    {
+      "file": "08_一期提标改造第三次公示_2026年8月27日.html",
+      "viewport": 1280,
+      "offline": true,
+      "width": 1280,
+      "scrollWidth": 1280,
+      "title": "温岭绿能新能源有限公司温岭市东部垃圾焚烧发电一期工程提标改造项目生态环境影响评价公众参与公示（第三次）",
+      "paragraphs": 9,
+      "hasScript": false,
+      "externalResources": []
+    },
+    {
+      "file": "08_一期提标改造第三次公示_2026年8月27日.html",
+      "viewport": 390,
+      "offline": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "title": "温岭绿能新能源有限公司温岭市东部垃圾焚烧发电一期工程提标改造项目生态环境影响评价公众参与公示（第三次）",
+      "paragraphs": 9,
+      "hasScript": false,
+      "externalResources": []
+    },
+    {
+      "file": "09_三号炉掺烧项目公示_2026年8月3日.html",
+      "viewport": 1280,
+      "offline": true,
+      "width": 1280,
+      "scrollWidth": 1280,
+      "title": "温岭市东部生活垃圾焚烧发电厂掺烧处置污泥和一般工业固废项目环境影响评价信息公开",
+      "paragraphs": 10,
+      "hasScript": false,
+      "externalResources": []
+    },
+    {
+      "file": "09_三号炉掺烧项目公示_2026年8月3日.html",
+      "viewport": 390,
+      "offline": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "title": "温岭市东部生活垃圾焚烧发电厂掺烧处置污泥和一般工业固废项目环境影响评价信息公开",
+      "paragraphs": 10,
+      "hasScript": false,
+      "externalResources": []
+    }
+  ]
+}

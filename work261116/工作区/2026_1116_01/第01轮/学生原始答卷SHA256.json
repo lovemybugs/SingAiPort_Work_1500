@@ -1,0 +1,946 @@
+[
+  {
+    "file": "答卷/审查意见.docx",
+    "SHA256": "8dab0501d168564483b84229bab1eccb13b140becb796a9b9bde83fb2eca55a2"
+  },
+  {
+    "file": "答卷/复核工作簿.xlsx",
+    "SHA256": "7e90b37f7d3b05c3f736de1c9d265994054b69a15cf43d34b1350051a5c6bcd9"
+  },
+  {
+    "file": "答卷/核读/2024四季度经营公告.txt",
+    "SHA256": "514e2cfaf134e10500d6c4ea30f68804c3338d86b700b1cd34fdb1bb0d4313b8"
+  },
+  {
+    "file": "答卷/核读/生成答卷.py",
+    "SHA256": "ce7263a93008eb6d6563060aed40ef94d772bb2719b8b142bdefab1123b21897"
+  },
+  {
+    "file": "答卷/核读/2024年度报告.txt",
+    "SHA256": "ad37467a011d94898cd05847be27a3d3fa395894de830a06ee1a07e2606d9b2b"
+  },
+  {
+    "file": "答卷/核读/2025更新招募说明书.txt",
+    "SHA256": "82e0ea81c0194ad21d5d7c9c132835ad4c47525d81b57f36a84ea6b2efeba682"
+  },
+  {
+    "file": "答卷/核读/2023年度资产评估报告.txt",
+    "SHA256": "cf42da1b4af44a53b6dfaa967b77100f9e78e7c37f8faa1e19cb4ee9f65b0f93"
+  },
+  {
+    "file": "答卷/核读/2024年度资产评估报告.txt",
+    "SHA256": "308c1cf897a05c3584d7186e30bb80ba686ce171f54cb380b20fab93799f7341"
+  },
+  {
+    "file": "答卷/核读/2024年度资产评估报告_ocr.txt",
+    "SHA256": "f1b636a5b5c5002d579ae80209e3af720a23c7c5d3c194aadfda2946ccc3b68b"
+  },
+  {
+    "file": "答卷/核读/2025资本性支出临时调用公告.txt",
+    "SHA256": "a8b2f8eed78cc3049afc883928b989a9fb42bf52035fde446d76b7797ffba8bf"
+  },
+  {
+    "file": "答卷/核读/2025资本性支出补足进展公告.txt",
+    "SHA256": "0e63bec668e4fcc78d17516d68acab25be2363db0f1adff9951aa7401791383b"
+  },
+  {
+    "file": "答卷/核读/2025中期报告.txt",
+    "SHA256": "ed9d915442034a3f80dd8dbec4e935de8703f7c288645fbdfaa445a073808cb0"
+  },
+  {
+    "file": "答卷/核读/preview/审查意见.pdf",
+    "SHA256": "ab9dcfa1f1fe37b0b165001d68c2e7d6f2b6ec45510c82d11c75029ab17f7b70"
+  },
+  {
+    "file": "答卷/核读/lo_recalc/复核工作簿.xlsx",
+    "SHA256": "d16579af1915215e7a6d30b3066858fd4cc84cfc5949fc45b982e60b8045401f"
+  },
+  {
+    "file": "答卷/核读/lo_recalc2/复核工作簿.xlsx",
+    "SHA256": "89c505b879583e311c207004311f18f97267c4379a806c6af1ab45c33a8f3283"
+  },
+  {
+    "file": "答卷/核读/lo_recalc3/复核工作簿.xlsx",
+    "SHA256": "59d2f9ac286d9c8f6d7d44d4d4fa44c5f12f5555b3a3eb5af58aaeca5bcf8ad2"
+  },
+  {
+    "file": "答卷/核读/preview4/审查意见.txt",
+    "SHA256": "e9e7739f8b948a6d183ba3b953717f5a79279cec7de9ff0d1206827cf0be674a"
+  },
+  {
+    "file": "答卷/核读/preview4/审查意见.pdf",
+    "SHA256": "70da14f12cd24baf524ecffe33ac1f2dfd36436a44b332bebeff712bd6d1b2ec"
+  },
+  {
+    "file": "答卷/核读/lo_recalc4/复核工作簿.xlsx",
+    "SHA256": "7e90b37f7d3b05c3f736de1c9d265994054b69a15cf43d34b1350051a5c6bcd9"
+  },
+  {
+    "file": "答卷/核读/preview2/page-2.png",
+    "SHA256": "8ef5cdd9a85d4054b3b76078abad6f46e32693d504a25a9e87decd65db2ce6b8"
+  },
+  {
+    "file": "答卷/核读/preview2/page-1.png",
+    "SHA256": "9e2617d49d3cb3e73d9dc6208afa2e044c84c4a8c093103e4222553f2b0289d9"
+  },
+  {
+    "file": "答卷/核读/preview2/page-3.png",
+    "SHA256": "6a62aec6010473d488c574265822afcce9a028101be538be20e0c81118e61b93"
+  },
+  {
+    "file": "答卷/核读/preview2/page-4.png",
+    "SHA256": "ddbb236de1d1fbde9b57b74ab9e945b1d40fffcbc899fbfd4977c5dfea93dd11"
+  },
+  {
+    "file": "答卷/核读/preview2/审查意见.pdf",
+    "SHA256": "be471f31fd98ccab75ddba6a3d8e9e1eddd5a7f96b7b18ecd60efef556073799"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-24.txt",
+    "SHA256": "ccd5ad719280b95d75378fe871c8cb89f818de5f5f49c1919fb67e4c744072e9"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-18.txt",
+    "SHA256": "8d8aadb9bd704c15f2e11a1f4323629d5851f2a2cd94d81efddde3750d357d3c"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-07.png",
+    "SHA256": "d8e6f7366adde4a5e7f276c0c6c1d86b2c9d9aab5f72e824fb51ee67acdb39a8"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-26.png",
+    "SHA256": "da8d18c8b20e62e81d84cbc6d42e03d87468bab654e224a77c0ccf8ae717317e"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-07.txt",
+    "SHA256": "8665105fbc0bc850e03ff07e403d0b6d396a9913124cc10e512a378a56a5e940"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-19.png",
+    "SHA256": "8af2f48f4dd997d7674507aa73f1a3b2a50cdde5a4453faf024b99bc6dca9396"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-20.png",
+    "SHA256": "d71c68bea986711ad3c706de9813386f4a93f6f22361bbd2a7892e7c7d3cb6a5"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-17.txt",
+    "SHA256": "8190a49068d98f4c73feb47f2d629bcf8e244ab1ce110433f0686ff1db67c06e"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-27.png",
+    "SHA256": "34cd52b575a9fa60f4759e634ca28f17e9ecdb9bd4e697d5b6eb444ea08870d1"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-20.txt",
+    "SHA256": "a62b93804285585a7319b798f8a49764a993b39a27f4ecdfaf6020a255b336fa"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-25.png",
+    "SHA256": "52c942f1d3e6192e717999bfb38c75bca7c8decaef292d8bcbd1eff4d3e46497"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-09.txt",
+    "SHA256": "d2db54f71c8b90c9f310c4047fa57311b33a1b45c77a4f974156fa217467cab1"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-18.png",
+    "SHA256": "3edcdcb35ed535f4d41888995b2b6729936de4462a84a306463060ead6ddc075"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-08.png",
+    "SHA256": "632855c13581887778a57f0a5b703289f5181f7ca970d6a4fc6603212daabdf0"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-28.png",
+    "SHA256": "0f76c19fd7eb2f0fb1f48f4333337e6ad5af3f63285426ea28e2fb14379d70eb"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-16.png",
+    "SHA256": "61d4af1ced8dffae3ef9285bc022eceef893d926b71e5bbeb292f0550e72aba9"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-27.txt",
+    "SHA256": "240a97124e3454ea0e712bc0ae193533ca2528db3d515c1a156eba91eeb0aecf"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-13.txt",
+    "SHA256": "27939c3fc67c5e7e2b65c6f3fb0d2ff13323e0415aa6dd0175789b7f10a95934"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-16.txt",
+    "SHA256": "55823362774131e6889979e6fb9bd7c2f81cbaeba40c55cbb4bd6ebbfadffac3"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-25.txt",
+    "SHA256": "b2afef76f6a3712295bb9bd20e6926b0faf0d0b4e03c7b419c42fb2bb53147b0"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-29.png",
+    "SHA256": "368ff51cfa4221d94273bb659bb9b358d77746ae1a15e053f8b66ba13c1e7e49"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-04.txt",
+    "SHA256": "0c80ecac0ad4e46fdc80a400458c448c3eeb38481244676616282cf47cebb528"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-17.png",
+    "SHA256": "22acd501e3296b5282f062e58ba6de00f000d9ab2eb27c3e14008f65d6739b10"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-06.png",
+    "SHA256": "328e6a8fe1ac6ab39263592eb8098d06fce07803c4d4b7c2106657c45f54d9cb"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-15.txt",
+    "SHA256": "2b6cb6decbc1c3ffd61509f9788ebc3da1fe64312bba28f972aa9447ecd882ca"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-22.txt",
+    "SHA256": "8a05faaa5a956fbf452f810d6a168388151e588d899400f4295b6795605be440"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-30.png",
+    "SHA256": "b7aaabf3dfa4030bbfd082a5224adc861cb17a6ee0fdfe65ae4e5c77b9eb1a30"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-32.png",
+    "SHA256": "db09013b0c229715185de4daaabdbcf87ba5d3624200afd2ec6a164b0cdacede"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-14.png",
+    "SHA256": "f56c86b0307aaed138419d1082d85ad9e0bf5bc0faac1c541c0a42d72a64d729"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-31.png",
+    "SHA256": "e12181f97c6ec540561505e0af15dd6423f187804dc2d749da6798e033c832e4"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-31-rotCW.png",
+    "SHA256": "0592b15f5fc3026784232ea09e867a40af9c1c815514db34d887774607713cf9"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-10.txt",
+    "SHA256": "4e7903a4f74b3b101df7cb8e9925e466fabe1586ee118f7e6a557a5680c04adf"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-01.txt",
+    "SHA256": "4c245262ee1a895f7fcdd5b61a208596d858c6c8bc195115f779cc2590f87ede"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-30.txt",
+    "SHA256": "1b09eded9564e0fd38a8e66b46aec756f64ffb698825756432705bb5247191ab"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-06.txt",
+    "SHA256": "8248c46f8562ded940cd19c2643cd335759ba85b46e366521c8ec0057ba50bee"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-04.png",
+    "SHA256": "26ef2a31fe30284f118633e3b77e2f25bf16b758c0fe52d31a851aa87a459f03"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-12.png",
+    "SHA256": "12a4277ab263b767aa7aa6210cb76a7e4732c65d20e6b652e875f64d11e992dd"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-22.png",
+    "SHA256": "13d71ba777e1a864c9971be0fd1154c844d7d25870b6def20573cccd275b362a"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-31-rot.png",
+    "SHA256": "a42c5ab4833cd170b2d1308d7c95ff21b11e4273ce7a9e548d09eb01f5306a2f"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-21.txt",
+    "SHA256": "a1fca49bf396e7aa29ffe68ec00d0aa0f6ae809d1f3eaa1ac61fd55ec7c649ff"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-05.txt",
+    "SHA256": "097194e70798929c800d6a0184d5347502b315217f605b6670316cdf7dd725d3"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-11.png",
+    "SHA256": "c2bb73ba950d28a99c0c7560622b17a40993a67a0739bafbc85b93728e716d78"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-14.txt",
+    "SHA256": "317476ee53f6087c5125c1c685627e600de3901150b6320fe7d80d8fe7544603"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-11.txt",
+    "SHA256": "0d1f30129c15685d76fa0927b3288b2832d1da09611f7aa8ebb73ea06cdb7d4b"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-26.txt",
+    "SHA256": "c8e0343ce1be55fd06dfd86455bbb4d53acc6a99847231e958a33f1a5583a6b2"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-12.txt",
+    "SHA256": "f5a7d780215a3896170cdf155281904f2c1e2051d1d134cc18d72797260124b1"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-19.txt",
+    "SHA256": "e30cd2d455240503e79d781feeb968187acb789ac6703732db5fbdacd0414397"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-01.png",
+    "SHA256": "94a894e13ecdb86eefea0e566bd9882397a834e6b9c2ab9c6b7628a2aaf32e56"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-05.png",
+    "SHA256": "864a9350b6cb3c8eb6c4269873ca25ad2cf990ca49f8318d1209f4cda3409b26"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-24.png",
+    "SHA256": "471dd41fc81f239dd4b662a7809c03f2ee5fc7a99d50c01e6ae532b4be7d3868"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-29.txt",
+    "SHA256": "80e2d14901ca70106a0300b36879f4a2a02afefe4e7ea898ba6e99675dad60ef"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-13.png",
+    "SHA256": "f94d163d6b81179aa2e330c021e797bfaead70fa6e76c54fcfb28833845417c4"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-09.png",
+    "SHA256": "80c2ca97a531756071689624ad3346f11a889b0245e5622622722b5ec8a05b89"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-10.png",
+    "SHA256": "597a0bfeef2b33a0637de60e637e901e789677ee1a1d3c56c0f5f248cee06675"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-28.txt",
+    "SHA256": "473691d81eea84ac7545321130edec0e1312d86d51a3026aaf655d46a3d3dfbd"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-02.txt",
+    "SHA256": "7155a46c5262379a3669fed3ff2e6a5b0d648cdda9f14ae0de5cc097ee9d1484"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-03.txt",
+    "SHA256": "17cceb4dc7a4a132bbc68d9399c49d60b7fd39f54b584a938c2f0d6c1be2d732"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-23.png",
+    "SHA256": "2ea6bc4a2aaf87b44706d3638bd7e084044b16d6e08a48d902245ac83a43ef1c"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-08.txt",
+    "SHA256": "4dbde3400332fc3d910a8ae0aee7ca766a5d3f2df24dd1ef31e44ef5af1139f3"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-31.txt",
+    "SHA256": "2e97bef12e49ffc8a2182cd98d487ba15fec0c414530813f8eb0f74c9533c10c"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-32.txt",
+    "SHA256": "b7831e532fed1d6cc7fb9246723b728495a6f63d22216667f20f07a35db53f18"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-03.png",
+    "SHA256": "7ca954ba8f9e32746688788d930dc4d6772029ad34164537e7154ed5968a2d06"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-15.png",
+    "SHA256": "0ed1d11decf910e39d2947b450c3d0ebc7ca81d3e2049a74121de8d99aba99e0"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-02.png",
+    "SHA256": "ce5b976ba84f422cc6bd9cec5225751e196ed5de7c0d8713d73b945a64ea9087"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-23.txt",
+    "SHA256": "723074cc495c5960dc9ed2f44db7cf2740adbc600cdcb483b23e42fe0b6b42dc"
+  },
+  {
+    "file": "答卷/核读/2024资产页/page-21.png",
+    "SHA256": "8aadf76d045ad4853ed016cf4d54b763bf8ac1e3462575cfab27651d8d6180b3"
+  },
+  {
+    "file": "答卷/核读/preview3/审查意见.txt",
+    "SHA256": "1465a6f25f56a110baf87c330d73a07d50a8921f26c70034a15c547f97b6eb38"
+  },
+  {
+    "file": "答卷/核读/preview3/审查意见.pdf",
+    "SHA256": "7e381e51ba1313dee466cfa25788551f709895fe74052de1da919ffebfc46cfc"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/registrymodifications.xcu",
+    "SHA256": "773df43871f4b9944083f1579715365efad03ab63cb48df2b9ad8b43ea31006f"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/GraphicsRenderTests.log",
+    "SHA256": "957f9051655b6f5b840fed86a02a05bb291994989193256af188e8a4cccdae32"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/basic/script.xlc",
+    "SHA256": "5b72c4cc5130eccab44cbfb91270befaeaf8ee7ab97cf205ee2abb582fa4a9e5"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/basic/dialog.xlc",
+    "SHA256": "5b72c4cc5130eccab44cbfb91270befaeaf8ee7ab97cf205ee2abb582fa4a9e5"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/extensions/buildid",
+    "SHA256": "cdb9096cabbbc8f1173d4bc11fa77c6c998ce022c3e1655e3cab373735e715ff"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/database/biblio.odb",
+    "SHA256": "c3dd4e9008be33cdede3abf822e9b748a201704adf95aad92ab894dd98b3fe85"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/config/autotbl.fmt",
+    "SHA256": "713229151490c66f043cb4865147c97458b4f33e4eb5f2bb4133c58cbe77041e"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/gallery/sg30.thm",
+    "SHA256": "f1f24dff4f58a716033bcf96ad175d3436bff0e0a233ab09f6215973ed843fed"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/gallery/sg30.sdv",
+    "SHA256": "65365530165a871772e21962a5d7dda107d8d010f329bf59c878eabc3465bbe4"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/autotext/mytexts.bau",
+    "SHA256": "f0313f29ab3b8c225ef7d96c75f269c7bd7b5c42b2c2718b04d505afd27b35e2"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/pack/ExtensionInfo.pack",
+    "SHA256": "8f94c7bcb2083a786f6e479c41c0b6b9edea5ef8d6c7afb767b1424ec2e1186f"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/pack/registrymodifications.pack",
+    "SHA256": "c3005afc7f74724f83a37cbfd6ebc326d22a1bb4b805b6926118df87d6470ae5"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/uno_packages/cache/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "ac6f585621eb04b34549a95c99e015ad5810a4156e021df46c46731e7a087698"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/uno_packages/cache/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "845041424286d5b794c11ff0a59d3df289dcb1567fb448ef0b85297108675b46"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/basic/Standard/Module1.xba",
+    "SHA256": "b434faf21386064e2e81af758f307ae8bea72c0cb6c8510d55b1bc1bb38f8612"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/basic/Standard/dialog.xlb",
+    "SHA256": "85c83411f1285a0d0d9b511a7ea7dd06d5ac9b97f90d286adaca084212e3fe80"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/basic/Standard/script.xlb",
+    "SHA256": "80cb10b100053f6e0b26bb009a2b8ccbdedb761901680500a4736f7afbf1f959"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/extensions/bundled/lastsynchronized",
+    "SHA256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/extensions/shared/lastsynchronized",
+    "SHA256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "ac6f585621eb04b34549a95c99e015ad5810a4156e021df46c46731e7a087698"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/extensions/bundled/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "845041424286d5b794c11ff0a59d3df289dcb1567fb448ef0b85297108675b46"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/extensions/shared/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "ac6f585621eb04b34549a95c99e015ad5810a4156e021df46c46731e7a087698"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/extensions/shared/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "845041424286d5b794c11ff0a59d3df289dcb1567fb448ef0b85297108675b46"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/extensions/tmp/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "ac6f585621eb04b34549a95c99e015ad5810a4156e021df46c46731e7a087698"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/extensions/tmp/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "845041424286d5b794c11ff0a59d3df289dcb1567fb448ef0b85297108675b46"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/database/biblio/biblio.dbf",
+    "SHA256": "aefc2bb614c2e307870405e0fd72f4a22cf794c396a73ce0551f18a478e80ed2"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/database/biblio/biblio.dbt",
+    "SHA256": "3ab142231d8075fdd02c95a691ddce590e0f81450744cb87ca610fd06d75cac1"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/pack/basic/dialog.pack",
+    "SHA256": "9a896cbae1ca92f439535587209ff596b14177401358c935227fd1af1efff9ee"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/pack/basic/script.pack",
+    "SHA256": "9a896cbae1ca92f439535587209ff596b14177401358c935227fd1af1efff9ee"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/pack/database/biblio.pack",
+    "SHA256": "093d969bcb085884376e2c69353852e5a57fe7614de2257097984dcc29043b2e"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/pack/config/autotbl.pack",
+    "SHA256": "1d3e419163e832bfba4c7f8424dd268cca313564ae87b1ede785b6488db6238a"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/pack/autotext/mytexts.pack",
+    "SHA256": "29b5e04f4b5e5f75063cf8005239ad990fe590e72573505dcd620180378c4180"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/pack/basic/Standard/Module1.pack",
+    "SHA256": "fe0861e0d877fa3649f03890b80a99adb2a0625e158c4dd1d932515d339bca5a"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/pack/basic/Standard/dialog.pack",
+    "SHA256": "48f7e1fdd8661f0be6e676f55c9e0d0ccdfffbee9c67dd977d951129e45648fb"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/pack/basic/Standard/script.pack",
+    "SHA256": "6961af566352be513bb45dbcc2b92151b0833b59cb65bee346919d31a69d788a"
+  },
+  {
+    "file": "答卷/核读/lo_profile4/user/pack/database/biblio/biblio.pack",
+    "SHA256": "d0db6a1f5a456ffe7ec476e6dda13eef51628deafea9f80d23e6cdc366776d4e"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/registrymodifications.xcu",
+    "SHA256": "773df43871f4b9944083f1579715365efad03ab63cb48df2b9ad8b43ea31006f"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/GraphicsRenderTests.log",
+    "SHA256": "957f9051655b6f5b840fed86a02a05bb291994989193256af188e8a4cccdae32"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/basic/script.xlc",
+    "SHA256": "5b72c4cc5130eccab44cbfb91270befaeaf8ee7ab97cf205ee2abb582fa4a9e5"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/basic/dialog.xlc",
+    "SHA256": "5b72c4cc5130eccab44cbfb91270befaeaf8ee7ab97cf205ee2abb582fa4a9e5"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/extensions/buildid",
+    "SHA256": "cdb9096cabbbc8f1173d4bc11fa77c6c998ce022c3e1655e3cab373735e715ff"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/database/biblio.odb",
+    "SHA256": "c3dd4e9008be33cdede3abf822e9b748a201704adf95aad92ab894dd98b3fe85"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/config/autotbl.fmt",
+    "SHA256": "713229151490c66f043cb4865147c97458b4f33e4eb5f2bb4133c58cbe77041e"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/gallery/sg30.thm",
+    "SHA256": "f1f24dff4f58a716033bcf96ad175d3436bff0e0a233ab09f6215973ed843fed"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/gallery/sg30.sdv",
+    "SHA256": "65365530165a871772e21962a5d7dda107d8d010f329bf59c878eabc3465bbe4"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/autotext/mytexts.bau",
+    "SHA256": "f0313f29ab3b8c225ef7d96c75f269c7bd7b5c42b2c2718b04d505afd27b35e2"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/pack/ExtensionInfo.pack",
+    "SHA256": "8f94c7bcb2083a786f6e479c41c0b6b9edea5ef8d6c7afb767b1424ec2e1186f"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/pack/registrymodifications.pack",
+    "SHA256": "c3005afc7f74724f83a37cbfd6ebc326d22a1bb4b805b6926118df87d6470ae5"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/uno_packages/cache/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "ac6f585621eb04b34549a95c99e015ad5810a4156e021df46c46731e7a087698"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/uno_packages/cache/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "845041424286d5b794c11ff0a59d3df289dcb1567fb448ef0b85297108675b46"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/basic/Standard/Module1.xba",
+    "SHA256": "b434faf21386064e2e81af758f307ae8bea72c0cb6c8510d55b1bc1bb38f8612"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/basic/Standard/dialog.xlb",
+    "SHA256": "85c83411f1285a0d0d9b511a7ea7dd06d5ac9b97f90d286adaca084212e3fe80"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/basic/Standard/script.xlb",
+    "SHA256": "80cb10b100053f6e0b26bb009a2b8ccbdedb761901680500a4736f7afbf1f959"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/extensions/bundled/lastsynchronized",
+    "SHA256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/extensions/shared/lastsynchronized",
+    "SHA256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "ac6f585621eb04b34549a95c99e015ad5810a4156e021df46c46731e7a087698"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/extensions/bundled/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "845041424286d5b794c11ff0a59d3df289dcb1567fb448ef0b85297108675b46"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/extensions/shared/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "ac6f585621eb04b34549a95c99e015ad5810a4156e021df46c46731e7a087698"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/extensions/shared/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "845041424286d5b794c11ff0a59d3df289dcb1567fb448ef0b85297108675b46"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/extensions/tmp/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "ac6f585621eb04b34549a95c99e015ad5810a4156e021df46c46731e7a087698"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/extensions/tmp/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "845041424286d5b794c11ff0a59d3df289dcb1567fb448ef0b85297108675b46"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/database/biblio/biblio.dbf",
+    "SHA256": "aefc2bb614c2e307870405e0fd72f4a22cf794c396a73ce0551f18a478e80ed2"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/database/biblio/biblio.dbt",
+    "SHA256": "3ab142231d8075fdd02c95a691ddce590e0f81450744cb87ca610fd06d75cac1"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/pack/basic/dialog.pack",
+    "SHA256": "9a896cbae1ca92f439535587209ff596b14177401358c935227fd1af1efff9ee"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/pack/basic/script.pack",
+    "SHA256": "9a896cbae1ca92f439535587209ff596b14177401358c935227fd1af1efff9ee"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/pack/database/biblio.pack",
+    "SHA256": "093d969bcb085884376e2c69353852e5a57fe7614de2257097984dcc29043b2e"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/pack/config/autotbl.pack",
+    "SHA256": "1d3e419163e832bfba4c7f8424dd268cca313564ae87b1ede785b6488db6238a"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/pack/autotext/mytexts.pack",
+    "SHA256": "29b5e04f4b5e5f75063cf8005239ad990fe590e72573505dcd620180378c4180"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/pack/basic/Standard/Module1.pack",
+    "SHA256": "fe0861e0d877fa3649f03890b80a99adb2a0625e158c4dd1d932515d339bca5a"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/pack/basic/Standard/dialog.pack",
+    "SHA256": "48f7e1fdd8661f0be6e676f55c9e0d0ccdfffbee9c67dd977d951129e45648fb"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/pack/basic/Standard/script.pack",
+    "SHA256": "6961af566352be513bb45dbcc2b92151b0833b59cb65bee346919d31a69d788a"
+  },
+  {
+    "file": "答卷/核读/lo_profile/user/pack/database/biblio/biblio.pack",
+    "SHA256": "d0db6a1f5a456ffe7ec476e6dda13eef51628deafea9f80d23e6cdc366776d4e"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/registrymodifications.xcu",
+    "SHA256": "8e535946e74f25902e9970017640a0d60cbfbe985af302609895376091ff5b86"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/GraphicsRenderTests.log",
+    "SHA256": "957f9051655b6f5b840fed86a02a05bb291994989193256af188e8a4cccdae32"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/basic/script.xlc",
+    "SHA256": "5b72c4cc5130eccab44cbfb91270befaeaf8ee7ab97cf205ee2abb582fa4a9e5"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/basic/dialog.xlc",
+    "SHA256": "5b72c4cc5130eccab44cbfb91270befaeaf8ee7ab97cf205ee2abb582fa4a9e5"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/extensions/buildid",
+    "SHA256": "cdb9096cabbbc8f1173d4bc11fa77c6c998ce022c3e1655e3cab373735e715ff"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/database/biblio.odb",
+    "SHA256": "c3dd4e9008be33cdede3abf822e9b748a201704adf95aad92ab894dd98b3fe85"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/config/autotbl.fmt",
+    "SHA256": "713229151490c66f043cb4865147c97458b4f33e4eb5f2bb4133c58cbe77041e"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/gallery/sg30.thm",
+    "SHA256": "f1f24dff4f58a716033bcf96ad175d3436bff0e0a233ab09f6215973ed843fed"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/gallery/sg30.sdv",
+    "SHA256": "65365530165a871772e21962a5d7dda107d8d010f329bf59c878eabc3465bbe4"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/autotext/mytexts.bau",
+    "SHA256": "f0313f29ab3b8c225ef7d96c75f269c7bd7b5c42b2c2718b04d505afd27b35e2"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/pack/ExtensionInfo.pack",
+    "SHA256": "8f94c7bcb2083a786f6e479c41c0b6b9edea5ef8d6c7afb767b1424ec2e1186f"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/pack/registrymodifications.pack",
+    "SHA256": "faf70bef07b64dd915d5a79e308fcde5e71a0789e1848e158efb46817e3ae53d"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/uno_packages/cache/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "ac6f585621eb04b34549a95c99e015ad5810a4156e021df46c46731e7a087698"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/uno_packages/cache/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "845041424286d5b794c11ff0a59d3df289dcb1567fb448ef0b85297108675b46"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/basic/Standard/Module1.xba",
+    "SHA256": "b434faf21386064e2e81af758f307ae8bea72c0cb6c8510d55b1bc1bb38f8612"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/basic/Standard/dialog.xlb",
+    "SHA256": "85c83411f1285a0d0d9b511a7ea7dd06d5ac9b97f90d286adaca084212e3fe80"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/basic/Standard/script.xlb",
+    "SHA256": "80cb10b100053f6e0b26bb009a2b8ccbdedb761901680500a4736f7afbf1f959"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/extensions/bundled/lastsynchronized",
+    "SHA256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/extensions/shared/lastsynchronized",
+    "SHA256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "ac6f585621eb04b34549a95c99e015ad5810a4156e021df46c46731e7a087698"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/extensions/bundled/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "845041424286d5b794c11ff0a59d3df289dcb1567fb448ef0b85297108675b46"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/extensions/shared/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "ac6f585621eb04b34549a95c99e015ad5810a4156e021df46c46731e7a087698"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/extensions/shared/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "845041424286d5b794c11ff0a59d3df289dcb1567fb448ef0b85297108675b46"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/extensions/tmp/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "ac6f585621eb04b34549a95c99e015ad5810a4156e021df46c46731e7a087698"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/extensions/tmp/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "845041424286d5b794c11ff0a59d3df289dcb1567fb448ef0b85297108675b46"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/database/biblio/biblio.dbf",
+    "SHA256": "aefc2bb614c2e307870405e0fd72f4a22cf794c396a73ce0551f18a478e80ed2"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/database/biblio/biblio.dbt",
+    "SHA256": "3ab142231d8075fdd02c95a691ddce590e0f81450744cb87ca610fd06d75cac1"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/pack/basic/dialog.pack",
+    "SHA256": "9a896cbae1ca92f439535587209ff596b14177401358c935227fd1af1efff9ee"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/pack/basic/script.pack",
+    "SHA256": "9a896cbae1ca92f439535587209ff596b14177401358c935227fd1af1efff9ee"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/pack/database/biblio.pack",
+    "SHA256": "093d969bcb085884376e2c69353852e5a57fe7614de2257097984dcc29043b2e"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/pack/config/autotbl.pack",
+    "SHA256": "1d3e419163e832bfba4c7f8424dd268cca313564ae87b1ede785b6488db6238a"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/pack/autotext/mytexts.pack",
+    "SHA256": "29b5e04f4b5e5f75063cf8005239ad990fe590e72573505dcd620180378c4180"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/pack/basic/Standard/Module1.pack",
+    "SHA256": "fe0861e0d877fa3649f03890b80a99adb2a0625e158c4dd1d932515d339bca5a"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/pack/basic/Standard/dialog.pack",
+    "SHA256": "48f7e1fdd8661f0be6e676f55c9e0d0ccdfffbee9c67dd977d951129e45648fb"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/pack/basic/Standard/script.pack",
+    "SHA256": "6961af566352be513bb45dbcc2b92151b0833b59cb65bee346919d31a69d788a"
+  },
+  {
+    "file": "答卷/核读/docx_profile4/user/pack/database/biblio/biblio.pack",
+    "SHA256": "d0db6a1f5a456ffe7ec476e6dda13eef51628deafea9f80d23e6cdc366776d4e"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/registrymodifications.xcu",
+    "SHA256": "8e535946e74f25902e9970017640a0d60cbfbe985af302609895376091ff5b86"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/GraphicsRenderTests.log",
+    "SHA256": "957f9051655b6f5b840fed86a02a05bb291994989193256af188e8a4cccdae32"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/basic/script.xlc",
+    "SHA256": "5b72c4cc5130eccab44cbfb91270befaeaf8ee7ab97cf205ee2abb582fa4a9e5"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/basic/dialog.xlc",
+    "SHA256": "5b72c4cc5130eccab44cbfb91270befaeaf8ee7ab97cf205ee2abb582fa4a9e5"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/extensions/buildid",
+    "SHA256": "cdb9096cabbbc8f1173d4bc11fa77c6c998ce022c3e1655e3cab373735e715ff"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/database/biblio.odb",
+    "SHA256": "c3dd4e9008be33cdede3abf822e9b748a201704adf95aad92ab894dd98b3fe85"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/config/autotbl.fmt",
+    "SHA256": "713229151490c66f043cb4865147c97458b4f33e4eb5f2bb4133c58cbe77041e"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/gallery/sg30.thm",
+    "SHA256": "f1f24dff4f58a716033bcf96ad175d3436bff0e0a233ab09f6215973ed843fed"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/gallery/sg30.sdv",
+    "SHA256": "65365530165a871772e21962a5d7dda107d8d010f329bf59c878eabc3465bbe4"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/autotext/mytexts.bau",
+    "SHA256": "f0313f29ab3b8c225ef7d96c75f269c7bd7b5c42b2c2718b04d505afd27b35e2"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/pack/ExtensionInfo.pack",
+    "SHA256": "8f94c7bcb2083a786f6e479c41c0b6b9edea5ef8d6c7afb767b1424ec2e1186f"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/pack/registrymodifications.pack",
+    "SHA256": "faf70bef07b64dd915d5a79e308fcde5e71a0789e1848e158efb46817e3ae53d"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/uno_packages/cache/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "ac6f585621eb04b34549a95c99e015ad5810a4156e021df46c46731e7a087698"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/uno_packages/cache/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "845041424286d5b794c11ff0a59d3df289dcb1567fb448ef0b85297108675b46"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/basic/Standard/Module1.xba",
+    "SHA256": "b434faf21386064e2e81af758f307ae8bea72c0cb6c8510d55b1bc1bb38f8612"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/basic/Standard/dialog.xlb",
+    "SHA256": "85c83411f1285a0d0d9b511a7ea7dd06d5ac9b97f90d286adaca084212e3fe80"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/basic/Standard/script.xlb",
+    "SHA256": "80cb10b100053f6e0b26bb009a2b8ccbdedb761901680500a4736f7afbf1f959"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/extensions/bundled/lastsynchronized",
+    "SHA256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/extensions/shared/lastsynchronized",
+    "SHA256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/extensions/bundled/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "ac6f585621eb04b34549a95c99e015ad5810a4156e021df46c46731e7a087698"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/extensions/bundled/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "845041424286d5b794c11ff0a59d3df289dcb1567fb448ef0b85297108675b46"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/extensions/shared/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "ac6f585621eb04b34549a95c99e015ad5810a4156e021df46c46731e7a087698"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/extensions/shared/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "845041424286d5b794c11ff0a59d3df289dcb1567fb448ef0b85297108675b46"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/extensions/tmp/registry/com.sun.star.comp.deployment.configuration.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "ac6f585621eb04b34549a95c99e015ad5810a4156e021df46c46731e7a087698"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/extensions/tmp/registry/com.sun.star.comp.deployment.help.PackageRegistryBackend/backenddb.xml",
+    "SHA256": "845041424286d5b794c11ff0a59d3df289dcb1567fb448ef0b85297108675b46"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/database/biblio/biblio.dbf",
+    "SHA256": "aefc2bb614c2e307870405e0fd72f4a22cf794c396a73ce0551f18a478e80ed2"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/database/biblio/biblio.dbt",
+    "SHA256": "3ab142231d8075fdd02c95a691ddce590e0f81450744cb87ca610fd06d75cac1"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/pack/basic/dialog.pack",
+    "SHA256": "9a896cbae1ca92f439535587209ff596b14177401358c935227fd1af1efff9ee"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/pack/basic/script.pack",
+    "SHA256": "9a896cbae1ca92f439535587209ff596b14177401358c935227fd1af1efff9ee"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/pack/database/biblio.pack",
+    "SHA256": "093d969bcb085884376e2c69353852e5a57fe7614de2257097984dcc29043b2e"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/pack/config/autotbl.pack",
+    "SHA256": "1d3e419163e832bfba4c7f8424dd268cca313564ae87b1ede785b6488db6238a"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/pack/autotext/mytexts.pack",
+    "SHA256": "29b5e04f4b5e5f75063cf8005239ad990fe590e72573505dcd620180378c4180"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/pack/basic/Standard/Module1.pack",
+    "SHA256": "fe0861e0d877fa3649f03890b80a99adb2a0625e158c4dd1d932515d339bca5a"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/pack/basic/Standard/dialog.pack",
+    "SHA256": "48f7e1fdd8661f0be6e676f55c9e0d0ccdfffbee9c67dd977d951129e45648fb"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/pack/basic/Standard/script.pack",
+    "SHA256": "6961af566352be513bb45dbcc2b92151b0833b59cb65bee346919d31a69d788a"
+  },
+  {
+    "file": "答卷/核读/docx_profile/user/pack/database/biblio/biblio.pack",
+    "SHA256": "d0db6a1f5a456ffe7ec476e6dda13eef51628deafea9f80d23e6cdc366776d4e"
+  }
+]

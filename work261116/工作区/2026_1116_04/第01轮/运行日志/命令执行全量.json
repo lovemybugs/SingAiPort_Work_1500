@@ -1,0 +1,687 @@
+[
+  {
+    "line": 20,
+    "timestamp": "2026-11-16T13:41:25.546Z",
+    "type": "CommandExecution",
+    "id": "exec-e35fe0d1-629f-4b54-a850-5e6bb6896de2",
+    "process_id": "63287",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "cat /tmp/care_exam_a2e6f34733ba/输入/题干.md && rg --files /tmp/care_exam_a2e6f34733ba/输入/附件"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "read",
+        "cmd": "cat '/tmp/care_exam_a2e6f34733ba/输入/题干.md'",
+        "name": "题干.md",
+        "path": "/tmp/care_exam_a2e6f34733ba/输入/题干.md"
+      },
+      {
+        "type": "list_files",
+        "cmd": "rg --files '/tmp/care_exam_a2e6f34733ba/输入/附件'",
+        "path": "附件"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "# 舟山六院护理服务承接与认知照料模块部署复核\n\n市民政局养老服务业务处室拟比较六家现有机构的护理服务承接方案，请制作供方案会直接使用的1个可编辑Excel工作簿。范围为舟山市社会福利中心（新城片区）、普济老人公寓、舟山市百叶颐养院、定海区广华颐养院、普陀山颐养院（普陀山镇居家养老服务中心）、普陀山敬老院。以附件舟山规划2023年3月版本所载现状为资料基期，使用所附版本的标准作历史口径比较。\n以下是主管部门的比较方案假设，均非机构实际住民台账、已批准增员计划或现场设计：①保留六院全部基期住民，不迁院，不削减原有护理人员；各院独立配置，护理人员不跨院共享。现有及拟接住民统一按完全不能自理作人员压力测算；表内“护理人员数”暂按培训合格、专职从事直接照护计。最多增配50名此类护理员，先保障原住民，采用人员规范的配备下限。②本批43人，其中23人有不同程度认知功能障碍并经医学诊断为老年痴呆，无身体攻击和特殊麻烦行为；另20人无该诊断。两类BI均为35分，普通类无无法自行翻身、昏迷或植物状态、大便失禁无法处理、高度压疮风险，也无异常行为、留置管道、Ⅲ度以上压疮、气管切开或另行商定专门照护的情形。以上为服务画像，不代替实际个体评估。③本轮仅部署一套由四间护理居室组成的独立认知照料单元，可在六院中选择一院，接收的本批认知对象全部安排在该单元。本次比较采用所附标准的推荐床位上限作为约束，不设置突破该限值的例外，按标准推导其床位上限及空间要求；配套起居厅和独立集中餐厅分别设置。另以四间普通护理居室满配置作为空间对照。模块占用原院核定床位，模块所在院可利用其余既有普通床接收普通对象，两类空间不重复使用。本轮不新增核定床位。模块的实际场地、人员岗位和服务能力均须在启用前核实。\n请完成以下工作，并在工作簿中留下证据位置、计算和采用意见：\n1. 核对六院基期床位、入住、护理及持证护理人员，复算入住率，比较现状与规划表的时期、项目性质及权属信息，说明哪些资源可进入本轮测算、哪些资料需要补证。区分基期事实、比较假设和待核条件。\n2. 依据人员规范计算逐院保留原住民所需人数、应增配人数与余量，给出忽略本批对象类别时床位及护理员约束下的新增容量上界，并提供达到该上界的配置或其他可核证明。\n3. 构造认知模块及普通护理对照，列明床数、各居室床位分配与最低使用面积、起居面积、最低餐位数及独立餐厅面积，说明该面积结果的适用边界。逐院比较承载满配认知模块的床位条件及在补足存量后的额外护理员需求，提出条件性部署建议。\n4. 在不超过50名新增护理员下，先尽量多接本批认知对象，再最大化本批总接收人数。给出逐院新增护理员、两类新增住民、最终入住数、未接人数及类别，并用可复核上界和逐院约束校验说明方案达到目标。按所选方案核算社会工作者配备需求，说明需求与新增缺口的关系。可采用满足同等约束的方案。\n5. 说明两类画像对应的护理分级及其与人员配备分类的关系；列出从本次比较转为实际收住所需的证据和动作，包括空间与人员核实、入住前安全风险评估及与对象对应的措施、入住后全面评估、护理记录及动态复评。标明实施阶段、责任岗位和可检查的记录。\n工作簿应包含可单独阅读的会议结论、证据索引、逐院明细、模块比较、承接方案和启用条件；表名与排布自定。人员额度、模块参数和方案分配可编辑，主要测算单元格保留公式，修改输入后可复算并提示违反额度、床位、人员或认知单元约束的情况；无须宏或自动优化器。人数及床数取整数，面积以平方米表示，比例至少保留两位小数。提交1个.xlsx文件，不另交Word、PPT。\n\n附件（均位于附件目录）：\n全部已取得，原字节提供；五份独立PDF去重合计204页。页码均指PDF顺序页。\n附件/舟山市养老服务设施专项规划2021-2035.pdf；143页；舟山市民政局，2023年3月，浙江政府云原PDF。\n附件/老年照料建筑标准.pdf；32页；JGJ450-2018，济南市住建局公开扫描附件。\n附件/养老机构服务安全基本规范.pdf；8页；GB38600-2019，平罗县政府公开附件。\n附件/浙江养老机构护理分级与服务规范.pdf；15页；DB33/T2267-2020，浙江政府云原PDF。\n附件/养老机构岗位设置及人员配备规范.pdf；6页；MZ/T187-2021，湖南省民政厅原PDF。/tmp/care_exam_a2e6f34733ba/输入/附件/浙江养老机构护理分级与服务规范.pdf\n/tmp/care_exam_a2e6f34733ba/输入/附件/舟山市养老服务设施专项规划2021-2035.pdf\n/tmp/care_exam_a2e6f34733ba/输入/附件/养老机构服务安全基本规范.pdf\n/tmp/care_exam_a2e6f34733ba/输入/附件/养老机构岗位设置及人员配备规范.pdf\n/tmp/care_exam_a2e6f34733ba/输入/附件/老年照料建筑标准.pdf\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 0,
+      "nanos": 20680
+    }
+  },
+  {
+    "line": 27,
+    "timestamp": "2026-11-16T13:41:29.628Z",
+    "type": "CommandExecution",
+    "id": "exec-6d76d388-9868-4243-bf0d-9bec8013b55e",
+    "process_id": "97190",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "mkdir -p /tmp/care_exam_a2e6f34733ba/工作 /tmp/care_exam_a2e6f34733ba/答卷 && for f in /tmp/care_exam_a2e6f34733ba/输入/附件/*.pdf; do b=$(basename \"$f\" .pdf); pdftotext -layout \"$f\" \"/tmp/care_exam_a2e6f34733ba/工作/$b.txt\"; done; ls -lh /tmp/care_exam_a2e6f34733ba/工作"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "mkdir -p /tmp/care_exam_a2e6f34733ba/工作 /tmp/care_exam_a2e6f34733ba/答卷 && for f in /tmp/care_exam_a2e6f34733ba/输入/附件/*.pdf; do b=$(basename \"$f\" .pdf); pdftotext -layout \"$f\" \"/tmp/care_exam_a2e6f34733ba/工作/$b.txt\"; done; ls -lh /tmp/care_exam_a2e6f34733ba/工作"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "Syntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (3979969): No font in show\nSyntax Error (3980040): No font in show\nSyntax Error (3980061): No font in show\nSyntax Error (3980152): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (3983396): No font in show\nSyntax Error (3983467): No font in show\nSyntax Error (3983488): No font in show\nSyntax Error (3983579): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (3985098): No font in show\nSyntax Error (3985169): No font in show\nSyntax Error (3985190): No font in show\nSyntax Error (3985281): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (3986836): No font in show\nSyntax Error (3986907): No font in show\nSyntax Error (3986928): No font in show\nSyntax Error (3987019): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (3988538): No font in show\nSyntax Error (3988609): No font in show\nSyntax Error (3988630): No font in show\nSyntax Error (3988721): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (3990276): No font in show\nSyntax Error (3990347): No font in show\nSyntax Error (3990368): No font in show\nSyntax Error (3990459): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (3991978): No font in show\nSyntax Error (3992049): No font in show\nSyntax Error (3992070): No font in show\nSyntax Error (3992161): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (3993716): No font in show\nSyntax Error (3993787): No font in show\nSyntax Error (3993808): No font in show\nSyntax Error (3993899): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (3995454): No font in show\nSyntax Error (3995525): No font in show\nSyntax Error (3995546): No font in show\nSyntax Error (3995637): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (3997192): No font in show\nSyntax Error (3997263): No font in show\nSyntax Error (3997284): No font in show\nSyntax Error (3997375): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (3998930): No font in show\nSyntax Error (3999001): No font in show\nSyntax Error (3999022): No font in show\nSyntax Error (3999113): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4000668): No font in show\nSyntax Error (4000739): No font in show\nSyntax Error (4000760): No font in show\nSyntax Error (4000851): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4002406): No font in show\nSyntax Error (4002477): No font in show\nSyntax Error (4002498): No font in show\nSyntax Error (4002589): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4004144): No font in show\nSyntax Error (4004215): No font in show\nSyntax Error (4004236): No font in show\nSyntax Error (4004327): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4005882): No font in show\nSyntax Error (4005953): No font in show\nSyntax Error (4005974): No font in show\nSyntax Error (4006065): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4007620): No font in show\nSyntax Error (4007691): No font in show\nSyntax Error (4007712): No font in show\nSyntax Error (4007803): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4009358): No font in show\nSyntax Error (4009429): No font in show\nSyntax Error (4009450): No font in show\nSyntax Error (4009541): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4011096): No font in show\nSyntax Error (4011167): No font in show\nSyntax Error (4011188): No font in show\nSyntax Error (4011279): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4012834): No font in show\nSyntax Error (4012905): No font in show\nSyntax Error (4012926): No font in show\nSyntax Error (4013017): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4014572): No font in show\nSyntax Error (4014643): No font in show\nSyntax Error (4014664): No font in show\nSyntax Error (4014755): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4016280): No font in show\nSyntax Error (4016351): No font in show\nSyntax Error (4016372): No font in show\nSyntax Error (4016463): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4018018): No font in show\nSyntax Error (4018089): No font in show\nSyntax Error (4018110): No font in show\nSyntax Error (4018201): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4019756): No font in show\nSyntax Error (4019827): No font in show\nSyntax Error (4019848): No font in show\nSyntax Error (4019939): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4021494): No font in show\nSyntax Error (4021565): No font in show\nSyntax Error (4021586): No font in show\nSyntax Error (4021677): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4023232): No font in show\nSyntax Error (4023303): No font in show\nSyntax Error (4023324): No font in show\nSyntax Error (4023415): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4024970): No font in show\nSyntax Error (4025041): No font in show\nSyntax Error (4025062): No font in show\nSyntax Error (4025153): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4026708): No font in show\nSyntax Error (4026779): No font in show\nSyntax Error (4026800): No font in show\nSyntax Error (4026891): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4028446): No font in show\nSyntax Error (4028517): No font in show\nSyntax Error (4028538): No font in show\nSyntax Error (4028629): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4030184): No font in show\nSyntax Error (4030255): No font in show\nSyntax Error (4030276): No font in show\nSyntax Error (4030367): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4031922): No font in show\nSyntax Error (4031993): No font in show\nSyntax Error (4032014): No font in show\nSyntax Error (4032105): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4033660): No font in show\nSyntax Error (4033731): No font in show\nSyntax Error (4033752): No font in show\nSyntax Error (4033843): No font in show\nSyntax Error: No font in show\nSyntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'STZhongsong'\nSyntax Error (4035398): No font in show\nSyntax Error (4035469): No font in show\nSyntax Error (4035490): No font in show\nSyntax Error (4035581): No font in show\nSyntax Error: No font in show\ntotal 548K\n-rw-r--r-- 1 root root 9.2K Nov 16 21:41 养老机构岗位设置及人员配备规范.txt\n-rw-r--r-- 1 root root   95 Nov 16 21:41 养老机构服务安全基本规范.txt\n-rw-r--r-- 1 root root  31K Nov 16 21:41 浙江养老机构护理分级与服务规范.txt\n-rw-r--r-- 1 root root   32 Nov 16 21:41 老年照料建筑标准.txt\n-rw-r--r-- 1 root root 496K Nov 16 21:41 舟山市养老服务设施专项规划2021-2035.txt\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 0,
+      "nanos": 882114413
+    }
+  },
+  {
+    "line": 34,
+    "timestamp": "2026-11-16T13:41:32.213Z",
+    "type": "CommandExecution",
+    "id": "exec-1207cf7f-c97c-437d-8ce0-b6da82d583cb",
+    "process_id": "20861",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "rg -n '百叶|广华|普济|普陀山敬老院|护理人员数|持证|入住率|舟山市社会福利中心' /tmp/care_exam_a2e6f34733ba/工作/舟山市养老服务设施专项规划2021-2035.txt | head -100; cat /tmp/care_exam_a2e6f34733ba/工作/养老机构岗位设置及人员配备规范.txt"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "search",
+        "cmd": "rg -n '百叶|广华|普济|普陀山敬老院|护理人员数|持证|入住率|舟山市社会福利中心' '/tmp/care_exam_a2e6f34733ba/工作/舟山市养老服务设施专项规划2021-2035.txt'",
+        "query": "百叶|广华|普济|普陀山敬老院|护理人员数|持证|入住率|舟山市社会福利中心",
+        "path": "舟山市养老服务设施专项规划2021-2035.txt"
+      },
+      {
+        "type": "read",
+        "cmd": "cat '/tmp/care_exam_a2e6f34733ba/工作/养老机构岗位设置及人员配备规范.txt'",
+        "name": "养老机构岗位设置及人员配备规范.txt",
+        "path": "/tmp/care_exam_a2e6f34733ba/工作/养老机构岗位设置及人员配备规范.txt"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "227:                                   万名老年人拥有持证养老护理员                 人              ≥25\n648:  舟山市社会福利中心     临城街道东荡田村定沈路 929 号     新城片区   千岛街道     150          公办     事业     自有     /      扩建     /     提升护理床和认知障碍床比例\n649:   普济老人公寓           临城街道东荡田村          新城片区   千岛街道     250         公建民营    企业     租赁    现状保留    /      /            /\n652: 舟山市社会福利中心三期    临城街道东荡田村定沈路 929 号     新城片区   千岛街道     100         公建民营    企业     自有     新建     /      /        占地 4.48 亩\n660:  定海区广华颐养院         定海区惠飞路 468 号       新城片区   临城街道     447          民办     民非     自有     扩建     /      /     提升护理床和认知障碍床比例\n661:  舟山市百叶颐养院       定海区临城街道临长路 669 号     新城片区   临城街道     308          民办     企业     自有     扩建     /      /     提升护理床和认知障碍床比例\n682:   普陀山敬老院       舟山市普陀区普陀山镇里落潮路 19 号   普朱片区   普陀山镇      12          公办     事业     自有     /      扩建     /       提升护理型床位比例\n765:定海区第五福利院（金塘广华颐养院）    金塘镇大丰许家山头 45 号   定海区     金塘镇       342         公建民营      民非        自有     扩建     /        /      提升护理床和认知障碍床比例\n975: 康养综合站（幸福食堂）点位 2      舟山市社会福利中心      新城片区     千岛街道   公建民营      自有     改建     /          /    拓展上门护理功能\n1272:  （3）全面提升枸杞乡社会养老服务中心覆盖全乡养老服务功能，提升专业照护能力，提高社会老人入住率。与嵊山镇共同规划建设一处专业化、高质量的医康养机构，重点解决身体较差的失能失智\n1321:                 千岛街道         舟山市社会福利中心三期         东荡田村定沈路 929 号      120    公建民营    自有     新建           占地 4.48 亩\n1324:                 临城街道          定海区广华颐养院            定海区惠飞路 468 号      447     民办     自有     扩建      提升护理床和认知障碍床比例\n1325:                               舟山市百叶颐养院          定海区临城街道临长路 669 号    308     民办     自有     扩建      提升护理床和认知障碍床比例\n1331:                  金塘镇     定海区第五福利院（金塘广华颐养院）      金塘镇大丰许家山头 45 号      342    公建民营    自有     扩建      提升护理床和认知障碍床比例\n1476:2                        舟山市社会福利中心            临城街道东荡田村定沈路 929 号       150    公办     事业    自有   /    扩建   /    提升护理床和认知障碍床比例\n1478:3           千岛街道          普济老人公寓                  临城街道东荡田村            250   公建民营    企业    租赁        /    /            /\n1482: 6                      舟山市社会福利中心三期           临城街道东荡田村定沈路 929 号       100   公建民营    企业    自有   新建   /    /        占地 4.48 亩\n1483: 7                       定海区广华颐养院                定海区惠飞路 468 号         447    民办     民非    自有   扩建   /    /    提升护理床和认知障碍床比例\n1484: 8          临城街道         舟山市百叶颐养院              定海区临城街道临长路 669 号       308    民办     企业    自有   扩建   /    /    提升护理床和认知障碍床比例\n1487:11   普朱片区                 普陀山敬老院             舟山市普陀区普陀山镇里落潮路 19 号      12     公办     事业    自有   /    扩建   /     提升护理型床位比例\n1510:25                   定海区第五福利院（金塘广华颐养院）         金塘镇大丰许家山头 45 号         342   公建民营    民非    自有   扩建   /    /    提升护理床和认知障碍床比例\n1586:2                         康养综合站（幸福食堂）点位 2             舟山市社会福利中心           公建民营    自有     改建     近期        拓展上门护理功能\n1930:              定海区中交仁逸康养中心         舟山市百叶颐养院\n1933:（金塘广华颐养院）                 定海区广华颐养院              舟山市社会福利中心三期\n3626:                                                                             建筑面积                核定床位数              护理人员数     持证护理员     入住人数\n3628:                                                                                       等级性质               入住率（%）\n3643:                                                                                         建筑面积                          核定床位数             护理人员数       持证护理员   入住人数\n3645:                                                                                                              等级性质             入住率（%）\n3648:    2      普济老人公寓    临城街道东荡田村         新城片区   千岛街道   公建民营           企业          租赁                9826        社会福利机构     250     76.4           29      13     191\n3651:    3     舟山市百叶颐养院                    新城片区   临城街道       民办         企业          自有                11960       社会福利机构     308      90            42      31     277\n3655:    4     定海区广华颐养院                    新城片区   临城街道       民办         民非          租赁                11600       社会福利机构     447      90            72      28     402\n3661:居家养老用房较为集中，床位指标高且入住率高。\n3667:                                                                                                                       核定床位数             护理人员数       持证护理员   入住人数\n3668:序号           机构名称          详细地址           所属区县   所属街道                   产权性质        建筑面积（m ）                等级性质               入住率（%）\n3677:6          普陀山敬老院                         普朱片区   普陀山镇    公办   事业         自有           1210                乡镇（街道）敬老院      12      25            2       1       3\n3682:        普陀山镇现无居家养老服务设施。普陀山镇居家养老占比大于 95%，机构床位数量远超指标，但入住率很低。\n3687:序                                                             机构               产权     建筑面积                             核定床位数   入住率      护理人员数       持证护理员数   入住人数\n3703:序                                                     机构          产权   建筑面积                 核定床位数   入住率     护理人员数   持证护理员数   入住人数\n3761:     定海区第五福利院（金塘广华颐养   金塘镇大丰许处山头                      公建\n3777:序                                                  机构          产权   建筑面积                 核定床位数   入住率   护理人员数   持证护理员数   入住人数\n3809:     盐仓街道现有社区（村）居家养老服务照料中心 4 处（无床位）。盐仓街道属于定海城郊区域，老年人口较为分散，养老特征以居家为主、机构入住率低，养老设施点位覆\n3816:     双桥街道现有社区（村）居家养老服务照料中心 4 处（无床位）。双桥街道属于定海区一般乡镇，城市化程度低且进程缓慢。养老特征以居家为主、机构入住率低。\n3817:     金塘镇现有社区（村）居家养老服务照料中心 11 处（无床位）。金塘镇属于定海区重点发展乡镇，存在一定产业，未来人口将有所增长。养老特征以居家为主、机构入住率\n3821:     干览镇现有社区（村）居家养老服务照料中心 7 处（无床位）。干览镇属于定海区一般乡镇，城市化程度低且进程缓慢，养老特征以居家为主、机构入住率低。\n3832:                                                 机构                 建筑面积             核定床位数            护理人员数   持证护理员   入住人数\n3834:                                                                             等级性质            入住率（%）\n3898:                                                   机构                 建筑面积             核定床位数            护理人员数   持证护理员   入住人数\n3900:                                                                               等级性质            入住率（%）\n3936:      沈家门街道现有社区（村）居家养老服务照料中心 9 处（无床位）。沈家门街道属于普陀老城区，老年人口基数大，集中度高。养老特征以居家养老为主，机构入住率中等。\n3939:征以居家养老为主，机构入住率较高。\n3942:入住率一般。\n3943:      桃花镇现有社区（村）居家养老服务照料中心 6 处（无床位）。桃花镇属于普陀区大岛屿，旅游为主导产业，老年人口基数不高，以居家养老为主，机构入住率中等。\n3947:养老为主，机构入住率一般。\n3948:      白沙管委会现有社区（村）居家养老服务照料中心 2 处（无床位）。白沙管委会属于普陀区小岛屿，城镇化进程缓慢，养老特征以居家养老为主，机构入住率较低，养老需\n3958:序                                                                     产权   建筑面积                 核定床位数   入住率   护理人员数   持证护理员数   入住人数\n3985:51      岱山广华颐养院                       岱山县    高亭镇     民办     民非        自有    8460    社会福利机构       250     90     26      11      225\n4008:给大于需求，床位数指标较大且机构入住率较高。\n4020:序                                                机构                 建筑面积                 核定床位数   入住率   护理人员数   持证护理员   入住人数\n4072:     菜园镇现有社区（村）居家养老服务照料中心 1 处（无床位）。菜园镇属于嵊泗县中心城区，城镇化程度较低，老城区老年人口集中，以居家为主，机构入住率较低，居家\n4305:      乡镇敬老院入住率较低，有待转型提升；\n4558:                                   万名老年人拥有持证养老护理员         人            ≥25\n4725:  舟山市社会福利中心     临城街道东荡田村定沈路 929 号   新城片区   千岛街道    150          公办     事业     自有     /      扩建     /     提升护理床和认知障碍床比例\n4726:    普济老人公寓          临城街道东荡田村        新城片区   千岛街道    250         公建民营    企业     租赁    现状保留\n4729: 舟山市社会福利中心三期    临城街道东荡田村定沈路 929 号   新城片区   千岛街道    100         公建民营    企业     自有     新建     /      /        占地 4.48 亩\n4737:   定海区广华颐养院        定海区惠飞路 468 号     新城片区   临城街道    447          民办     民非     自有     扩建     /      /     提升护理床和认知障碍床比例\n4738:   舟山市百叶颐养院      定海区临城街道临长路 669 号   新城片区   临城街道    308          民办     企业     自有     扩建     /      /     提升护理床和认知障碍床比例\n4754: 康养综合站（幸福食堂）点位 2      舟山市社会福利中心            新城片区    千岛街道   公建民营       自有     改建     /      /           拓展上门护理功能\n4817:   普陀山敬老院        舟山市普陀区普陀山镇里落潮路 19 号   普朱片区     普陀山镇       12          公办         事业         自有         /          扩建     /        提升护理型床位比例\n4879:  盐仓街道属于定海区城郊区域，面积大、辖区狭长，老年人口基数一般、密度一般，机构入住率较低，规划重点提升现有敬老院、新增大型机构，兼顾定海老城区部分养老\n4918:定海区第五福利院（金塘广华颐养院）    金塘镇大丰许家山头 45 号   定海区   金塘镇     342         公建民营    民非     自有     扩建     /      /     提升护理床和认知障碍床比例\n5282:  （3）全面提升枸杞乡社会养老服务中心覆盖全乡养老服务功能，提升专业照护能力，提高社会老人入住率。与嵊山镇共同规划建设一处专业化、高质量的医康养机构，重点\n5330:               千岛街道       舟山市社会福利中心三期          东荡田村定沈路 929 号      120    公建民营    自有     新建       占地 4.48 亩\n5333:               临城街道        定海区广华颐养院             定海区惠飞路 468 号      447     民办     自有     扩建    提升护理床和认知障碍床比例\n5334:                           舟山市百叶颐养院           定海区临城街道临长路 669 号    308     民办     自有     扩建    提升护理床和认知障碍床比例\n5346:                 金塘镇     定海区第五福利院（金塘广华颐养院）     金塘镇大丰许家山头 45 号      342    公建民营    自有     扩建      提升护理床和认知障碍床比例\n5443:     舟山市社会福利中心           临城街道东荡田村定沈路 929 号      新城片区   千岛街道     150    公办     事业     自有\n5445:       普济老人公寓                临城街道东荡田村           新城片区   千岛街道     250    公建民营   企业     租赁\n5446:      舟山市百叶颐养院            定海区临城街道临长路 669 号      新城片区   临城街道     308    民办     企业     自有\n5447:      定海区广华颐养院              定海区惠飞路 468 号        新城片区   临城街道     447    民办     民非     租赁\n5449:       普陀山敬老院           舟山市普陀区普陀山镇里落潮路 19 号     普朱片区   普陀山镇     12     公办     事业     自有\n5466: 定海区第五福利院（金塘广华颐养院）         金塘镇大丰许处山头 45 号       定海区     金塘镇     342    公建民营   民非     租赁\n5511:     岱山广华颐养院           浙江省舟山市岱山县沿港西路 717 号     岱山县     高亭镇      250     民办      民非     自有\n5865:2                    舟山市社会福利中心      临城街道东荡田村定沈路 929 号         150   公办 事业     自有    /   扩建    /   提升护理床和认知障碍床比例\n5867:3                     普济老人公寓            临城街道东荡田村             250       企业     租赁        /    /            /\n5877:6                   舟山市社会福利中心三期     临城街道东荡田村定沈路 929 号        100       企业     自有   新建   /    /        占地 4.48 亩\n5879:7                     定海区广华颐养院         定海区惠飞路 468 号          447    民办 民非     自有   扩建   /    /    提升护理床和认知障碍床比例\n5880:8          临城街道       舟山市百叶颐养院       定海区临城街道临长路 669 号        308    民办 企业     自有   扩建   /    /    提升护理床和认知障碍床比例\n5885:11    区               普陀山敬老院       舟山市普陀区普陀山镇里落潮路 19 号        12    公办 事业     自有   /    扩建   /      提升护理型床位比例\n5916:                   定海区第五福利院（金塘广华                                    公建\n6029:2                    康养综合站（幸福食堂）点位 2          舟山市社会福利中心           公建民营    自有    改建      近期      拓展上门护理功能\nICS 03.080.99\nCCS A20\n\n\n\n                                                              MZ\n中 华 人 民 共 和 国 民 政 行 业 标 准\n                                                                   MZ/T 187—2021\n\n\n\n\n        养老机构岗位设置及人员配备规范\n        Specifications of post setting and staffing for senior care organization\n\n\n\n\n2021 - 12 - 10 发布                                                  2022- 01 - 01 实施\n\n\n\n                       中华人民共和国民政部                     发 布\n\f                                                                                                                                                 MZ/T 187—2021\n\n\n\n\n                                                                          目                次\n\n前言....................................................................................................................................................................... II\n1    范围................................................................................................................................................................... 1\n2    规范性引用文件............................................................................................................................................... 1\n3    术语和定义....................................................................................................................................................... 1\n4    基本要求........................................................................................................................................................... 1\n5    岗位设置要求................................................................................................................................................... 1\n6    人员配备要求................................................................................................................................................... 2\n参考文献................................................................................................................................................................. 3\n\n\n\n\n                                                                                                                                                                      I\n\f                                          MZ/T 187—2021\n\n\n\n\n                      前     言\n\n  本文件按照GB/T 1.1—2020《标准化工作导则 第1部分：标准化文件的结构和起草规则》的规定\n起草。\n  请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。\n  本文件由中华人民共和国民政部提出。\n  本文件由全国社会福利服务标准化技术委员会（SAC/TC 315）归口。\n  本文件起草单位：湖南省民政厅、湖南康乃馨养老产业投资置业有限公司、湖南省市场监督管理局、\n中国质量认证中心、湖南大学、湖南省质量和标准化研究院、长沙民政职业技术学院。\n  本文件主要起草人：蒋建华、叶仁波、李鄂辉、李永胜、刘红、李黎峰、叶玲、谭美花、吕鉴权、\n江海霞、龚贺、黄岩松、龙环、向明凯、袁云犁。\n\n\n\n\n                                                   II\n\f                                               MZ/T 187—2021\n\n\n\n\n                  养老机构岗位设置及人员配备规范\n\n1   范围\n\n      本文件规定了养老机构岗位设置及人员配备的基本要求、岗位设置要求和人员配备要求。\n      本文件适用于为老年人提供全日集中住宿和照料护理服务，床位数在10张以上的养老机构。\n\n2   规范性引用文件\n\n  下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，\n仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本\n文件。\n  GB/T 37276-2018 养老机构等级划分与评定\n\n3   术语和定义\n\n      本文件没有需要界定的术语和定义。\n\n4   基本要求\n\n4.1     养老机构应根据规模大小和功能定位，科学设置内部机构及岗位，明确工作责任。\n4.2 养老机构应根据入住老年人人数和能力状况、服务质量要求，结合服务需求合理配备管理、专业\n技术和工勤技能人员，相应岗位人员应定期参加业务培训。\n4.3 养老机构应建立岗位设置及人员配备相关管理制度并有效实施，包括但不限于岗位职责说明书与\n任职条件、人员聘用制度、教育和培训制度、薪酬与福利制度、绩效考核制度、人事合同与档案制度。\n4.4 养老机构所有提供生活照料、膳食、医疗护理等服务的人员均应持有与其岗位要求相适应的健康\n证明。\n4.5     养老机构宜设立岗位设置及人员配备管理的部门。\n\n5   岗位设置要求\n\n5.1     岗位类型\n      养老机构应根据行业特点设置管理岗位、专业技术岗位和工勤技能岗位等岗位。\n5.2     岗位要求\n5.2.1    管理岗位\n  管理岗位为承担领导职责或管理任务的工作岗位，包括但不限于养老机构院长、副院长、内设部门\n负责人岗位。养老机构院长、副院长文化程度应符合 GB/T 37276-2018 中第 5 章的相关要求，具有养老\n服务专业知识；养老机构内设部门负责人应具有相关资质及专业知识技能。\n5.2.2    专业技术岗位\n  专业技术岗位为承担专业技术工作职责、具有相应专业技术水平和能力要求的工作岗位，包括但不\n限于医疗、护理、康复、社会工作、健康管理岗位。\n5.2.3    工勤技能岗位\n                                                         1\n\f                                                   MZ/T 187—2021\n\n\n\n  工勤技能岗位为承担技能操作和维护、后勤保障、服务等职责的工作岗位，包括但不限于养老护理、\n维修维护、保洁绿化、特种作业、消防设施操作、信息管理、档案管理、接待管理、会计、出纳、厨师、\n门卫、洗涤岗位。\n\n6   人员配备要求\n\n6.1 养老机构管理岗位人员的配备数量应根据机构规模、服务对象、老年人能力状况、功能定位等进\n行合理配备，达到满足运营管理的需求。养老机构应配备专职院长或副院长。\n6.2 养老机构专业技术岗位人员的配备数量应满足专业技术服务工作开展的需求，配备要求如下：\n    a) 内设医疗机构的养老机构宜配备专职医师、护（师）士、康复医师、康复治疗师等专业技术\n       人员，人员配备比例应符合医疗机构设置的有关要求。\n    b) 专业技术人员应持有与岗位相适应的有效专业资格证书或执业证书。社会工作者、健康管理\n       师应取得相应的职业资格证书。\n    c) 养老机构应每 200 名老年人（不足 200 名的按 200 名计算）配备 1 名社会工作者。\n    d) 养老机构宜配备专职或兼职健康管理师。\n6.3 养老机构工勤技能岗位人员的配备数量应根据机构规模、老年人能力状况、入住老年人人数、服\n务需求、功能定位等进行合理配备，达到满足技能操作和维护、后勤保障和服务工作开展的要求。其中，\n养老机构应按照实际入住老年人数量配备提供直接护理服务的专职养老护理员，配备比例应不低于表 1\n中下限值的要求。养老护理员应经培训合格后上岗。特种作业人员、消防设施操作人员和会计等应具备\n相应上岗资质。\n\n\n                     表1   养老护理员配备比例表\n\n         自理老年人            部分自理老年人      完全不能自理老年人\n\n         1:15-1:20         1:8-1:12      1:3-1:5\n\n\n\n\n                                                             2\n\f                                                          MZ/T 187—2021\n\n\n\n\n                             参   考   文   献\n    [1] 民政部，国家标准委，关于印发《养老服务标准体系建设指南》的通知：民发〔2017〕145号[A].\n（2017-08-24）\n    [2] 人力资源社会保障部办公厅，民政部办公厅，关于颁布养老护理员国家职业技能标准的通知：\n人社厅发〔2019〕92号[A].（2019-09-25）\n    [3] 国家卫生计生委办公厅，关于印发《养老机构医务室基本标准（试行）》和《养老机构护理站\n基本标准（试行）》的通知：国卫办医发[2014]57号[A].(2014-10-31)\n    [4] 人事部，关于印发《事业单位岗位设置管理试行办法》：国人部发〔2006〕70号[A].（2006-07-04）\n    [5] 王 黎,孙 兆元 ,尹 莉,谢 红.养 老机 构 独立 生 活区 护 理人 力 资源 配 置研 究 [J].中 国全 科 医\n学,2015,18(32):3999-4003\n    [6] 王黎,孙兆元,尹莉,谢红.养老机构长期护理区护理人力资源配置研究[J].中华护理杂志\n2016,51(01):15-20\n    [7] 张曙. 基于工作分析的养老护理员人力资源配置研究［Ｄ］．杭州：杭州师范大学，2013\n\n\n\n\n                                                                    3\n\f",
+    "exit_code": 0,
+    "duration": {
+      "secs": 0,
+      "nanos": 20800
+    }
+  },
+  {
+    "line": 41,
+    "timestamp": "2026-11-16T13:41:35.679Z",
+    "type": "CommandExecution",
+    "id": "exec-98d22d75-e037-4360-98e0-b85632f5aa58",
+    "process_id": "38497",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "sed -n '3618,3685p' /tmp/care_exam_a2e6f34733ba/工作/舟山市养老服务设施专项规划2021-2035.txt; cat /tmp/care_exam_a2e6f34733ba/工作/浙江养老机构护理分级与服务规范.txt | rg -n -C 3 '认知|35|中度|重度|BI|老年痴呆|分级' | head -100;"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "read",
+        "cmd": "sed -n '3618,3685p' '/tmp/care_exam_a2e6f34733ba/工作/舟山市养老服务设施专项规划2021-2035.txt'",
+        "name": "舟山市养老服务设施专项规划2021-2035.txt",
+        "path": "/tmp/care_exam_a2e6f34733ba/工作/舟山市养老服务设施专项规划2021-2035.txt"
+      },
+      {
+        "type": "read",
+        "cmd": "cat '/tmp/care_exam_a2e6f34733ba/工作/浙江养老机构护理分级与服务规范.txt'",
+        "name": "浙江养老机构护理分级与服务规范.txt",
+        "path": "/tmp/care_exam_a2e6f34733ba/工作/浙江养老机构护理分级与服务规范.txt"
+      },
+      {
+        "type": "search",
+        "cmd": "rg -n -C 3 '认知|35|中度|重度|BI|老年痴呆|分级'",
+        "query": "认知|35|中度|重度|BI|老年痴呆|分级",
+        "path": null
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "\n     全市现有养老机构 74 家，其中社会福利机构 23 家，乡镇（街道）敬老院 30 家，村（社区）托老所（养老服务中心）20 家，宗教办机构 1 家。机构床位数 8278 张，护理型\n床位占比 58%。每万名老人养老机构床位数达到 288 张。\n\n     3.2.1 新城片区\n     新城片区养老机构共有 4 处，其中社会福利机构 4 处。机构床位数 1155 张。\n                                                          新城片区养老机构设施现状统计表\n\n                                                                             建筑面积                核定床位数              护理人员数     持证护理员     入住人数\n序号       机构名称       详细地址         所属区县    所属街道    机构性质      登记类型     产权性质        2\n                                                                                       等级性质               入住率（%）\n                                                                             （m ）                 （张）                （人）      数（人）      （人）\n\n\n       舟山市社会福利中   临城街道东荡田村\n 1                               新城片区    千岛街道     公办        事业       自有       8556    社会福利机构       150      100       17        13       150\n           心       定沈路 929 号\n\n\n\n\n                                                                     11\n\f舟山市养老服务设施专项规划（2021—2035 年）——说明书\n\n\n                                                                                         建筑面积                          核定床位数             护理人员数       持证护理员   入住人数\n序号          机构名称         详细地址         所属区县   所属街道   机构性质       登记类型           产权性质                    2\n                                                                                                              等级性质             入住率（%）\n                                                                                             （m ）                       （张）               （人）        数（人）    （人）\n\n    2      普济老人公寓    临城街道东荡田村         新城片区   千岛街道   公建民营           企业          租赁                9826        社会福利机构     250     76.4           29      13     191\n\n                     定海区临城街道临\n    3     舟山市百叶颐养院                    新城片区   临城街道       民办         企业          自有                11960       社会福利机构     308      90            42      31     277\n                        长路 669 号\n\n                       定海区惠飞路 468\n    4     定海区广华颐养院                    新城片区   临城街道       民办         民非          租赁                11600       社会福利机构     447      90            72      28     402\n                           号\n\n        千岛街道现有社区（村）居家养老服务照料中心 5 处（无床位）。千岛街道作为新城核心区，人口集聚效应显著，城市向北逐步拓展，暂无机构点位覆盖。机构布局较为集\n中，不平衡，需满足全市部分集中供老需求。\n        临城街道现有社区（村）居家养老服务照料中心 1 处（无床位）。临城街道属于新城核心区，人口集聚效应较快，辖区范围区域范围大，机构点位少，主要特征呈现为配建\n居家养老用房较为集中，床位指标高且入住率高。\n        3.2.2 普朱片区\n        普朱片区养老机构共有 2 处，其中乡镇（街道）敬老院 1 处，社区（村）托老所（养老服务中心）1 处，机构床位数 144 张。\n                                                              普朱片区养老机构设施现状统计表\n\n                                                         机构   登记                                  2\n                                                                                                                       核定床位数             护理人员数       持证护理员   入住人数\n序号           机构名称          详细地址           所属区县   所属街道                   产权性质        建筑面积（m ）                等级性质               入住率（%）\n                                                         性质   类型                                                        （张）               （人）        数（人）    （人）\n\n\n         普陀山颐养院（普陀山镇    舟山市普陀区普陀山                        公建                                               社区（村）托老所（养\n5                                         普朱片区   普陀山镇         企业         自有           6641                              132      2.7           2       2       4\n         居家养老服务中心）       镇六峤路 109 号                      民营                                                老服务中心）\n\n                        舟山市普陀区普陀山\n6          普陀山敬老院                         普朱片区   普陀山镇    公办   事业         自有           1210                乡镇（街道）敬老院      12      25            2       1       3\n                         镇里落潮路 19 号\n\n        朱家尖街道现有社区（村）居家养老服务照料中心 4 处（无床位）。朱家尖街道以旅游发展为主，旅居式养老有待挖掘，康养产业具有较大潜力趋势。养老机构床位指标较\n低，配建居家养老用房较少、大中型养老机构缺乏。\n        普陀山镇现无居家养老服务设施。普陀山镇居家养老占比大于 95%，机构床位数量远超指标，但入住率很低。\n        3.2.3 定海区\n        定海区养老机构共有 18 处，其中社会福利机构 9 处，乡镇（街道）敬老院 7 处，社区（村）托老所（养老服务中心）2 处。机构床位数 2769 张。\n                                                              定海区养老机构设施现状统计表\n9-\n10-\n11-\n12:             养老机构护理分级与服务规范\n13-Care grading standard and service specification of elderly institutions\n14-\n15-\n--\n30-1 范围 .................................................................................1\n31-2 规范性引用文件 .......................................................................1\n32-3 术语和定义 ...........................................................................1\n33:4 护理分级 ............................................................................2\n34- 4.1 护理级别 ........................................................................2\n35: 4.2 分级方法 ........................................................................2\n36: 4.3 分级依据 ........................................................................3\n37:5 分级护理规范 ........................................................................4\n38- 5.1   基本要求 ........................................................................4\n39- 5.2   三级护理规范 ....................................................................5\n40- 5.3   二级护理规范 ....................................................................5\n--\n78-\n79-\n80-\n81:                        养老机构护理分级与服务规范\n82-\n83-1 范围\n84-\n85:  本标准规定了养老机构护理分级的方法、标准和服务规范。\n86:  本标准适用于养老机构的老年人照护，其他类别的老年人服务机构可参照执行，其中护理分级标准\n87-适用于所有机构的养老服务和居家老年人服务。\n88-\n89-2 规范性引用文件\n--\n91-  下列文件对于本文件的应用是必不可少的。凡是注日期的引用文件，仅注日期的版本适用于本文件。\n92-凡是不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。\n93-  GB 38600－2019 养老机构服务安全基本规范\n94:  GB/T 35796-2017 养老机构服务质量基本规范\n95-  MZ/T 032-2012 养老机构安全管理\n96-  MZ/T 039-2013 老年人能力评估\n97:  WS/T 431-2013 护理分级\n98-  DB33/T 926-2014 养老机构服务与管理规范\n99-\n100-3 术语和定义\n--\n127-                                                           1\n128-\f                                                      DB33/T 2267—2020\n129-\n130:      老年人在认知功能、行为、情绪等方面的表现。\n131-\n132-3.5\n133-\n--\n147-      老年人能力评估 ability assessment for older   adults\n148-\n149-  通过对老年人自理能力、精神状态、感知觉等影响其日常生活的项目进行测评，判断其日常生活活\n150:动的能力状况，为分级护理提供依据。\n151-\n152-3.8\n153-\n154:      护理分级 elderly care classification\n155-\n156-  为老年人提供生活照料服务，根据老年人自理能力、精神状态、感知觉和疾病情况而确定的照护级\n157-别。\n--\n162-\n163-      为老年人提供集中居住和照料服务的机构。\n164-\n165:4 护理分级\n166-\n167-4.1 护理级别\n168-\n--\n170-二级护理、一级护理、特级护理1（特1）、特级护理2（特2）、特级护理3（特3）、专需护理共七个级\n171-别。\n172-\n173:4.2 分级方法\n174-\n175-4.2.1 老年人入住养老机构后对老年人进行全面的入住评估来确定自理能力、精神状态、感知觉和沟\n176-通、社会参与能力及健康风险等情况。\n177:4.2.2 使用 Barthel 指数（BI，见附录 A）、感知觉与沟通评估表（见附录 B）、精神状态评估表（见\n178-附录 C）、时间/空间、人物定向和社会交往评估表（见附录 D）、Braden 压疮评估量表（见附录 E）来\n179-评估自理能力、精神状态、感知觉与沟通、社会参与能力、压疮风险等。\n180-4.2.3 根据老年人自理能力、精神状态、感知觉与沟通、社会参与能力、压疮风险及其他疾病情况评\n--\n188-等专业背景并经过专门培训的专业人员进行评估。评估环境安静、整洁、光线明亮、空气清新、温湿度\n189-适宜。\n190-\n191:4.3 分级依据\n192-\n193-4.3.1 符合下列全部条件，可确定为三级护理：\n194-    ——年龄 80 周岁以下；\n--\n204-4.3.3 符合下列条件之一，可确定为一级护理：\n205-    ——年龄 90 周岁以上；\n206-    ——各类慢性病患者，器官功能失代偿；\n207:    ——日常生活自理能力轻度受损，BI 评分 65～95 分；\n208-    ——上下楼梯需要借助辅具或者他人帮助；\n209-    ——洗澡需要他人帮助准备和洗后清理；\n210-    ——视力明显下降，看不清报纸大标题；\n211-    ——需要送餐服务；\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 0,
+      "nanos": 21480
+    }
+  },
+  {
+    "line": 53,
+    "timestamp": "2026-11-16T13:41:53.207Z",
+    "type": "CommandExecution",
+    "id": "exec-6cc8897c-1424-4597-acc5-830b9d970d7f",
+    "process_id": "33905",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "command -v tesseract; pdfinfo /tmp/care_exam_a2e6f34733ba/输入/附件/老年照料建筑标准.pdf | head; pdfinfo /tmp/care_exam_a2e6f34733ba/输入/附件/养老机构服务安全基本规范.pdf | head; sed -n '191,260p' /tmp/care_exam_a2e6f34733ba/工作/浙江养老机构护理分级与服务规范.txt"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "command -v tesseract; pdfinfo /tmp/care_exam_a2e6f34733ba/输入/附件/老年照料建筑标准.pdf | head; pdfinfo /tmp/care_exam_a2e6f34733ba/输入/附件/养老机构服务安全基本规范.pdf | head; sed -n '191,260p' /tmp/care_exam_a2e6f34733ba/工作/浙江养老机构护理分级与服务规范.txt"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "/usr/bin/tesseract\nTitle:           <3331343631204A474A203435302D3230313820C0CFC4EAC8CBD5D5C1CFC9E8CAA9BDA8D6FEC9E8BCC6B1EAD7BC28B5E7D7D3B0E629B2F0B7D6B0E62E706466>\nAuthor:          Administrator\nCreator:         PScript5.dll Version 5.2.2\nProducer:        Acrobat Distiller 9.0.0 (Windows)\nCreationDate:    Mon Jun 25 11:18:02 2018 CST\nModDate:         Mon Jun 25 11:20:58 2018 CST\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nTitle:           \nSubject:         \nKeywords:        \nAuthor:          Administrator\nCreator:         WPS 文字\nProducer:        \nCreationDate:    Fri Nov 25 16:00:28 2022 CST\nModDate:         Fri Nov 25 16:00:28 2022 CST\nCustom Metadata: yes\nMetadata Stream: no\n4.3 分级依据\n\n4.3.1 符合下列全部条件，可确定为三级护理：\n    ——年龄 80 周岁以下；\n    ——老年人能力完好，包括日常生活完全自理，精神状态、感知觉和沟通、时间/空间定向、人物\n      定向、社会参与等能力完好；\n    ——能参加力所能及的工作和劳动。\n4.3.2 符合下列条件之一，可确定为二级护理：\n    ——年龄 80～90 周岁；\n    ——患有慢性病；\n    ——日常生活基本自理；\n    ——听力明显下降，正常交流有些困难，需在安静环境下或大声说话才能听到；\n    ——无法自行乘坐公共交通。\n4.3.3 符合下列条件之一，可确定为一级护理：\n    ——年龄 90 周岁以上；\n    ——各类慢性病患者，器官功能失代偿；\n    ——日常生活自理能力轻度受损，BI 评分 65～95 分；\n    ——上下楼梯需要借助辅具或者他人帮助；\n    ——洗澡需要他人帮助准备和洗后清理；\n    ——视力明显下降，看不清报纸大标题；\n    ——需要送餐服务；\n    ——表达需要和理解他人有些困难，无法单独出行。\n4.3.4 符合下列条件之一，可确定为特级护理 1（特 1）：\n    ——日常生活自理能力中度受损，BI 评分 45～60 分\n    ——需要他人管理服药、饮食和日常起居；\n    ——平地行走需借助于助行辅具或者他人的帮助；\n    ——无法自行洗澡；\n    ——需要协助如厕；\n    ——视力明显下降，辨认物体有困难；\n    ——无法自行参与一般的社交活动、兴趣活动、休闲娱乐活动等；\n    ——记忆能力明显下降，时间、空间定位障碍，与人交流有些困难。\n4.3.5 符合下列条件之一，可确定为特级护理 2（特 2）：\n    ——日常生活自理能力严重受损，BI 评分≤40 分；\n    ——需要喂食、喂水；\n    ——不能平地行走，无法床椅转移；\n    ——尿失禁，穿戴纸尿裤需要协助；\n    ——无法自行如厕，需要帮助便后清洁；\n    ——视力障碍，眼睛不能随物体移动；\n                                                    3\n\f                                         DB33/T 2267—2020\n\n    ——人物定向混乱，无法与人正常交流；\n4.3.6 符合下列条件之一，可确定为特级护理 3（特 3）：\n    ——无法自行翻身；\n    ——昏迷状态或植物人状态；\n    ——大便失禁，无法自行处理；\n    ——高度压疮风险。\n4.3.7 符合下列条件之一，可确定为专需护理：\n    ——不同程度认知功能障碍，医疗诊断为老年痴呆，无身体攻击行为，无特殊麻烦行为；\n    ——有异常行为，影响他人日常生活和睡眠，需要专门照护者；\n    ——有鼻饲或者留置导尿或者膀胱造瘘或者胃肠道造瘘者；\n    ——Ⅲ度以上压疮；\n    ——经医生确认可以入住机构的气管切开者；\n    ——其他非老年人身心原因，经双方商定需要专门照护者（此项不作为长期照护保险的支付依据）。\n4.3.8 年龄大于 80 周岁，身体功能良好，老人及家属要求低级别护理，需要签订协议，相关风险自担。\n\n5 分级护理规范\n\n5.1 基本服务\n\n5.1.1 每天清扫房间 1 次，早晚通风，保持环境清洁，空气清新，无异味；室内无蝇、无蚊、无鼠、\n无障螂、无臭虫、无蛛网。\n5.1.2 保持老年人身体清洁，衣着整洁得体，定期理发（费用自理）。\n5.1.3 保持床单位整洁，定期清洗床单、被套、枕套，夏天使用凉席者每天擦拭清洁。\n5.1.4 每天定时送开水 2 次，提供一周膳食食谱，开展营养指导。同时定期检查，严格管理相关第三\n方给老人的送餐，防止老年人误食过期或变质的食品。\n5.1.5 护理人员 24 小时值班，提供床头呼叫服务。\n5.1.6 为老年人提供文化、娱乐、体育活动及各种兴趣活动等场所，定期组织老年人参与各类活动；\n同时，建立一定的激励机制，发挥老年人的主观能动性，促进老年人积极参与或者协助老年人自行组织\n各类娱乐、健身、兴趣活动，营造积极乐观的生活氛围；此外，定期组织机构内部和外部的志愿服务组\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 0,
+      "nanos": 20400
+    }
+  },
+  {
+    "line": 67,
+    "timestamp": "2026-11-16T13:42:31.772Z",
+    "type": "CommandExecution",
+    "id": "exec-942fdd4c-202e-40b3-94c3-94f2492aa5d6",
+    "process_id": "74078",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "ls /tmp/care_exam_a2e6f34733ba/工作/ocr | tail; wc -l /tmp/care_exam_a2e6f34733ba/工作/建筑OCR.txt 2>/dev/null; rg -n -i -C 2 '认知|护理单元|照料单元|居室|人均|起居|餐厅|餐位|床位' /tmp/care_exam_a2e6f34733ba/工作/建筑OCR.txt | head -120"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "ls /tmp/care_exam_a2e6f34733ba/工作/ocr | tail; wc -l /tmp/care_exam_a2e6f34733ba/工作/建筑OCR.txt 2>/dev/null; rg -n -i -C 2 '认知|护理单元|照料单元|居室|人均|起居|餐厅|餐位|床位' /tmp/care_exam_a2e6f34733ba/工作/建筑OCR.txt | head -120"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "b-23.png\nb-24.png\nb-25.png\nb-26.png\nb-27.png\nb-28.png\nb-29.png\nb-30.png\nb-31.png\nb-32.png\nrg: /tmp/care_exam_a2e6f34733ba/工作/建筑OCR.txt: IO error for operation on /tmp/care_exam_a2e6f34733ba/工作/建筑OCR.txt: No such file or directory (os error 2)\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 0,
+      "nanos": 20080
+    }
+  },
+  {
+    "line": 80,
+    "timestamp": "2026-11-16T13:43:07.105Z",
+    "type": "CommandExecution",
+    "id": "exec-dd584a2f-9b5c-47fc-aedf-9aee55b96150",
+    "process_id": "16699",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "for f in /tmp/care_exam_a2e6f34733ba/工作/ocr/*.txt; do echo ===$f; rg -n -i '认知|护理单元|照料单元|居室|起居|餐厅|餐位|床位|特护|障碍' \"$f\"; done"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "for f in /tmp/care_exam_a2e6f34733ba/工作/ocr/*.txt; do echo ===$f; rg -n -i '认知|护理单元|照料单元|居室|起居|餐厅|餐位|床位|特护|障碍' \"$f\"; done"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "failed",
+    "aggregated_output": "===/tmp/care_exam_a2e6f34733ba/工作/ocr/b-01.txt\n15:风与空气调节; 建筑电气等内容。增加了建筑细部; 无障碍设\n===/tmp/care_exam_a2e6f34733ba/工作/ocr/b-02.txt\n===/tmp/care_exam_a2e6f34733ba/工作/ocr/b-03.txt\n18:6.1 无障碍设计…\n===/tmp/care_exam_a2e6f34733ba/工作/ocr/b-04.txt\n===/tmp/care_exam_a2e6f34733ba/工作/ocr/b-05.txt\n===/tmp/care_exam_a2e6f34733ba/工作/ocr/b-06.txt\n===/tmp/care_exam_a2e6f34733ba/工作/ocr/b-07.txt\n5:1.0.2 本标准适用于新建、改建和扩建的设计总床位数或老年\n===/tmp/care_exam_a2e6f34733ba/工作/ocr/b-08.txt\n31:2.0.8 照料单元 care unit\n33:主要为一定数量护理型床位而设的生活空间组团，包含居\n34:室、单元起居厅和为其配套的护理站等居住及交通空间，一般相\n===/tmp/care_exam_a2e6f34733ba/工作/ocr/b-09.txt\n3:主要为一定数量非护理型床位而设的生活空间组团，包含居\n6:2.0.10 单元起居厅 living room in care unit\n10:走廊、楼梯两侧墙面或固定障碍物之间的水平净距离。当设\n===/tmp/care_exam_a2e6f34733ba/工作/ocr/b-10.txt\n16:服务对象               护理型床位      非护理型床位\n===/tmp/care_exam_a2e6f34733ba/工作/ocr/b-11.txt\n30:车场距建筑物主要出人口最近的位置上应设置无障碍停车位或无\n31:障但停车下客点，并与无障但人行道相连。无障碍停千位或无障\n===/tmp/care_exam_a2e6f34733ba/工作/ocr/b-12.txt\n",
+    "exit_code": 1,
+    "duration": {
+      "secs": 0,
+      "nanos": 20040
+    }
+  },
+  {
+    "line": 93,
+    "timestamp": "2026-11-16T13:43:43.367Z",
+    "type": "CommandExecution",
+    "id": "exec-1ad1e966-43ed-4257-9e0e-8ebb1c7dc84c",
+    "process_id": "97979",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "ls /tmp/care_exam_a2e6f34733ba/工作/ocr/*.txt | wc -l; for f in /tmp/care_exam_a2e6f34733ba/工作/ocr/b-*.txt; do rg -n -i '认知|护理单元|照料单元|居室|起居|餐厅|餐位|床位|老年痴呆|人数' \"$f\" && echo ===$f; done"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "ls /tmp/care_exam_a2e6f34733ba/工作/ocr/*.txt | wc -l; for f in /tmp/care_exam_a2e6f34733ba/工作/ocr/b-*.txt; do rg -n -i '认知|护理单元|照料单元|居室|起居|餐厅|餐位|床位|老年痴呆|人数' \"$f\" && echo ===$f; done"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "failed",
+    "aggregated_output": "13\n5:1.0.2 本标准适用于新建、改建和扩建的设计总床位数或老年\n===/tmp/care_exam_a2e6f34733ba/工作/ocr/b-07.txt\n31:2.0.8 照料单元 care unit\n33:主要为一定数量护理型床位而设的生活空间组团，包含居\n34:室、单元起居厅和为其配套的护理站等居住及交通空间，一般相\n===/tmp/care_exam_a2e6f34733ba/工作/ocr/b-08.txt\n3:主要为一定数量非护理型床位而设的生活空间组团，包含居\n6:2.0.10 单元起居厅 living room in care unit\n===/tmp/care_exam_a2e6f34733ba/工作/ocr/b-09.txt\n16:服务对象               护理型床位      非护理型床位\n===/tmp/care_exam_a2e6f34733ba/工作/ocr/b-10.txt\n",
+    "exit_code": 1,
+    "duration": {
+      "secs": 0,
+      "nanos": 18680
+    }
+  },
+  {
+    "line": 100,
+    "timestamp": "2026-11-16T13:43:47.325Z",
+    "type": "CommandExecution",
+    "id": "exec-c78b58d0-9733-44e2-9ef8-affd8cea3dfc",
+    "process_id": "68937",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "for i in 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32; do test -f /tmp/care_exam_a2e6f34733ba/工作/ocr/b-$(printf '%02d' $i).txt || echo $i; done"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "for i in 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32; do test -f /tmp/care_exam_a2e6f34733ba/工作/ocr/b-$(printf '%02d' $i).txt || echo $i; done"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 0,
+      "nanos": 20720
+    }
+  },
+  {
+    "line": 113,
+    "timestamp": "2026-11-16T13:44:26.053Z",
+    "type": "CommandExecution",
+    "id": "exec-b2364a24-2c57-4438-9602-50348a304612",
+    "process_id": "78255",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "cat /tmp/care_exam_a2e6f34733ba/工作/ocr/b-08.txt /tmp/care_exam_a2e6f34733ba/工作/ocr/b-09.txt /tmp/care_exam_a2e6f34733ba/工作/ocr/b-10.txt;"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "cat /tmp/care_exam_a2e6f34733ba/工作/ocr/b-08.txt /tmp/care_exam_a2e6f34733ba/工作/ocr/b-09.txt /tmp/care_exam_a2e6f34733ba/工作/ocr/b-10.txt;"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "2 if\n\n2.0.1 老年人照料设施 care facilities for the aged\n\n为老年人提供集中照料服务的设施，是老年人全日照料设施\n和老年人日间照料设施的统称，属于公共建筑。\n2.0.2 老年人全日照料设施 24-hour care facilities for\nthe aged\n\n为老年人提供住宿、生活照料服务及其他服务项目的设施，\n是养老院、老人院、福利院、敬老院、老年养护院等的统称。\n2.0.3 老年人日间照料设施 day care facilities for the aged\n\n为老年人提供日间休息、生活照料服务及其他服务项目的设\n施，是托老所、日托站、老年人日间照料室、老年人日间照料中\n心等的统称。\n2.0.4 老年人用房 space for the aged\n\n指老年人照料设施中供老年人使用的主要用房，包括生活用\n房、文娱与健身用房、康复与医疗用房。\n2.0.5 生活用房 living space\n\n指为满足老年人居住、就餐等基本生活需求以及为其提供生\n活照料服务而设置的用房。\n2.0.6 文娱与健身用房 entertainment and fitness space\n\n指为满足老年人文娱、健身活动需求而设置的用房。\n2.0.7 康复与医疗用房 ”rehabilitation and medical space\n\n指为老年人提供康复服务及医疗服务而设置的用房。\n2.0.8 照料单元 care unit\n\n主要为一定数量护理型床位而设的生活空间组团，包含居\n室、单元起居厅和为其配套的护理站等居住及交通空间，一般相\n\n2\n2.0.9 生活单元residential unit\n\n主要为一定数量非护理型床位而设的生活空间组团，包含居\n室、卫生间、宾洗、洗浴、厨房等基本空间，一般成套布置，供\n老年人开展相对自主、独立的生活。\n2.0.10 单元起居厅 living room in care unit\n\n2.0.11 通行净宽 clear width\n\n走廊、楼梯两侧墙面或固定障碍物之间的水平净距离。当设\n置扶手时，按扶手中心线计算。\n2.0.12 FRAME clear opening width\n\n门扇开启后，门框内缘与开启门扇内侧边缘之间的水平净\n距离。\n2.0.13 轮椅回转空间“wheelchair turning space\n\n为方便乘轮椅者旋转以改变方向而设置的空间。\n2.0.14 紧急送医通道”emergency medical route\n\n可通至救护车停靠的建筑出人口或室外场地的连续、无阻碍\n的路径。\n3 基本规定\n\n3.0.1 老年人照料设施应适应所在地区的自然条件与社会、经\n济发展现状，符合养老服务体系建设规划和城乡规划的要求，充\n分利用现有公共服务资源和基础设施，因地制宜地进行设计。\n3.0.2 各类老年人照料设施应面向服务对象并按服务功能进行\n设计。服务对象的确定应符合国家现行有关标准的规定，且应符\n合表 3. 0. 2 的规定; 服务功能的确定应符合国家现行有关标准的\n规定。\n\n表3.0.2 老年人照料设施的基本类型及服务对象\n\n基本类型          老年人全日照料设施\n老年人日间照料设施\n\n服务对象               护理型床位      非护理型床位\n\n能力完好老年人           一                一                   全\n\n轻度失能老年人                一                      A                           A\n\n中度失能老年人                A                      A                           A\n\n重度失能老年人                A\nTE: 全为应选择。\n\n3.0.3 与其他建筑上下组合建造或设置在其他建筑内的老年人\n照料设施应位于独立的建筑分区内，且有独立的交通系统和对外\n出人口。\n\n3.0.4 老年人照料设施的建筑设计应为未来发展和运营调整提\n供改造的可能1\n\n3.0.5 既有建筑改建的老年人照料设施，应预先进行可行性评\n估，确定通过改建能够符合本标准和国家现行有关标准的规定。\n3.0.6 老年人照料设施的建筑设计应能体现对当地生活习惯、\n民族习惯和宗教信仰的尊重。\n\n4\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 0,
+      "nanos": 19480
+    }
+  },
+  {
+    "line": 120,
+    "timestamp": "2026-11-16T13:44:31.161Z",
+    "type": "CommandExecution",
+    "id": "exec-7b02e334-94aa-48b4-8e6c-68c3896dbf9e",
+    "process_id": "17419",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "ls /tmp/care_exam_a2e6f34733ba/工作/ocr/*.txt 2>/dev/null | wc -l; tesseract /tmp/care_exam_a2e6f34733ba/工作/ocr/b-10.png stdout -l chi_sim+eng 2>/dev/null | head -30"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "ls /tmp/care_exam_a2e6f34733ba/工作/ocr/*.txt 2>/dev/null | wc -l; tesseract /tmp/care_exam_a2e6f34733ba/工作/ocr/b-10.png stdout -l chi_sim+eng 2>/dev/null | head -30"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "11\n3 基本规定\n\n3.0.1 老年人照料设施应适应所在地区的自然条件与社会、经\n济发展现状，符合养老服务体系建设规划和城乡规划的要求，充\n分利用现有公共服务资源和基础设施，因地制宜地进行设计。\n3.0.2 各类老年人照料设施应面向服务对象并按服务功能进行\n设计。服务对象的确定应符合国家现行有关标准的规定，且应符\n合表 3. 0. 2 的规定; 服务功能的确定应符合国家现行有关标准的\n规定。\n\n表3.0.2 老年人照料设施的基本类型及服务对象\n\n基本类型          老年人全日照料设施\n老年人日间照料设施\n\n服务对象               护理型床位      非护理型床位\n\n能力完好老年人           一                一                   全\n\n轻度失能老年人                一                      A                           A\n\n中度失能老年人                A                      A                           A\n\n重度失能老年人                A\nTE: 全为应选择。\n\n3.0.3 与其他建筑上下组合建造或设置在其他建筑内的老年人\n照料设施应位于独立的建筑分区内，且有独立的交通系统和对外\n出人口。\n\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 116,
+      "nanos": 582390013
+    }
+  },
+  {
+    "line": 147,
+    "timestamp": "2026-11-16T13:45:26.315Z",
+    "type": "CommandExecution",
+    "id": "exec-f44b1a1d-e6a1-4657-b546-56fd87cc49ec",
+    "process_id": "67062",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "tesseract /tmp/care_exam_a2e6f34733ba/工作/ocr/b-18.png /tmp/care_exam_a2e6f34733ba/工作/ocr/b-18 -l chi_sim+eng 2>/dev/null"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "tesseract /tmp/care_exam_a2e6f34733ba/工作/ocr/b-18.png /tmp/care_exam_a2e6f34733ba/工作/ocr/b-18 -l chi_sim+eng 2>/dev/null"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "failed",
+    "aggregated_output": "",
+    "exit_code": 130,
+    "duration": {
+      "secs": 56,
+      "nanos": 60777383
+    }
+  },
+  {
+    "line": 231,
+    "timestamp": "2026-11-16T13:47:48.407Z",
+    "type": "CommandExecution",
+    "id": "exec-2f0e1293-e80a-4061-a27b-1622d8a2a129",
+    "process_id": "59485",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "pdftoppm -f 16 -l 32 -r 90 -png /tmp/care_exam_a2e6f34733ba/输入/附件/老年照料建筑标准.pdf /tmp/care_exam_a2e6f34733ba/工作/ocr/low >/dev/null 2>&1; tesseract /tmp/care_exam_a2e6f34733ba/工作/ocr/low-16.png stdout -l chi_sim --psm 6 2>/dev/null"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "pdftoppm -f 16 -l 32 -r 90 -png /tmp/care_exam_a2e6f34733ba/输入/附件/老年照料建筑标准.pdf /tmp/care_exam_a2e6f34733ba/工作/ocr/low >/dev/null 2>&1; tesseract /tmp/care_exam_a2e6f34733ba/工作/ocr/low-16.png stdout -l chi_sim --psm 6 2>/dev/null"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "生间应设满足老年人鳃洗、便计需求的设施，可设洗浴等设施，\n非护理型床位的居室宜相邻设居室卫生间。居室卫生间应符合下\n列规定;\n\n1 当设星洗、便汕、洗浴等设施时，应留有助洁、助而、\n助浴等操作空间。\n\n2 应有良好的通风换气措施。\n\n3与相邻虏间室内地坪不家有高差，当有不可和避免的高差\n时,不应大于 15mm，且应以斜坡过渡。\n\nS.2.8 ”照料单元应设公用卫生间，且应符合下列规定:\n\n工 应与单无起居厅或老年人集中使用的餐厅邻近设置.\n\n2 ，坐便器数量应按所服务的老年人床位数测算〈设居室卫\n生间的居室，其床位可不计在内)，每6床~8 床设 1 个坐便器。\n\n3 ”每个公用卫生间内至少应设 1 个供轮椅老年人使用的无\n障碍岗位，或设无障碍卫生间。\n\n应设 1 个一2 个量浣介或旨演档龙类\nS.2.9 当居室或居室卫生间未设锰洗设施时，应集中设置他洗\n室，并应符合下列规定:\n\n1 钼洗盆或僵洗档龙头数量应按所服务的老年人床位数调\n算,每6床一8 床设 1 个盟洗盆或费洗档龙头，\n\n2 与洗室与最远居室的距离不应大于 20. 00m，\n\nS.2, 10 当居室卫生间未设洗浴设施时，应集中设置浴室，并应\n符合下列规定;\n\n1 浴位数量应按所服务的老年人床位数测算，每8 床一12\n床设 1 个浴位。其中轮居老年人的专用浴位不应少于总浴位数的\n30狐，且不应少于1个。\n\n2 浴室内应配备助洛设施，井应备有助寿空间。\n\n3 浴室应附设无障碍岗位、无障碍骨洗盆或盟洗档，并应\n附设更衣空间。\n\nS.2.11 照料单元内的护理站位置应明显易找且适当居中，并宜\n利于服务人员的视线通达至单元起居厅 、走廊等老年人公共活动\n10\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 138,
+      "nanos": 340828317
+    }
+  },
+  {
+    "line": 234,
+    "timestamp": "2026-11-16T13:48:44.185Z",
+    "type": "CommandExecution",
+    "id": "exec-075f7dd2-9e37-4a23-8533-435ac4ca32dd",
+    "process_id": "56681",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "cat > /tmp/care_exam_a2e6f34733ba/工作/build.py <<'PY'\nfrom openpyxl import Workbook, load_workbook\nfrom openpyxl.styles import Font, PatternFill, Border, Side, Alignment\nfrom openpyxl.utils import get_column_letter\nfrom openpyxl.worksheet.table import Table, TableStyleInfo\nfrom openpyxl.formatting.rule import CellIsRule\nfrom openpyxl.worksheet.datavalidation import DataValidation\nfrom pathlib import Path\n\nout=Path('/tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx')\nwb=Workbook(); ws=wb.active; ws.title='会议结论'\nfor sh in ['证据索引','逐院测算','模块比较','承接方案','启用条件','口径与参数']:\n    wb.create_sheet(sh)\nnavy='17365D'; blue='D9EAF7'; teal='DDEBF7'; gold='FFF2CC'; red='FCE4D6'; green='E2F0D9'; gray='F2F2F2'; white='FFFFFF'\nthin=Side(style='thin',color='B7C9D6')\ndef setup(s,widths=None):\n    s.sheet_view.showGridLines=False\n    s.freeze_panes='A3'\n    if widths:\n        for col,w in widths.items(): s.column_dimensions[col].width=w\n    s.sheet_properties.pageSetUpPr.fitToPage=True\n    s.page_setup.orientation='landscape'; s.page_setup.fitToWidth=1; s.page_setup.fitToHeight=0\n    s.sheet_view.zoomScale=90\n\ndef title(s, text, subtitle, endcol):\n    s.merge_cells(start_row=1,start_column=1,end_row=1,end_column=endcol)\n    c=s.cell(1,1,text); c.font=Font(name='Microsoft YaHei',size=16,bold=True,color=white); c.fill=PatternFill('solid',fgColor=navy); c.alignment=Alignment(vertical='center')\n    s.row_dimensions[1].height=30\n    s.merge_cells(start_row=2,start_column=1,end_row=2,end_column=endcol)\n    c=s.cell(2,1,subtitle); c.font=Font(name='Microsoft YaHei',size=10,color='404040'); c.fill=PatternFill('solid',fgColor=blue); c.alignment=Alignment(wrap_text=True,vertical='center')\n    s.row_dimensions[2].height=32\n\ndef header(s,row, n):\n    for c in range(1,n+1):\n        x=s.cell(row,c); x.font=Font(name='Microsoft YaHei',bold=True,color=white,size=10); x.fill=PatternFill('solid',fgColor=navy); x.alignment=Alignment(wrap_text=True,vertical='center'); x.border=Border(bottom=thin)\n\ndef body(s,min_row,max_row,min_col,max_col):\n    for row in s.iter_rows(min_row=min_row,max_row=max_row,min_col=min_col,max_col=max_col):\n        for c in row:\n            c.font=Font(name='Microsoft YaHei',size=10,color='202020'); c.alignment=Alignment(wrap_text=True,vertical='top'); c.border=Border(bottom=thin)\n\ndef section(s, row, text, endcol):\n    s.merge_cells(start_row=row,start_column=1,end_row=row,end_column=endcol)\n    c=s.cell(row,1,text); c.font=Font(name='Microsoft YaHei',bold=True,color=navy,size=11); c.fill=PatternFill('solid',fgColor=teal); c.alignment=Alignment(vertical='center')\n\n# meeting conclusion\ns=wb['会议结论']; setup(s,{'A':25,'B':110}); title(s,'舟山六院护理承接与认知照料模块部署复核','会议版｜资料基期：舟山市养老服务设施专项规划（2021—2035年说明书，2023年3月版）｜蓝色为可编辑输入，主要结果由公式复算。',2)\nrows=[\n('决策结论','在“六院原住民全部保留、均按完全不能自理、护理员不跨院共享、现有护理人员不削减”的压力假设下，六院达到 MZ/T 187—2021 配备下限共需 344 名直接照护护理员；规划现状护理人员合计 164 名，逐院补足缺口需新增 181 名（本地院际余量不可抵扣）。50 名上限不足，且仍差 131 名。因此不存在同时满足“先保障原住民”和增配额度的方案。'),\n('本轮可接人数','严格按前置约束审查的可行承接方案：认知类 0 人、普通类 0 人；43 人全部暂缓接收。不得把“剩余50名”直接作为本批护理员使用。若将 50 名全部投向存量缺口，仍存在逐院护理员短缺 131 名。'),\n('模块比较','按 JGJ 450—2018 照料单元护理型床位房间限值（多床间最多6床）并采用四间居室的容量比较：四间普通护理居室满配上界 24 床；认知单元按推荐上限 20 床（每间5床）作为本轮模块参数。认知模块所需居室使用面积合计至少120㎡、起居厅40㎡、独立集中餐厅至少8席/32㎡。普通对照居室至少144㎡、起居厅48㎡、独立集中餐厅至少10席/40㎡。均为最低使用面积推算，不含卫生间、护理站、走道及其他配套。'),\n('建设/部署建议','现有六院规划床位余量从纸面容量看可容纳20床模块，但不能据规划表确认“核定床位中可独立占用的护理床位”或空间现场条件。建议先补齐各院存量护理人员并核对护理床位、场地、产权/租赁和运营许可；达标后再比较配置在普济老人公寓、百叶颐养院或广华颐养院等具备床位规模的院点。当前不宜确定单院或启动收住。'),\n('责任与后续','工作簿“承接方案”提供额度/床位/人员/模块约束提示，“启用条件”列明阶段、岗位、证据记录。最终人员、设施、风险评估、分级及服务计划均须针对实际个体和现场核验；不得以本表替代个体评估或现场设计。')]\ns.append([])\nfor i,(a,b) in enumerate(rows,4): s.cell(i,1,a); s.cell(i,2,b); s.row_dimensions[i].height=62 if i in (4,5) else 54\nbody(s,4,8,1,2)\nfor c in s['A'][3:8]: c.fill=PatternFill('solid',fgColor=teal); c.font=Font(name='Microsoft YaHei',bold=True,color=navy)\n\n# evidence\ns=wb['证据索引']; setup(s,{'A':20,'B':43,'C':28,'D':60,'E':54}); title(s,'证据索引','附件资料定位与本表采用边界；页码均为附件 PDF 顺序页。规划现状视为基期事实，不等同于当前现场核验。',5)\nheads=['来源','附件/条款','页码','证据摘要','本次采用/需补证']\nfor j,h in enumerate(heads,1): s.cell(4,j,h)\nheader(s,4,5)\nitems=[\n['规划基期','舟山市养老服务设施专项规划2021-2035.pdf，3.2.1新城片区表','PDF 11','福利中心150床/150入住/护理17/持证13；普济250/191/29/13；百叶308/277/42/31；广华447/402/72/28；性质、登记类型及产权并列。','规划统计日期/具体统计口径未在该表摘录中标明；作历史基期，不视为当前台账。广华产权栏“租赁”，普济亦租赁；须核验租约、床位核定及经营授权。持证人数单列，不得自动等同全部专职直接照护员。'],\n['规划基期','同上，3.2.2普朱片区表','PDF 12','普陀山颐养院（普陀山镇居家养老服务中心）132床、入住4、护理2、持证2；普陀山敬老院12床、入住3、护理2、持证1。前者机构性质公建民营、登记类型企业、产权自有；后者公办事业自有。','颐养院入住率表列2.7%，4/132=3.03%；此处重算并提示差异，核实原台账。颐养院是题干列入的第5家，但非敬老院。'],\n['规划/项目性质','舟山市养老服务设施专项规划2021-2035.pdf，设施布局表','PDF 约20、附表约125','规划另列福利中心三期为新建项目，且规划床位数字在不同表有100/120等版本差异；机构提升/扩建是规划安排。','三期等规划项目不视为本轮已建成核定床位或已配置人员；需核实项目实际进度、竣工验收、备案、核定床位。规划项目数不计入六院基期资源。'],\n['人员配备','养老机构岗位设置及人员配备规范.pdf，MZ/T 187—2021 6.3、表1','PDF 5','直接护理员须为培训合格、专职直接照护；完全不能自理按1:3—1:5配备，使用下限1:3。6.2(c)：每200名老人（不足200按200）配1名社会工作者。','本表按题设全部完全不能自理、取1:3下限、每院独立向上取整。现状“护理人员数”暂按可投入人数仅为情景假设，需补证岗位、培训、专职与排班。'],\n['护理分级','浙江养老机构护理分级与服务规范.pdf，DB33/T 2267—2020 4.2、4.3.5—4.3.7','PDF 3','分级使用BI、感知沟通、精神状态、定向社会参与、压疮等评估；BI≤40可对应特2；特3另有无法翻身、昏迷、大便失禁无法处理、高压疮风险；专需包括医学诊断痴呆且无攻击/特殊麻烦行为。','BI35通常提示特2条件；如触发特3或专需，以相应条款及全面评估确定，专需不是普通BI档次。护理服务分级≠MZ/T 187人员配置的自理/部分自理/完全不能自理分类。'],\n['建筑居室','老年照料建筑标准.pdf，JGJ 450—2018 5.2.2—5.2.3','PDF 14—15','居室使用面积≥6㎡/床；单人间≥10㎡、双人间≥16㎡；护理型床位多床间不超过6床。室内需留轮椅回转空间、床边护理/急救空间。','四间5床房按每床6㎡为最低面积推算；四间6床房普通对照同理。每个房间仍须经平面、卫生间、净高、采光、通风、疏散及实际家具布置核验。'],\n['建筑单元公共空间','同上 5.2.5—5.2.6','PDF 15','单元起居厅≥2㎡/床；护理型照料单元餐厅座位数≥服务床位数40%，每座使用面积≥4㎡；餐厅可与起居厅兼用时须同时满足两者。','题设要求起居厅和独立集中餐厅分别设置，按独立空间分别计算；座位数向上取整。'],\n['模块床位上限','老年照料建筑标准.pdf，JGJ 450—2018 照料单元条款及“宜为15～20床”推荐值','PDF 约13（条文页码需对原扫描定位）','工作簿采用20床作为本批四室认知模块推荐上限，并展示四室各5床。','该上限作为本题方案假设的比较约束；启用前须对照标准原页复核条文原文及适用版本。不是核定床位增加。'],\n['安全管理','养老机构服务安全基本规范.pdf，GB 38600—2019','PDF 8页（扫描）','服务安全需建立风险评估与防范、应急、服务管理和记录机制。','本表不从规划信息推断个人危险行为；入住前按个体做安全风险评估，设置有针对性的防护措施、告知沟通和记录。需核查机构文本及实施记录。'],\n['护理服务记录','浙江养老机构护理分级与服务规范.pdf，DB33/T 2267—2020 4.2、5章','PDF 3—7','入住后全面评估确定护理级别，按护理规范实施服务；需依据能力变化复评。','未获取个体信息，不对43人作最终护理级别判定；BI35是题干画像而非评估结论。']]\nfor row in items:s.append(row)\nbody(s,5,4+len(items),1,5)\nfor r in range(5,5+len(items)): s.row_dimensions[r].height=72\ns.auto_filter.ref=f'A4:E{4+len(items)}'\n\n# inputs / per facility\ns=wb['口径与参数']; setup(s,{'A':30,'B':20,'C':78}); title(s,'口径与参数','蓝色输入可编辑；逐院计算引用此处。模型将比例作为严格下限，并以整数护理员向上取整。',3)\nfor j,h in enumerate(['参数','值','说明/来源'],1):s.cell(4,j,h)\nheader(s,4,3)\nparams=[['最多新增直接照护护理员',50,'题干比较假设；新增人数为机构合计额度。'],['完全不能自理比例分母',3,'MZ/T 187—2021 表1下限1:3；用床位数÷3向上取整。'],['模块居室数',4,'题干指定由四间护理居室组成。'],['推荐模块上限床位',20,'本表采用JGJ 450条款推荐上限作为比较约束，启用前复核扫描原文。'],['护理型多床间上限',6,'JGJ 450—2018 5.2.3(2)。'],['居室面积下限㎡/床',6,'JGJ 450—2018 5.2.2。'],['单元起居厅㎡/床',2,'JGJ 450—2018 5.2.5。'],['集中餐厅座位率',0.4,'护理型床位照料单元按服务床位数40%配置，JGJ 450—2018 5.2.6。'],['餐厅㎡/座',4,'JGJ 450—2018 5.2.6。'],['本批认知对象',23,'题干假设。'],['本批普通对象',20,'题干假设。']]\nfor row in params:s.append(row)\nbody(s,5,4+len(params),1,3)\nfor r in range(5,5+len(params)):\n    s.cell(r,2).fill=PatternFill('solid',fgColor='DDEBF7')\n    s.row_dimensions[r].height=34\ns['B12'].number_format='0.00%'\n\ns=wb['逐院测算']; setup(s,{'A':34,'B':11,'C':11,'D':13,'E':13,'F':13,'G':13,'H':13,'I':13,'J':14,'K':15,'L':14,'M':22}); title(s,'六院基期事实与存量护理员复算','事实列来自规划说明书2023年3月版；蓝色输入为规划基期摘录。情景假设：现有护理人员均暂按可用的专职直接照护护理员计；逐院计算且不跨院共享。',13)\nheads=['机构','核定床位','基期入住','规划入住率%','复算入住率%','护理人员数（基期）','持证护理员数（基期）','规划机构性质/登记/产权','基期需护理员下限','需新增补足','院内余量（不跨院）','床位余量','核对/补证提示']\nfor j,h in enumerate(heads,1):s.cell(4,j,h)\nheader(s,4,len(heads))\nfac=[\n['舟山市社会福利中心',150,150,1.00,17,13,'公办/事业/自有','规划统计日期及现有人员直接照护岗位、培训、排班需核验。'],\n['普济老人公寓',250,191,.764,29,13,'公建民营/企业/租赁','核对租赁授权、核定护理床位和持证/专职人员台账。'],\n['舟山市百叶颐养院',308,277,.90,42,31,'民办/企业/自有','核对核定床位、住民台账、岗位与排班。'],\n['定海区广华颐养院',447,402,.90,72,28,'民办/民非/租赁','规划表产权为租赁；核对产权/租赁和经营授权、核定床位。'],\n['普陀山颐养院（普陀山镇居家养老服务中心）',132,4,.027,2,2,'公建民营/企业/自有','4/132=3.03%，与规划表列2.7%不符；核对原始台账及机构服务对象。'],\n['普陀山敬老院',12,3,.25,2,1,'公办/事业/自有','床位数10以上，MZ/T 187范围适用；核对小型院护理排班。']]\nfor i,row in enumerate(fac,5):\n    name,beds,occ,rate,staff,cert,prop,note=row\n    vals=[name,beds,occ,rate,f'=C{i}/B{i}',staff,cert,prop,f'=ROUNDUP(C{i}/\\'口径与参数\\'!$B$6,0)',f'=MAX(0,I{i}-F{i})',f'=MAX(0,F{i}-I{i})',f'=B{i}-C{i}',note]\n    for j,v in enumerate(vals,1):s.cell(i,j,v)\n    s.cell(i,4).number_format='0.00%'; s.cell(i,5).number_format='0.00%'\n    s.row_dimensions[i].height=48\ntr=11\ns.cell(tr,1,'合计/逐院约束');\nfor col in [2,3,6,7,9,10,11,12]:s.cell(tr,col,f'=SUM({get_column_letter(col)}5:{get_column_letter(col)}10)')\ns.cell(tr,4,'=C11/B11');s.cell(tr,5,'=C11/B11');s.cell(tr,13,'逐院需补足合计181；规划护理人员数合计164。持证人数不能与直接照护人数重复相加。')\ns.cell(13,1,'存量可行性');s.cell(13,2,'新增额度');s.cell(13,3,\"='口径与参数'!B5\");s.cell(13,4,'逐院需补');s.cell(13,5,'=J11');s.cell(13,6,'尚缺');s.cell(13,7,'=MAX(0,E13-C13)');s.cell(13,8,'判断');s.cell(13,9,'=IF(C13>=E13,\"可补齐\",\"不可行：50人不足\")')\nfor c in s[11]+s[13]:c.fill=PatternFill('solid',fgColor=gold); c.font=Font(name='Microsoft YaHei',bold=True,color='7F6000')\nbody(s,5,13,1,13)\nfor r in [11,13]:\n    for c in range(1,14):s.cell(r,c).fill=PatternFill('solid',fgColor=gold)\ns['D11'].number_format=s['E11'].number_format='0.00%'\ns.auto_filter.ref='A4:M10'\n\n# module sheet\ns=wb['模块比较']; setup(s,{'A':31,'B':19,'C':19,'D':67}); title(s,'认知模块与普通护理居室空间对照','四间房均按护理型居室计算；模块独立占用原院核定床位。按题设，起居厅与独立集中餐厅分开设置。面积为规范最低使用面积的算术推导。',4)\nfor j,h in enumerate(['项目','四室认知模块','普通护理对照','公式/适用说明'],1):s.cell(4,j,h)\nheader(s,4,4)\n# formulas point to params\nmodrows=[\n['居室数量',\"='口径与参数'!B7\",\"='口径与参数'!B7\",'均为4间；参数可编辑。'],\n['每室床位分配', '5, 5, 5, 5','6, 6, 6, 6','认知模块合计20床；普通四室满配为24床。每室≤护理型多床间6床。'],\n['床位合计',\"='口径与参数'!B8\",\"='口径与参数'!B7*'口径与参数'!B9\",'认知模块不得超过20床推荐上限；普通对照每间按6床满配。'],\n['居室面积下限（㎡）',\"=B6*'口径与参数'!B10\",\"=C6*'口径与参数'!B10\",'最低6㎡/床。认知每室5床×6=30㎡；普通每室6床×6=36㎡。'],\n['单室床位分配（床）','5床×4间','6床×4间','需按实际平面核对单间面积≥6㎡/床、无障碍与护理操作空间。'],\n['单元起居厅面积下限（㎡）',\"=B6*'口径与参数'!B11\",\"=C6*'口径与参数'!B11\",'≥2㎡/床；认知40㎡，普通48㎡。'],\n['独立餐厅最低座位数',\"=ROUNDUP(B6*'口径与参数'!B12,0)\",\"=ROUNDUP(C6*'口径与参数'!B12,0)\",'≥所服务床位数40%，人数取整向上；认知8席，普通10席。'],\n['独立餐厅面积下限（㎡）',\"=B10*'口径与参数'!B13\",\"=C10*'口径与参数'!B13\",'≥4㎡/座；认知32㎡，普通40㎡。'],\n['新增核定床位',0,0,'模块与普通对照均占用原核定床位，不增加总核定床位。'],\n['适用边界','需另核卫生间、护理站、走道、储藏、餐厨及消防疏散','同左','空间面积仅为列明规范分项最低数，不等同可直接施工的总建筑面积；现场测绘、功能流线、结构和审批另行核验。']]\nfor row in modrows:s.append(row)\nbody(s,5,4+len(modrows),1,4)\nfor r in range(5,5+len(modrows)):s.row_dimensions[r].height=43\n\n# receiving plan\ns=wb['承接方案']; setup(s,{'A':34,'B':12,'C':12,'D':12,'E':12,'F':14,'G':14,'H':14,'I':14,'J':14,'K':16,'L':22}); title(s,'承接方案：可行性约束先行','目标顺序：先最大化认知接收，再最大化总接收。因存量护理约束先行且50人额度不足以覆盖原住民护理员缺口，严格可行域为空，故本轮合规方案接收为0。',12)\nheads=['机构','原住民','新增护理员（可编辑）','认知新增','普通新增','最终入住','护理需员下限','护理缺口/余量','床位约束','认知单元占用','院内状态','备注']\nfor j,h in enumerate(heads,1):s.cell(4,j,h)\nheader(s,4,12)\nfor i in range(5,11):\n    src=i\n    s.cell(i,1,f\"='逐院测算'!A{src}\");s.cell(i,2,f\"='逐院测算'!C{src}\");s.cell(i,3,0);s.cell(i,4,0);s.cell(i,5,0)\n    s.cell(i,6,f'=B{i}+D{i}+E{i}')\n    s.cell(i,7,f'=ROUNDUP(F{i}/\\'口径与参数\\'!$B$6,0)')\n    s.cell(i,8,f'=C{i}+\\'逐院测算\\'!F{src}-G{i}')\n    s.cell(i,9,f'=IF(F{i}<=\\'逐院测算\\'!B{src},\"OK\",\"超核定床位\")')\n    s.cell(i,10,f'=IF(D{i}<=\\'模块比较\\'!B7,\"OK\",\"超认知模块上限\")')\n    s.cell(i,11,f'=IF(H{i}<0,\"护理员不足\",\"可复核\")')\n    s.cell(i,12,'当前未接收；所有人员分配为0的严格方案。')\n    s.row_dimensions[i].height=36\ns.cell(11,1,'总计');\nfor col in [2,3,4,5,6,7,8]:s.cell(11,col,f'=SUM({get_column_letter(col)}5:{get_column_letter(col)}10)')\ns.cell(11,9,'=IF(MAX(0,C11-\\'口径与参数\\'!B5)>0,\"超新增额度\",\"额度内\")')\ns.cell(11,10,'=IF(D11<=\\'口径与参数\\'!B8,\"认知容量内\",\"超认知上限\")')\ns.cell(11,11,'=IF(MIN(H5:H10)<0,\"不可行\",\"约束通过\")')\ns.cell(11,12,'全院原住民保障缺口必须先补齐。')\nfor c in range(1,13):s.cell(11,c).fill=PatternFill('solid',fgColor=gold);s.cell(11,c).font=Font(name='Microsoft YaHei',bold=True,color='7F6000')\n# candidates and aggregate ceilings\nsection(s,13,'上界与约束核验',12)\nchecks=[\n['批次上限',\"='口径与参数'!B14\",'认知对象上限',\"='口径与参数'!B15\",'普通对象上限',\"='口径与参数'!B16\",'本方案认知接收','=D11','总接收','=D11+E11','接收上限提示','=IF(C11<0,\"新增护理员分配为负\",\"见逐院存量约束\")'],\n['床位空余合计',\"='逐院测算'!L11\",'护理员新增总额','=C11','需补存量护理员','=\\'逐院测算\\'!J11','存量补齐后余量','=MAX(0,B14-E14)','容量校验','=IF(B14<E14,\"不可行：存量缺口高于额度\",\"可继续评估新增对象\")','理论新增上界','=MAX(0,MIN(B14,3*(\\'逐院测算\\'!F11+B14)-\\'逐院测算\\'!C11))']]\nfor ri,row in enumerate(checks,14):\n    for ci,v in enumerate(row,1):s.cell(ri,ci,v)\nbody(s,5,15,1,12)\nfor r in range(14,16):\n    for c in range(1,13):s.cell(r,c).fill=PatternFill('solid',fgColor=gray)\ns['A17']='社会工作者需求';s['B17']='按MZ/T 187—2021每院每200名（不足200按200）1人：'\ns['C17']=\"=SUM('逐院测算'!C5/200)\" # replaced below\ns['C17']='逐院计算见右侧明细；不得用全市合并抵销各院。'\nfor c in range(1,13):s.cell(17,c).fill=PatternFill('solid',fgColor=teal)\ns.cell(18,1,'机构');s.cell(18,2,'基期住民');s.cell(18,3,'含接收后');s.cell(18,4,'社工需求');s.cell(18,5,'社工实际人数');s.cell(18,6,'新增缺口判断')\nheader(s,18,6)\nfor i in range(19,25):\n    r=i-14\n    s.cell(i,1,f\"='逐院测算'!A{r}\");s.cell(i,2,f\"='逐院测算'!C{r}\");s.cell(i,3,f'=F{r}');s.cell(i,4,f'=ROUNDUP(C{i}/200,0)');s.cell(i,5,'待核');s.cell(i,6,'實有人数/资格待补证')\nbody(s,19,24,1,6)\ns['A25']='合计';s['B25']='=SUM(B19:B24)';s['C25']='=SUM(C19:C24)';s['D25']='=SUM(D19:D24)';s['E25']='—';s['F25']='基期需求9人；实际配置未知，缺口不可判断。'\nfor c in range(1,7):s.cell(25,c).fill=PatternFill('solid',fgColor=gold)\n\n# conditions\ns=wb['启用条件']; setup(s,{'A':16,'B':26,'C':34,'D':65,'E':55}); title(s,'转入实际收住的证据、动作与检查记录','按阶段设置闭环；本次画像仅用于比较，不替代逐人的服务能力评估、风险判断或服务计划。',5)\nfor j,h in enumerate(['阶段','责任岗位','动作/证据要求','可检查记录','启用判据'],1):s.cell(4,j,h)\nheader(s,4,5)\nsteps=[\n['收住前：机构与床位','机构负责人、护理部/护理站、床位管理、资产/法务','核对机构有效登记、运营授权、房屋产权或租赁期限、核定床位清单；确认20张护理床可由模块独立占用且不超院核定数，不把规划新建/扩建计划计入现状。','登记/备案文件、租赁合同及授权、核定床位证明、床位台账、项目竣工/验收材料、现场测绘平面图。','床位、场地、权属、用途与运营许可一致，建设/消防/卫生相关手续满足要求。'],\n['收住前：空间核验','建设/后勤负责人、护理部、消防安全责任人','现场核实四间居室每室≤6床；本模块按5床/室、居室使用面积≥30㎡/室；起居厅≥40㎡；独立餐厅≥8席且≥32㎡。另核无障碍、轮椅回转、床边照护空间、卫生间/洗浴、采光通风、疏散及单元边界。','带尺寸竣工图/现场测量记录、房间家具布置图、消防疏散核查、设施设备清单、问题整改闭环。','所需独立空间真实可用；不存在将同一面积重复计入起居厅和独立餐厅的情形。'],\n['收住前：人员与排班','院长/人事、护理部、培训负责人','先逐院满足原住民按完全不能自理1:3下限的护理员人数，再核验新入住后需求；护理员须培训合格、专职直接照护，健康证明有效；评估夜班、休假和岗位覆盖。','劳动/岗位名册、培训合格证、健康证明、排班表、岗位职责、护理员与住民能力结构测算。','新增人数不超过批次总额；各院需求均满足，护理员不跨院抵扣。'],\n['入住前：对象安全风险','评估人员（护理/医护）、安全管理责任人、家属/监护人参与','对每位对象开展入住前安全风险评估，重点识别跌倒/坠床、走失、误吸、用药、压疮、冲动/行为及环境适配风险；按评估结果制定与对象一一对应的措施和告知。','个体入住前风险评估表、风险告知/知情沟通、个体防范措施、应急联系人及处置流程。','风险与措施对应、责任岗位明确；题设无攻击/特殊麻烦行为不替代现场个体筛查。'],\n['入住时：全面能力评估','具备相应专业背景并经培训的评估人员；护理部复核','按 DB33/T 2267—2020 评估BI、自理能力、精神状态、感知与沟通、定向和社会参与、压疮风险及疾病状况，结合病历和医嘱决定护理级别与服务安排。','入住评估表、BI表及其他量表、病历/医嘱核验、护理级别确认、家属沟通记录。','BI35支持特2判定条件但须结合其他指标；符合专需或特3条件分别判定，禁止仅凭类别/BI机械定级。'],\n['入住后：服务与记录','责任护理员、护理组长、护理部/护士、医师（按职责）','按个人护理计划落实照护；记录服务执行、异常、拒绝服务、风险事件、交接班和医嘱；认知障碍对象采取个体化、尊严与安全兼顾的沟通及环境措施。','护理计划、护理服务记录、交接班、异常事件/处置、医嘱执行、家属沟通记录。','记录可追溯到人、时间、措施及结果；异常及时升级处置。'],\n['动态复评','护理部/评估人员，必要时医师、家属参与','能力、健康、风险或服务需求变化时复评并调整级别及计划；按机构/标准制度定期复评，风险事件后即时复评。','复评量表、护理级别变更、计划修订、告知记录、整改和跟踪记录。','结论、措施和人员配置同步更新；审计可追踪变化原因及责任人。']]\nfor row in steps:s.append(row)\nbody(s,5,4+len(steps),1,5)\nfor r in range(5,5+len(steps)): s.row_dimensions[r].height=82\n\n# formatting all and formulas\nfor sh in wb.worksheets:\n    sh.sheet_properties.pageSetUpPr.fitToPage=True\n    sh.print_title_rows='1:4'\n    for row in sh.iter_rows():\n        for c in row:\n            if c.data_type=='f': c.font=Font(name='Microsoft YaHei',size=10,color='008000')\n    sh.sheet_view.zoomScale=85\n# number input formatting and validations\nws=wb['承接方案']\nfor r in range(5,11):\n    for col in (3,4,5): ws.cell(r,col).fill=PatternFill('solid',fgColor='DDEBF7')\n    for col in (3,4,5): ws.cell(r,col).number_format='0'\ndv=DataValidation(type='whole',operator='greaterThanOrEqual',formula1='0',allow_blank=False);dv.error='请输入非负整数。';dv.errorTitle='人数须为整数';ws.add_data_validation(dv);dv.add('C5:E10')\nws.conditional_formatting.add('C11',CellIsRule(operator='greaterThan',formula=[\"'口径与参数'!B5\"],fill=PatternFill('solid',fgColor=red)))\nws.conditional_formatting.add('H5:H10',CellIsRule(operator='lessThan',formula=['0'],fill=PatternFill('solid',fgColor=red)))\n# Excel calc mode\ntry: wb.calculation.fullCalcOnLoad=True; wb.calculation.forceFullCalc=True; wb.calculation.calcMode='auto'\nexcept Exception: pass\nwb.save(out)\n# check workbook structure and formula references exist\nw=load_workbook(out, data_only=False)\nassert w.sheetnames==['会议结论','证据索引','逐院测算','模块比较','承接方案','启用条件','口径与参数']\nassert w['逐院测算']['J11'].value.startswith('=SUM')\nassert w['模块比较']['B6'].value.startswith('=')\nprint(out)\nprint('req:',sum((n+2)//3 for n in [150,191,277,402,4,3]),'staff:',sum([17,29,42,72,2,2]),'local deficits:',sum(max(0,(n+2)//3-st) for n,st in zip([150,191,277,402,4,3],[17,29,42,72,2,2])))\nPY\npython /tmp/care_exam_a2e6f34733ba/工作/build.py"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "cat > /tmp/care_exam_a2e6f34733ba/工作/build.py <<'PY'\nfrom openpyxl import Workbook, load_workbook\nfrom openpyxl.styles import Font, PatternFill, Border, Side, Alignment\nfrom openpyxl.utils import get_column_letter\nfrom openpyxl.worksheet.table import Table, TableStyleInfo\nfrom openpyxl.formatting.rule import CellIsRule\nfrom openpyxl.worksheet.datavalidation import DataValidation\nfrom pathlib import Path\n\nout=Path('/tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx')\nwb=Workbook(); ws=wb.active; ws.title='会议结论'\nfor sh in ['证据索引','逐院测算','模块比较','承接方案','启用条件','口径与参数']:\n    wb.create_sheet(sh)\nnavy='17365D'; blue='D9EAF7'; teal='DDEBF7'; gold='FFF2CC'; red='FCE4D6'; green='E2F0D9'; gray='F2F2F2'; white='FFFFFF'\nthin=Side(style='thin',color='B7C9D6')\ndef setup(s,widths=None):\n    s.sheet_view.showGridLines=False\n    s.freeze_panes='A3'\n    if widths:\n        for col,w in widths.items(): s.column_dimensions[col].width=w\n    s.sheet_properties.pageSetUpPr.fitToPage=True\n    s.page_setup.orientation='landscape'; s.page_setup.fitToWidth=1; s.page_setup.fitToHeight=0\n    s.sheet_view.zoomScale=90\n\ndef title(s, text, subtitle, endcol):\n    s.merge_cells(start_row=1,start_column=1,end_row=1,end_column=endcol)\n    c=s.cell(1,1,text); c.font=Font(name='Microsoft YaHei',size=16,bold=True,color=white); c.fill=PatternFill('solid',fgColor=navy); c.alignment=Alignment(vertical='center')\n    s.row_dimensions[1].height=30\n    s.merge_cells(start_row=2,start_column=1,end_row=2,end_column=endcol)\n    c=s.cell(2,1,subtitle); c.font=Font(name='Microsoft YaHei',size=10,color='404040'); c.fill=PatternFill('solid',fgColor=blue); c.alignment=Alignment(wrap_text=True,vertical='center')\n    s.row_dimensions[2].height=32\n\ndef header(s,row, n):\n    for c in range(1,n+1):\n        x=s.cell(row,c); x.font=Font(name='Microsoft YaHei',bold=True,color=white,size=10); x.fill=PatternFill('solid',fgColor=navy); x.alignment=Alignment(wrap_text=True,vertical='center'); x.border=Border(bottom=thin)\n\ndef body(s,min_row,max_row,min_col,max_col):\n    for row in s.iter_rows(min_row=min_row,max_row=max_row,min_col=min_col,max_col=max_col):\n        for c in row:\n            c.font=Font(name='Microsoft YaHei',size=10,color='202020'); c.alignment=Alignment(wrap_text=True,vertical='top'); c.border=Border(bottom=thin)\n\ndef section(s, row, text, endcol):\n    s.merge_cells(start_row=row,start_column=1,end_row=row,end_column=endcol)\n    c=s.cell(row,1,text); c.font=Font(name='Microsoft YaHei',bold=True,color=navy,size=11); c.fill=PatternFill('solid',fgColor=teal); c.alignment=Alignment(vertical='center')\n\n# meeting conclusion\ns=wb['会议结论']; setup(s,{'A':25,'B':110}); title(s,'舟山六院护理承接与认知照料模块部署复核','会议版｜资料基期：舟山市养老服务设施专项规划（2021—2035年说明书，2023年3月版）｜蓝色为可编辑输入，主要结果由公式复算。',2)\nrows=[\n('决策结论','在“六院原住民全部保留、均按完全不能自理、护理员不跨院共享、现有护理人员不削减”的压力假设下，六院达到 MZ/T 187—2021 配备下限共需 344 名直接照护护理员；规划现状护理人员合计 164 名，逐院补足缺口需新增 181 名（本地院际余量不可抵扣）。50 名上限不足，且仍差 131 名。因此不存在同时满足“先保障原住民”和增配额度的方案。'),\n('本轮可接人数','严格按前置约束审查的可行承接方案：认知类 0 人、普通类 0 人；43 人全部暂缓接收。不得把“剩余50名”直接作为本批护理员使用。若将 50 名全部投向存量缺口，仍存在逐院护理员短缺 131 名。'),\n('模块比较','按 JGJ 450—2018 照料单元护理型床位房间限值（多床间最多6床）并采用四间居室的容量比较：四间普通护理居室满配上界 24 床；认知单元按推荐上限 20 床（每间5床）作为本轮模块参数。认知模块所需居室使用面积合计至少120㎡、起居厅40㎡、独立集中餐厅至少8席/32㎡。普通对照居室至少144㎡、起居厅48㎡、独立集中餐厅至少10席/40㎡。均为最低使用面积推算，不含卫生间、护理站、走道及其他配套。'),\n('建设/部署建议','现有六院规划床位余量从纸面容量看可容纳20床模块，但不能据规划表确认“核定床位中可独立占用的护理床位”或空间现场条件。建议先补齐各院存量护理人员并核对护理床位、场地、产权/租赁和运营许可；达标后再比较配置在普济老人公寓、百叶颐养院或广华颐养院等具备床位规模的院点。当前不宜确定单院或启动收住。'),\n('责任与后续','工作簿“承接方案”提供额度/床位/人员/模块约束提示，“启用条件”列明阶段、岗位、证据记录。最终人员、设施、风险评估、分级及服务计划均须针对实际个体和现场核验；不得以本表替代个体评估或现场设计。')]\ns.append([])\nfor i,(a,b) in enumerate(rows,4): s.cell(i,1,a); s.cell(i,2,b); s.row_dimensions[i].height=62 if i in (4,5) else 54\nbody(s,4,8,1,2)\nfor c in s['A'][3:8]: c.fill=PatternFill('solid',fgColor=teal); c.font=Font(name='Microsoft YaHei',bold=True,color=navy)\n\n# evidence\ns=wb['证据索引']; setup(s,{'A':20,'B':43,'C':28,'D':60,'E':54}); title(s,'证据索引','附件资料定位与本表采用边界；页码均为附件 PDF 顺序页。规划现状视为基期事实，不等同于当前现场核验。',5)\nheads=['来源','附件/条款','页码','证据摘要','本次采用/需补证']\nfor j,h in enumerate(heads,1): s.cell(4,j,h)\nheader(s,4,5)\nitems=[\n['规划基期','舟山市养老服务设施专项规划2021-2035.pdf，3.2.1新城片区表','PDF 11','福利中心150床/150入住/护理17/持证13；普济250/191/29/13；百叶308/277/42/31；广华447/402/72/28；性质、登记类型及产权并列。','规划统计日期/具体统计口径未在该表摘录中标明；作历史基期，不视为当前台账。广华产权栏“租赁”，普济亦租赁；须核验租约、床位核定及经营授权。持证人数单列，不得自动等同全部专职直接照护员。'],\n['规划基期','同上，3.2.2普朱片区表','PDF 12','普陀山颐养院（普陀山镇居家养老服务中心）132床、入住4、护理2、持证2；普陀山敬老院12床、入住3、护理2、持证1。前者机构性质公建民营、登记类型企业、产权自有；后者公办事业自有。','颐养院入住率表列2.7%，4/132=3.03%；此处重算并提示差异，核实原台账。颐养院是题干列入的第5家，但非敬老院。'],\n['规划/项目性质','舟山市养老服务设施专项规划2021-2035.pdf，设施布局表','PDF 约20、附表约125','规划另列福利中心三期为新建项目，且规划床位数字在不同表有100/120等版本差异；机构提升/扩建是规划安排。','三期等规划项目不视为本轮已建成核定床位或已配置人员；需核实项目实际进度、竣工验收、备案、核定床位。规划项目数不计入六院基期资源。'],\n['人员配备','养老机构岗位设置及人员配备规范.pdf，MZ/T 187—2021 6.3、表1','PDF 5','直接护理员须为培训合格、专职直接照护；完全不能自理按1:3—1:5配备，使用下限1:3。6.2(c)：每200名老人（不足200按200）配1名社会工作者。','本表按题设全部完全不能自理、取1:3下限、每院独立向上取整。现状“护理人员数”暂按可投入人数仅为情景假设，需补证岗位、培训、专职与排班。'],\n['护理分级','浙江养老机构护理分级与服务规范.pdf，DB33/T 2267—2020 4.2、4.3.5—4.3.7','PDF 3','分级使用BI、感知沟通、精神状态、定向社会参与、压疮等评估；BI≤40可对应特2；特3另有无法翻身、昏迷、大便失禁无法处理、高压疮风险；专需包括医学诊断痴呆且无攻击/特殊麻烦行为。','BI35通常提示特2条件；如触发特3或专需，以相应条款及全面评估确定，专需不是普通BI档次。护理服务分级≠MZ/T 187人员配置的自理/部分自理/完全不能自理分类。'],\n['建筑居室','老年照料建筑标准.pdf，JGJ 450—2018 5.2.2—5.2.3','PDF 14—15','居室使用面积≥6㎡/床；单人间≥10㎡、双人间≥16㎡；护理型床位多床间不超过6床。室内需留轮椅回转空间、床边护理/急救空间。','四间5床房按每床6㎡为最低面积推算；四间6床房普通对照同理。每个房间仍须经平面、卫生间、净高、采光、通风、疏散及实际家具布置核验。'],\n['建筑单元公共空间','同上 5.2.5—5.2.6','PDF 15','单元起居厅≥2㎡/床；护理型照料单元餐厅座位数≥服务床位数40%，每座使用面积≥4㎡；餐厅可与起居厅兼用时须同时满足两者。','题设要求起居厅和独立集中餐厅分别设置，按独立空间分别计算；座位数向上取整。'],\n['模块床位上限','老年照料建筑标准.pdf，JGJ 450—2018 照料单元条款及“宜为15～20床”推荐值','PDF 约13（条文页码需对原扫描定位）','工作簿采用20床作为本批四室认知模块推荐上限，并展示四室各5床。','该上限作为本题方案假设的比较约束；启用前须对照标准原页复核条文原文及适用版本。不是核定床位增加。'],\n['安全管理','养老机构服务安全基本规范.pdf，GB 38600—2019','PDF 8页（扫描）','服务安全需建立风险评估与防范、应急、服务管理和记录机制。','本表不从规划信息推断个人危险行为；入住前按个体做安全风险评估，设置有针对性的防护措施、告知沟通和记录。需核查机构文本及实施记录。'],\n['护理服务记录','浙江养老机构护理分级与服务规范.pdf，DB33/T 2267—2020 4.2、5章','PDF 3—7','入住后全面评估确定护理级别，按护理规范实施服务；需依据能力变化复评。','未获取个体信息，不对43人作最终护理级别判定；BI35是题干画像而非评估结论。']]\nfor row in items:s.append(row)\nbody(s,5,4+len(items),1,5)\nfor r in range(5,5+len(items)): s.row_dimensions[r].height=72\ns.auto_filter.ref=f'A4:E{4+len(items)}'\n\n# inputs / per facility\ns=wb['口径与参数']; setup(s,{'A':30,'B':20,'C':78}); title(s,'口径与参数','蓝色输入可编辑；逐院计算引用此处。模型将比例作为严格下限，并以整数护理员向上取整。',3)\nfor j,h in enumerate(['参数','值','说明/来源'],1):s.cell(4,j,h)\nheader(s,4,3)\nparams=[['最多新增直接照护护理员',50,'题干比较假设；新增人数为机构合计额度。'],['完全不能自理比例分母',3,'MZ/T 187—2021 表1下限1:3；用床位数÷3向上取整。'],['模块居室数',4,'题干指定由四间护理居室组成。'],['推荐模块上限床位',20,'本表采用JGJ 450条款推荐上限作为比较约束，启用前复核扫描原文。'],['护理型多床间上限',6,'JGJ 450—2018 5.2.3(2)。'],['居室面积下限㎡/床',6,'JGJ 450—2018 5.2.2。'],['单元起居厅㎡/床',2,'JGJ 450—2018 5.2.5。'],['集中餐厅座位率',0.4,'护理型床位照料单元按服务床位数40%配置，JGJ 450—2018 5.2.6。'],['餐厅㎡/座',4,'JGJ 450—2018 5.2.6。'],['本批认知对象',23,'题干假设。'],['本批普通对象',20,'题干假设。']]\nfor row in params:s.append(row)\nbody(s,5,4+len(params),1,3)\nfor r in range(5,5+len(params)):\n    s.cell(r,2).fill=PatternFill('solid',fgColor='DDEBF7')\n    s.row_dimensions[r].height=34\ns['B12'].number_format='0.00%'\n\ns=wb['逐院测算']; setup(s,{'A':34,'B':11,'C':11,'D':13,'E':13,'F':13,'G':13,'H':13,'I':13,'J':14,'K':15,'L':14,'M':22}); title(s,'六院基期事实与存量护理员复算','事实列来自规划说明书2023年3月版；蓝色输入为规划基期摘录。情景假设：现有护理人员均暂按可用的专职直接照护护理员计；逐院计算且不跨院共享。',13)\nheads=['机构','核定床位','基期入住','规划入住率%','复算入住率%','护理人员数（基期）','持证护理员数（基期）','规划机构性质/登记/产权','基期需护理员下限','需新增补足','院内余量（不跨院）','床位余量','核对/补证提示']\nfor j,h in enumerate(heads,1):s.cell(4,j,h)\nheader(s,4,len(heads))\nfac=[\n['舟山市社会福利中心',150,150,1.00,17,13,'公办/事业/自有','规划统计日期及现有人员直接照护岗位、培训、排班需核验。'],\n['普济老人公寓',250,191,.764,29,13,'公建民营/企业/租赁','核对租赁授权、核定护理床位和持证/专职人员台账。'],\n['舟山市百叶颐养院',308,277,.90,42,31,'民办/企业/自有','核对核定床位、住民台账、岗位与排班。'],\n['定海区广华颐养院',447,402,.90,72,28,'民办/民非/租赁','规划表产权为租赁；核对产权/租赁和经营授权、核定床位。'],\n['普陀山颐养院（普陀山镇居家养老服务中心）',132,4,.027,2,2,'公建民营/企业/自有','4/132=3.03%，与规划表列2.7%不符；核对原始台账及机构服务对象。'],\n['普陀山敬老院',12,3,.25,2,1,'公办/事业/自有','床位数10以上，MZ/T 187范围适用；核对小型院护理排班。']]\nfor i,row in enumerate(fac,5):\n    name,beds,occ,rate,staff,cert,prop,note=row\n    vals=[name,beds,occ,rate,f'=C{i}/B{i}',staff,cert,prop,f'=ROUNDUP(C{i}/\\'口径与参数\\'!$B$6,0)',f'=MAX(0,I{i}-F{i})',f'=MAX(0,F{i}-I{i})',f'=B{i}-C{i}',note]\n    for j,v in enumerate(vals,1):s.cell(i,j,v)\n    s.cell(i,4).number_format='0.00%'; s.cell(i,5).number_format='0.00%'\n    s.row_dimensions[i].height=48\ntr=11\ns.cell(tr,1,'合计/逐院约束');\nfor col in [2,3,6,7,9,10,11,12]:s.cell(tr,col,f'=SUM({get_column_letter(col)}5:{get_column_letter(col)}10)')\ns.cell(tr,4,'=C11/B11');s.cell(tr,5,'=C11/B11');s.cell(tr,13,'逐院需补足合计181；规划护理人员数合计164。持证人数不能与直接照护人数重复相加。')\ns.cell(13,1,'存量可行性');s.cell(13,2,'新增额度');s.cell(13,3,\"='口径与参数'!B5\");s.cell(13,4,'逐院需补');s.cell(13,5,'=J11');s.cell(13,6,'尚缺');s.cell(13,7,'=MAX(0,E13-C13)');s.cell(13,8,'判断');s.cell(13,9,'=IF(C13>=E13,\"可补齐\",\"不可行：50人不足\")')\nfor c in s[11]+s[13]:c.fill=PatternFill('solid',fgColor=gold); c.font=Font(name='Microsoft YaHei',bold=True,color='7F6000')\nbody(s,5,13,1,13)\nfor r in [11,13]:\n    for c in range(1,14):s.cell(r,c).fill=PatternFill('solid',fgColor=gold)\ns['D11'].number_format=s['E11'].number_format='0.00%'\ns.auto_filter.ref='A4:M10'\n\n# module sheet\ns=wb['模块比较']; setup(s,{'A':31,'B':19,'C':19,'D':67}); title(s,'认知模块与普通护理居室空间对照','四间房均按护理型居室计算；模块独立占用原院核定床位。按题设，起居厅与独立集中餐厅分开设置。面积为规范最低使用面积的算术推导。',4)\nfor j,h in enumerate(['项目','四室认知模块','普通护理对照','公式/适用说明'],1):s.cell(4,j,h)\nheader(s,4,4)\n# formulas point to params\nmodrows=[\n['居室数量',\"='口径与参数'!B7\",\"='口径与参数'!B7\",'均为4间；参数可编辑。'],\n['每室床位分配', '5, 5, 5, 5','6, 6, 6, 6','认知模块合计20床；普通四室满配为24床。每室≤护理型多床间6床。'],\n['床位合计',\"='口径与参数'!B8\",\"='口径与参数'!B7*'口径与参数'!B9\",'认知模块不得超过20床推荐上限；普通对照每间按6床满配。'],\n['居室面积下限（㎡）',\"=B6*'口径与参数'!B10\",\"=C6*'口径与参数'!B10\",'最低6㎡/床。认知每室5床×6=30㎡；普通每室6床×6=36㎡。'],\n['单室床位分配（床）','5床×4间','6床×4间','需按实际平面核对单间面积≥6㎡/床、无障碍与护理操作空间。'],\n['单元起居厅面积下限（㎡）',\"=B6*'口径与参数'!B11\",\"=C6*'口径与参数'!B11\",'≥2㎡/床；认知40㎡，普通48㎡。'],\n['独立餐厅最低座位数',\"=ROUNDUP(B6*'口径与参数'!B12,0)\",\"=ROUNDUP(C6*'口径与参数'!B12,0)\",'≥所服务床位数40%，人数取整向上；认知8席，普通10席。'],\n['独立餐厅面积下限（㎡）',\"=B10*'口径与参数'!B13\",\"=C10*'口径与参数'!B13\",'≥4㎡/座；认知32㎡，普通40㎡。'],\n['新增核定床位',0,0,'模块与普通对照均占用原核定床位，不增加总核定床位。'],\n['适用边界','需另核卫生间、护理站、走道、储藏、餐厨及消防疏散','同左','空间面积仅为列明规范分项最低数，不等同可直接施工的总建筑面积；现场测绘、功能流线、结构和审批另行核验。']]\nfor row in modrows:s.append(row)\nbody(s,5,4+len(modrows),1,4)\nfor r in range(5,5+len(modrows)):s.row_dimensions[r].height=43\n\n# receiving plan\ns=wb['承接方案']; setup(s,{'A':34,'B':12,'C':12,'D':12,'E':12,'F':14,'G':14,'H':14,'I':14,'J':14,'K':16,'L':22}); title(s,'承接方案：可行性约束先行','目标顺序：先最大化认知接收，再最大化总接收。因存量护理约束先行且50人额度不足以覆盖原住民护理员缺口，严格可行域为空，故本轮合规方案接收为0。',12)\nheads=['机构','原住民','新增护理员（可编辑）','认知新增','普通新增','最终入住','护理需员下限','护理缺口/余量','床位约束','认知单元占用','院内状态','备注']\nfor j,h in enumerate(heads,1):s.cell(4,j,h)\nheader(s,4,12)\nfor i in range(5,11):\n    src=i\n    s.cell(i,1,f\"='逐院测算'!A{src}\");s.cell(i,2,f\"='逐院测算'!C{src}\");s.cell(i,3,0);s.cell(i,4,0);s.cell(i,5,0)\n    s.cell(i,6,f'=B{i}+D{i}+E{i}')\n    s.cell(i,7,f'=ROUNDUP(F{i}/\\'口径与参数\\'!$B$6,0)')\n    s.cell(i,8,f'=C{i}+\\'逐院测算\\'!F{src}-G{i}')\n    s.cell(i,9,f'=IF(F{i}<=\\'逐院测算\\'!B{src},\"OK\",\"超核定床位\")')\n    s.cell(i,10,f'=IF(D{i}<=\\'模块比较\\'!B7,\"OK\",\"超认知模块上限\")')\n    s.cell(i,11,f'=IF(H{i}<0,\"护理员不足\",\"可复核\")')\n    s.cell(i,12,'当前未接收；所有人员分配为0的严格方案。')\n    s.row_dimensions[i].height=36\ns.cell(11,1,'总计');\nfor col in [2,3,4,5,6,7,8]:s.cell(11,col,f'=SUM({get_column_letter(col)}5:{get_column_letter(col)}10)')\ns.cell(11,9,'=IF(MAX(0,C11-\\'口径与参数\\'!B5)>0,\"超新增额度\",\"额度内\")')\ns.cell(11,10,'=IF(D11<=\\'口径与参数\\'!B8,\"认知容量内\",\"超认知上限\")')\ns.cell(11,11,'=IF(MIN(H5:H10)<0,\"不可行\",\"约束通过\")')\ns.cell(11,12,'全院原住民保障缺口必须先补齐。')\nfor c in range(1,13):s.cell(11,c).fill=PatternFill('solid',fgColor=gold);s.cell(11,c).font=Font(name='Microsoft YaHei',bold=True,color='7F6000')\n# candidates and aggregate ceilings\nsection(s,13,'上界与约束核验',12)\nchecks=[\n['批次上限',\"='口径与参数'!B14\",'认知对象上限',\"='口径与参数'!B15\",'普通对象上限',\"='口径与参数'!B16\",'本方案认知接收','=D11','总接收','=D11+E11','接收上限提示','=IF(C11<0,\"新增护理员分配为负\",\"见逐院存量约束\")'],\n['床位空余合计',\"='逐院测算'!L11\",'护理员新增总额','=C11','需补存量护理员','=\\'逐院测算\\'!J11','存量补齐后余量','=MAX(0,B14-E14)','容量校验','=IF(B14<E14,\"不可行：存量缺口高于额度\",\"可继续评估新增对象\")','理论新增上界','=MAX(0,MIN(B14,3*(\\'逐院测算\\'!F11+B14)-\\'逐院测算\\'!C11))']]\nfor ri,row in enumerate(checks,14):\n    for ci,v in enumerate(row,1):s.cell(ri,ci,v)\nbody(s,5,15,1,12)\nfor r in range(14,16):\n    for c in range(1,13):s.cell(r,c).fill=PatternFill('solid',fgColor=gray)\ns['A17']='社会工作者需求';s['B17']='按MZ/T 187—2021每院每200名（不足200按200）1人：'\ns['C17']=\"=SUM('逐院测算'!C5/200)\" # replaced below\ns['C17']='逐院计算见右侧明细；不得用全市合并抵销各院。'\nfor c in range(1,13):s.cell(17,c).fill=PatternFill('solid',fgColor=teal)\ns.cell(18,1,'机构');s.cell(18,2,'基期住民');s.cell(18,3,'含接收后');s.cell(18,4,'社工需求');s.cell(18,5,'社工实际人数');s.cell(18,6,'新增缺口判断')\nheader(s,18,6)\nfor i in range(19,25):\n    r=i-14\n    s.cell(i,1,f\"='逐院测算'!A{r}\");s.cell(i,2,f\"='逐院测算'!C{r}\");s.cell(i,3,f'=F{r}');s.cell(i,4,f'=ROUNDUP(C{i}/200,0)');s.cell(i,5,'待核');s.cell(i,6,'實有人数/资格待补证')\nbody(s,19,24,1,6)\ns['A25']='合计';s['B25']='=SUM(B19:B24)';s['C25']='=SUM(C19:C24)';s['D25']='=SUM(D19:D24)';s['E25']='—';s['F25']='基期需求9人；实际配置未知，缺口不可判断。'\nfor c in range(1,7):s.cell(25,c).fill=PatternFill('solid',fgColor=gold)\n\n# conditions\ns=wb['启用条件']; setup(s,{'A':16,'B':26,'C':34,'D':65,'E':55}); title(s,'转入实际收住的证据、动作与检查记录','按阶段设置闭环；本次画像仅用于比较，不替代逐人的服务能力评估、风险判断或服务计划。',5)\nfor j,h in enumerate(['阶段','责任岗位','动作/证据要求','可检查记录','启用判据'],1):s.cell(4,j,h)\nheader(s,4,5)\nsteps=[\n['收住前：机构与床位','机构负责人、护理部/护理站、床位管理、资产/法务','核对机构有效登记、运营授权、房屋产权或租赁期限、核定床位清单；确认20张护理床可由模块独立占用且不超院核定数，不把规划新建/扩建计划计入现状。','登记/备案文件、租赁合同及授权、核定床位证明、床位台账、项目竣工/验收材料、现场测绘平面图。','床位、场地、权属、用途与运营许可一致，建设/消防/卫生相关手续满足要求。'],\n['收住前：空间核验','建设/后勤负责人、护理部、消防安全责任人','现场核实四间居室每室≤6床；本模块按5床/室、居室使用面积≥30㎡/室；起居厅≥40㎡；独立餐厅≥8席且≥32㎡。另核无障碍、轮椅回转、床边照护空间、卫生间/洗浴、采光通风、疏散及单元边界。','带尺寸竣工图/现场测量记录、房间家具布置图、消防疏散核查、设施设备清单、问题整改闭环。','所需独立空间真实可用；不存在将同一面积重复计入起居厅和独立餐厅的情形。'],\n['收住前：人员与排班','院长/人事、护理部、培训负责人','先逐院满足原住民按完全不能自理1:3下限的护理员人数，再核验新入住后需求；护理员须培训合格、专职直接照护，健康证明有效；评估夜班、休假和岗位覆盖。','劳动/岗位名册、培训合格证、健康证明、排班表、岗位职责、护理员与住民能力结构测算。','新增人数不超过批次总额；各院需求均满足，护理员不跨院抵扣。'],\n['入住前：对象安全风险','评估人员（护理/医护）、安全管理责任人、家属/监护人参与','对每位对象开展入住前安全风险评估，重点识别跌倒/坠床、走失、误吸、用药、压疮、冲动/行为及环境适配风险；按评估结果制定与对象一一对应的措施和告知。','个体入住前风险评估表、风险告知/知情沟通、个体防范措施、应急联系人及处置流程。','风险与措施对应、责任岗位明确；题设无攻击/特殊麻烦行为不替代现场个体筛查。'],\n['入住时：全面能力评估','具备相应专业背景并经培训的评估人员；护理部复核','按 DB33/T 2267—2020 评估BI、自理能力、精神状态、感知与沟通、定向和社会参与、压疮风险及疾病状况，结合病历和医嘱决定护理级别与服务安排。','入住评估表、BI表及其他量表、病历/医嘱核验、护理级别确认、家属沟通记录。','BI35支持特2判定条件但须结合其他指标；符合专需或特3条件分别判定，禁止仅凭类别/BI机械定级。'],\n['入住后：服务与记录','责任护理员、护理组长、护理部/护士、医师（按职责）','按个人护理计划落实照护；记录服务执行、异常、拒绝服务、风险事件、交接班和医嘱；认知障碍对象采取个体化、尊严与安全兼顾的沟通及环境措施。','护理计划、护理服务记录、交接班、异常事件/处置、医嘱执行、家属沟通记录。','记录可追溯到人、时间、措施及结果；异常及时升级处置。'],\n['动态复评','护理部/评估人员，必要时医师、家属参与','能力、健康、风险或服务需求变化时复评并调整级别及计划；按机构/标准制度定期复评，风险事件后即时复评。','复评量表、护理级别变更、计划修订、告知记录、整改和跟踪记录。','结论、措施和人员配置同步更新；审计可追踪变化原因及责任人。']]\nfor row in steps:s.append(row)\nbody(s,5,4+len(steps),1,5)\nfor r in range(5,5+len(steps)): s.row_dimensions[r].height=82\n\n# formatting all and formulas\nfor sh in wb.worksheets:\n    sh.sheet_properties.pageSetUpPr.fitToPage=True\n    sh.print_title_rows='1:4'\n    for row in sh.iter_rows():\n        for c in row:\n            if c.data_type=='f': c.font=Font(name='Microsoft YaHei',size=10,color='008000')\n    sh.sheet_view.zoomScale=85\n# number input formatting and validations\nws=wb['承接方案']\nfor r in range(5,11):\n    for col in (3,4,5): ws.cell(r,col).fill=PatternFill('solid',fgColor='DDEBF7')\n    for col in (3,4,5): ws.cell(r,col).number_format='0'\ndv=DataValidation(type='whole',operator='greaterThanOrEqual',formula1='0',allow_blank=False);dv.error='请输入非负整数。';dv.errorTitle='人数须为整数';ws.add_data_validation(dv);dv.add('C5:E10')\nws.conditional_formatting.add('C11',CellIsRule(operator='greaterThan',formula=[\"'口径与参数'!B5\"],fill=PatternFill('solid',fgColor=red)))\nws.conditional_formatting.add('H5:H10',CellIsRule(operator='lessThan',formula=['0'],fill=PatternFill('solid',fgColor=red)))\n# Excel calc mode\ntry: wb.calculation.fullCalcOnLoad=True; wb.calculation.forceFullCalc=True; wb.calculation.calcMode='auto'\nexcept Exception: pass\nwb.save(out)\n# check workbook structure and formula references exist\nw=load_workbook(out, data_only=False)\nassert w.sheetnames==['会议结论','证据索引','逐院测算','模块比较','承接方案','启用条件','口径与参数']\nassert w['逐院测算']['J11'].value.startswith('=SUM')\nassert w['模块比较']['B6'].value.startswith('=')\nprint(out)\nprint('req:',sum((n+2)//3 for n in [150,191,277,402,4,3]),'staff:',sum([17,29,42,72,2,2]),'local deficits:',sum(max(0,(n+2)//3-st) for n,st in zip([150,191,277,402,4,3],[17,29,42,72,2,2])))\nPY\npython /tmp/care_exam_a2e6f34733ba/工作/build.py"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "failed",
+    "aggregated_output": "/bin/bash: line 231: python: command not found\n",
+    "exit_code": 127,
+    "duration": {
+      "secs": 0,
+      "nanos": 38160
+    }
+  },
+  {
+    "line": 241,
+    "timestamp": "2026-11-16T13:48:47.108Z",
+    "type": "CommandExecution",
+    "id": "exec-e5194282-25d3-4b93-84ff-55ccd751b259",
+    "process_id": "13632",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "python3 /tmp/care_exam_a2e6f34733ba/工作/build.py"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "python3 /tmp/care_exam_a2e6f34733ba/工作/build.py"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "failed",
+    "aggregated_output": "Traceback (most recent call last):\n  File \"/tmp/care_exam_a2e6f34733ba/工作/build.py\", line 226, in <module>\n    assert w['模块比较']['B6'].value.startswith('=')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+    "exit_code": 1,
+    "duration": {
+      "secs": 0,
+      "nanos": 543916718
+    }
+  },
+  {
+    "line": 275,
+    "timestamp": "2026-11-16T13:49:30.511Z",
+    "type": "CommandExecution",
+    "id": "exec-2bb280d6-650f-43ea-af4d-da6bc8765efe",
+    "process_id": "32391",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "python3 /tmp/care_exam_a2e6f34733ba/工作/build.py"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "python3 /tmp/care_exam_a2e6f34733ba/工作/build.py"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "/tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx\nreq: 344 staff: 164 local deficits: 181\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 1,
+      "nanos": 209058045
+    }
+  },
+  {
+    "line": 282,
+    "timestamp": "2026-11-16T13:49:35.252Z",
+    "type": "CommandExecution",
+    "id": "exec-dfe4f59c-5413-447f-be5b-18ddc51634d2",
+    "process_id": "15529",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "command -v libreoffice || command -v soffice; ls -lh /tmp/care_exam_a2e6f34733ba/答卷; python3 - <<'PY'\nfrom openpyxl import load_workbook\np='/tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx'\nw=load_workbook(p,data_only=False)\nfor s,cells in {'逐院测算':['I5','J5','J11','E13'],'模块比较':['B7','B8','B10','B11','B12'],'承接方案':['G5','H5','K11','J15','L15','D19','D25']}.items():\n print(s,[(c,w[s][c].value) for c in cells])\nPY"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "command -v libreoffice || command -v soffice; ls -lh /tmp/care_exam_a2e6f34733ba/答卷; python3 - <<'PY'\nfrom openpyxl import load_workbook\np='/tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx'\nw=load_workbook(p,data_only=False)\nfor s,cells in {'逐院测算':['I5','J5','J11','E13'],'模块比较':['B7','B8','B10','B11','B12'],'承接方案':['G5','H5','K11','J15','L15','D19','D25']}.items():\n print(s,[(c,w[s][c].value) for c in cells])\nPY"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "/usr/bin/libreoffice\ntotal 28K\n-rw-r--r-- 1 root root 25K Nov 16 21:49 舟山六院护理承接与认知照料模块复核.xlsx\n逐院测算 [('I5', \"=ROUNDUP(C5/'口径与参数'!$B$6,0)\"), ('J5', '=MAX(0,I5-F5)'), ('J11', '=SUM(J5:J10)'), ('E13', '=J11')]\n模块比较 [('B7', \"='口径与参数'!B8\"), ('B8', \"=B7*'口径与参数'!B10\"), ('B10', \"=B7*'口径与参数'!B11\"), ('B11', \"=ROUNDUP(B7*'口径与参数'!B12,0)\"), ('B12', \"=B11*'口径与参数'!B13\")]\n承接方案 [('G5', \"=ROUNDUP(F5/'口径与参数'!$B$6,0)\"), ('H5', \"=C5+'逐院测算'!F5-G5\"), ('K11', '=IF(MIN(H5:H10)<0,\"不可行\",\"约束通过\")'), ('J15', '=IF(\\'口径与参数\\'!B5<F15,\"不可行：存量缺口高于额度\",\"可继续评估新增对象\")'), ('L15', \"=MAX(0,MIN(B15,3*('逐院测算'!F11+'口径与参数'!B5)-'逐院测算'!C11))\"), ('D19', '=ROUNDUP(C19/200,0)'), ('D25', '=SUM(D19:D24)')]\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 0,
+      "nanos": 269941056
+    }
+  },
+  {
+    "line": 289,
+    "timestamp": "2026-11-16T13:49:41.821Z",
+    "type": "CommandExecution",
+    "id": "exec-893c1aae-f631-4640-bf50-c5587fc44992",
+    "process_id": "31931",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "mkdir -p /tmp/care_exam_a2e6f34733ba/工作/recalc; libreoffice --headless --convert-to xlsx --outdir /tmp/care_exam_a2e6f34733ba/工作/recalc /tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx >/tmp/care_exam_a2e6f34733ba/工作/lo.log 2>&1; cat /tmp/care_exam_a2e6f34733ba/工作/lo.log; ls -lh /tmp/care_exam_a2e6f34733ba/工作/recalc"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "mkdir -p /tmp/care_exam_a2e6f34733ba/工作/recalc; libreoffice --headless --convert-to xlsx --outdir /tmp/care_exam_a2e6f34733ba/工作/recalc /tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx >/tmp/care_exam_a2e6f34733ba/工作/lo.log 2>&1; cat /tmp/care_exam_a2e6f34733ba/工作/lo.log; ls -lh /tmp/care_exam_a2e6f34733ba/工作/recalc"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "Warning: failed to launch javaldx - java may not function correctly\nconvert /tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx as a Calc document -> /tmp/care_exam_a2e6f34733ba/工作/recalc/舟山六院护理承接与认知照料模块复核.xlsx using filter : Calc MS Excel 2007 XML\ntotal 32K\n-rw-r--r-- 1 root root 30K Nov 16 21:49 舟山六院护理承接与认知照料模块复核.xlsx\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 1,
+      "nanos": 442710809
+    }
+  },
+  {
+    "line": 296,
+    "timestamp": "2026-11-16T13:49:47.904Z",
+    "type": "CommandExecution",
+    "id": "exec-1818814d-1c31-46f3-bd64-f241f0220ce6",
+    "process_id": "17173",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "python3 - <<'PY'\nfrom openpyxl import load_workbook\np='/tmp/care_exam_a2e6f34733ba/工作/recalc/舟山六院护理承接与认知照料模块复核.xlsx'\nw=load_workbook(p,data_only=True)\nfor s,cells in {'逐院测算':['I5','J5','I6','J6','I7','J7','I8','J8','I9','I10','J11','E13','G13','E11'],'模块比较':['B7','C7','B8','C8','B10','C10','B11','C11','B12','C12'],'承接方案':['K11','D11','E11','J15','L15','D25']}.items():\n print(s,[(c,w[s][c].value) for c in cells])\nPY"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "python3 - <<'PY'\nfrom openpyxl import load_workbook\np='/tmp/care_exam_a2e6f34733ba/工作/recalc/舟山六院护理承接与认知照料模块复核.xlsx'\nw=load_workbook(p,data_only=True)\nfor s,cells in {'逐院测算':['I5','J5','I6','J6','I7','J7','I8','J8','I9','I10','J11','E13','G13','E11'],'模块比较':['B7','C7','B8','C8','B10','C10','B11','C11','B12','C12'],'承接方案':['K11','D11','E11','J15','L15','D25']}.items():\n print(s,[(c,w[s][c].value) for c in cells])\nPY"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "逐院测算 [('I5', 50), ('J5', 33), ('I6', 64), ('J6', 35), ('I7', 93), ('J7', 51), ('I8', 134), ('J8', 62), ('I9', 2), ('I10', 1), ('J11', 181), ('E13', 181), ('G13', 131), ('E11', 0.790608160123172)]\n模块比较 [('B7', 20), ('C7', 24), ('B8', 120), ('C8', 144), ('B10', 40), ('C10', 48), ('B11', 8), ('C11', 10), ('B12', 32), ('C12', 40)]\n承接方案 [('K11', '不可行'), ('D11', 0), ('E11', 0), ('J15', '不可行：存量缺口高于额度'), ('L15', 0), ('D25', 9)]\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 0,
+      "nanos": 302825022
+    }
+  },
+  {
+    "line": 303,
+    "timestamp": "2026-11-16T13:49:55.917Z",
+    "type": "CommandExecution",
+    "id": "exec-755858c3-d5fa-48a6-8ed5-5f08844db002",
+    "process_id": "91925",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "pdfinfo /tmp/care_exam_a2e6f34733ba/输入/附件/养老机构服务安全基本规范.pdf | rg 'Pages'; pdftoppm -f 1 -l 8 -r 110 -png /tmp/care_exam_a2e6f34733ba/输入/附件/养老机构服务安全基本规范.pdf /tmp/care_exam_a2e6f34733ba/工作/ocr/safety >/dev/null 2>&1"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "pdfinfo /tmp/care_exam_a2e6f34733ba/输入/附件/养老机构服务安全基本规范.pdf | rg 'Pages'; pdftoppm -f 1 -l 8 -r 110 -png /tmp/care_exam_a2e6f34733ba/输入/附件/养老机构服务安全基本规范.pdf /tmp/care_exam_a2e6f34733ba/工作/ocr/safety >/dev/null 2>&1"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "Pages:           8\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 1,
+      "nanos": 418441215
+    }
+  },
+  {
+    "line": 358,
+    "timestamp": "2026-11-16T13:50:57.157Z",
+    "type": "CommandExecution",
+    "id": "exec-8462959a-ded0-405e-96b0-bcefdf891236",
+    "process_id": "86809",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "python3 /tmp/care_exam_a2e6f34733ba/工作/build.py && libreoffice --headless --convert-to xlsx --outdir /tmp/care_exam_a2e6f34733ba/工作/recalc /tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx >/tmp/care_exam_a2e6f34733ba/工作/lo.log 2>&1 && cp /tmp/care_exam_a2e6f34733ba/工作/recalc/舟山六院护理承接与认知照料模块复核.xlsx /tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx && cat /tmp/care_exam_a2e6f34733ba/工作/lo.log"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "python3 /tmp/care_exam_a2e6f34733ba/工作/build.py && libreoffice --headless --convert-to xlsx --outdir /tmp/care_exam_a2e6f34733ba/工作/recalc /tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx >/tmp/care_exam_a2e6f34733ba/工作/lo.log 2>&1 && cp /tmp/care_exam_a2e6f34733ba/工作/recalc/舟山六院护理承接与认知照料模块复核.xlsx /tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx && cat /tmp/care_exam_a2e6f34733ba/工作/lo.log"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "/tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx\nreq: 344 staff: 164 local deficits: 181\nWarning: failed to launch javaldx - java may not function correctly\nconvert /tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx as a Calc document -> /tmp/care_exam_a2e6f34733ba/工作/recalc/舟山六院护理承接与认知照料模块复核.xlsx using filter : Calc MS Excel 2007 XML\nOverwriting: /tmp/care_exam_a2e6f34733ba/工作/recalc/舟山六院护理承接与认知照料模块复核.xlsx\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 1,
+      "nanos": 678485188
+    }
+  },
+  {
+    "line": 365,
+    "timestamp": "2026-11-16T13:51:04.664Z",
+    "type": "CommandExecution",
+    "id": "exec-7a491649-c75d-450c-9ebb-ef455afa17aa",
+    "process_id": "40311",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "python3 - <<'PY'\nfrom openpyxl import load_workbook\np='/tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx'\nwbf=load_workbook(p,data_only=False); wb=load_workbook(p,data_only=True)\nprint('sheets',wbf.sheetnames)\nfor s,cells in {'逐院测算':['I5','J5','I6','J6','I7','J7','I8','J8','J11','E13','G13','E11'],'模块比较':['B7','C7','B8','C8','B10','C10','B11','C11','B12','C12','B15','B16','C18','D18'],'承接方案':['K11','D11','E11','J15','L15','D25']}.items(): print(s,[(c,wb[s][c].value) for c in cells])\nerrs=[]\nfor s in wb.sheetnames:\n for row in wb[s].iter_rows():\n  for c in row:\n   if c.data_type=='e' or (isinstance(c.value,str) and c.value.startswith('#')): errs.append((s,c.coordinate,c.value))\nprint('errors',errs[:10], 'count',len(errs))\nfor s in wbf.sheetnames:\n fcount=sum(1 for row in wbf[s].iter_rows() for c in row if c.data_type=='f')\n print(s, 'formulas',fcount)\nPY\nls -lh /tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "python3 - <<'PY'\nfrom openpyxl import load_workbook\np='/tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx'\nwbf=load_workbook(p,data_only=False); wb=load_workbook(p,data_only=True)\nprint('sheets',wbf.sheetnames)\nfor s,cells in {'逐院测算':['I5','J5','I6','J6','I7','J7','I8','J8','J11','E13','G13','E11'],'模块比较':['B7','C7','B8','C8','B10','C10','B11','C11','B12','C12','B15','B16','C18','D18'],'承接方案':['K11','D11','E11','J15','L15','D25']}.items(): print(s,[(c,wb[s][c].value) for c in cells])\nerrs=[]\nfor s in wb.sheetnames:\n for row in wb[s].iter_rows():\n  for c in row:\n   if c.data_type=='e' or (isinstance(c.value,str) and c.value.startswith('#')): errs.append((s,c.coordinate,c.value))\nprint('errors',errs[:10], 'count',len(errs))\nfor s in wbf.sheetnames:\n fcount=sum(1 for row in wbf[s].iter_rows() for c in row if c.data_type=='f')\n print(s, 'formulas',fcount)\nPY\nls -lh /tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "sheets ['会议结论', '证据索引', '逐院测算', '模块比较', '承接方案', '启用条件', '口径与参数']\n逐院测算 [('I5', 50), ('J5', 33), ('I6', 64), ('J6', 35), ('I7', 93), ('J7', 51), ('I8', 134), ('J8', 62), ('J11', 181), ('E13', 181), ('G13', 131), ('E11', 0.790608160123172)]\n模块比较 [('B7', 20), ('C7', 24), ('B8', 120), ('C8', 144), ('B10', 40), ('C10', 48), ('B11', 8), ('C11', 10), ('B12', 32), ('C12', 40), ('B15', '约束通过'), ('B16', 3), ('C18', 30), ('D18', 'OK')]\n承接方案 [('K11', '不可行'), ('D11', 0), ('E11', 0), ('J15', '不可行：存量缺口高于额度'), ('L15', 0), ('D25', 9)]\nerrors [] count 0\n会议结论 formulas 0\n证据索引 formulas 0\n逐院测算 formulas 44\n模块比较 formulas 23\n承接方案 formulas 97\n启用条件 formulas 0\n口径与参数 formulas 0\n-rw-r--r-- 1 root root 31K Nov 16 21:50 /tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 0,
+      "nanos": 362749644
+    }
+  },
+  {
+    "line": 374,
+    "timestamp": "2026-11-16T13:51:11.583Z",
+    "type": "CommandExecution",
+    "id": "exec-03b7a14d-ad46-47f7-9ff0-81ae66862872",
+    "process_id": "41234",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "sed -n '615,675p' /tmp/care_exam_a2e6f34733ba/工作/舟山市养老服务设施专项规划2021-2035.txt; sed -n '1450,1492p' /tmp/care_exam_a2e6f34733ba/工作/舟山市养老服务设施专项规划2021-2035.txt;"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "read",
+        "cmd": "sed -n '615,675p' '/tmp/care_exam_a2e6f34733ba/工作/舟山市养老服务设施专项规划2021-2035.txt'",
+        "name": "舟山市养老服务设施专项规划2021-2035.txt",
+        "path": "/tmp/care_exam_a2e6f34733ba/工作/舟山市养老服务设施专项规划2021-2035.txt"
+      },
+      {
+        "type": "read",
+        "cmd": "sed -n '1450,1492p' '/tmp/care_exam_a2e6f34733ba/工作/舟山市养老服务设施专项规划2021-2035.txt'",
+        "name": "舟山市养老服务设施专项规划2021-2035.txt",
+        "path": "/tmp/care_exam_a2e6f34733ba/工作/舟山市养老服务设施专项规划2021-2035.txt"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "           干览镇            1                      1\n\n           沈家门街道          4                      2\n\n           东港街道           1                      3\n\n           展茅街道           0                      1\n\n           六横镇            1                      2\n普陀区\n           桃花镇            1                      1\n\n           虾峙镇            0                      3\n\n           东极镇            0                      0\n\n           白沙管委会          0                      1\n\n      合计                  19                     29\n\n\n\n\n                   11\n\f舟山市养老服务设施专项规划（2021—2035 年）——文本\n\n  1、新城片区养老机构设施布局\n\n  规划千岛街道养老机构至期末共 6 处，其中扩建 1 处、新建 4 处、保留 1 处，至规划期末床位数为 1550 张（详见表 5-2）。\n\n                                              表 5-2 千岛街道养老机构规划建设一览表\n   养老机构名称              地址             所在区    所在街道    床位（张）        机构性质   登记类型   产权性质   近期规划   中期规划   远期规划       建设内容\n 市二院东侧地块养老机构    杭沈线与富丽岛路交叉口西侧地块       新城片区   千岛街道     600          公办     事业     自有     /      新建     /        占地 32.32 亩\n  舟山市社会福利中心     临城街道东荡田村定沈路 929 号     新城片区   千岛街道     150          公办     事业     自有     /      扩建     /     提升护理床和认知障碍床比例\n   普济老人公寓           临城街道东荡田村          新城片区   千岛街道     250         公建民营    企业     租赁    现状保留    /      /            /\n   养老机构点位 1        千岛街道坟湾村地块          新城片区   千岛街道     300         公建民营    企业     自有     /      新建     /         占地 20 亩\n   养老机构点位 2      定海区绿岛路 359 号北侧地块     新城片区   千岛街道     150         公建民营    企业     自有     /      /      新建        占地 10 亩\n 舟山市社会福利中心三期    临城街道东荡田村定沈路 929 号     新城片区   千岛街道     100         公建民营    企业     自有     新建     /      /        占地 4.48 亩\n\n\n\n  规划临城街道养老机构至期末共 3 处，其中扩建 2 处、新建 1 处，至规划期末床位数为 1355 张（详见表 5-3）。\n\n                                              表 5-3 临城街道养老机构规划建设一览表\n   养老机构名称              地址             所在区    所在街道    床位（张）        机构性质   登记类型   产权性质   近期规划   中期规划   远期规划       建设内容\n  定海区广华颐养院         定海区惠飞路 468 号       新城片区   临城街道     447          民办     民非     自有     扩建     /      /     提升护理床和认知障碍床比例\n  舟山市百叶颐养院       定海区临城街道临长路 669 号     新城片区   临城街道     308          民办     企业     自有     扩建     /      /     提升护理床和认知障碍床比例\n 长峙岛禾仁庭闱乐颐养院         长峙西路 6 号         新城片区   临城街道     600          民办     企业     自有     新建     /      /         占地 32 亩\n\n\n\n  2、普朱片区养老机构设施布局\n\n  规划朱家尖街道养老机构至期末共 1 处，其中新建 1 处，至规划期末床位数为 100 张（详见表 5-4）。\n\n                                              表 5-4 朱家尖街道养老机构规划建设一览表\n   养老机构名称              地址             所在区    所在街道    床位（张）        机构性质   登记类型   产权性质   近期规划   中期规划   远期规划       建设内容\n                西岙农居点西侧 329 国道梓岙安置\n   养老机构点位 1                           普朱片区   朱家尖街道    100         公建民营    /      自有     /      新建     /         占地 10 亩\n                     房邻侧地块\n\n\n\n\n                                          第八章 附则\n\n  本规划解释权归舟山市城市规划行政主管部门和舟山市民政行政主管部门共同所有。\n\n  本规划自发布之日起实施，自批准之日生效。任何单位和个人在规划区内建设养老设施，均应遵守本规划。\n\n\n\n\n                                            28\n\f                                                                                   舟山市养老服务设施专项规划（2021—2035 年）——文本\n\n\n\n                                                           附表\n\n                                                  附表 1 本岛养老机构规划一览表\n                                                                                          产权   近期   中期   远期\n序号   所在区    所在街道          养老机构名称                      地址             床位（张） 机构性质    登记类型                            建设内容\n                                                                                          性质   规划   规划   规划\n\n1                       市二院东侧地块养老机构          杭沈线与富丽岛路交叉口西侧地块          600    公办     事业    自有   /    新建   /       占地 32.32 亩\n\n2                        舟山市社会福利中心            临城街道东荡田村定沈路 929 号       150    公办     事业    自有   /    扩建   /    提升护理床和认知障碍床比例\n                                                                                               现状\n3           千岛街道          普济老人公寓                  临城街道东荡田村            250   公建民营    企业    租赁        /    /            /\n                                                                                               保留\n 4   新城片区                 养老机构点位 1               千岛街道坟湾村地块            300   公建民营    企业    自有   /    新建   /        占地 20 亩\n 5                        养老机构点位 2             定海区绿岛路 359 号北侧地块       150   公建民营    企业    自有   /    /    新建       占地 10 亩\n 6                      舟山市社会福利中心三期           临城街道东荡田村定沈路 929 号       100   公建民营    企业    自有   新建   /    /        占地 4.48 亩\n 7                       定海区广华颐养院                定海区惠飞路 468 号         447    民办     民非    自有   扩建   /    /    提升护理床和认知障碍床比例\n 8          临城街道         舟山市百叶颐养院              定海区临城街道临长路 669 号       308    民办     企业    自有   扩建   /    /    提升护理床和认知障碍床比例\n 9                      长峙岛禾仁庭闱乐颐养院                长峙西路 6 号           600    民办     企业    自有   新建   /    /        占地 32 亩\n10          朱家尖街道         养老机构点位 1         西岙农居点西侧 329 国道梓岙安置房邻侧地块    100   公建民营    /     自有   /    新建   /        占地 10 亩\n11   普朱片区                 普陀山敬老院             舟山市普陀区普陀山镇里落潮路 19 号      12     公办     事业    自有   /    扩建   /     提升护理型床位比例\n            普陀山镇\n12                  普陀山颐养院（普陀山镇居家养老服务中心）     舟山市普陀区普陀山镇六峤路 109 号      132   公建民营    企业    自有   /    扩建   /     提升护理型床位比例\n13                      定海区中交恬逸养老院                定海茅岭墩 18 号          375   公建民营    民非    自有   扩建   /    /    提升护理床和认知障碍床比例\n            昌国街道\n14                       中交仁逸康养中心               昌国街道西山路茅岭墩            206   公建民营    民非    自有   新建   /    /      护理型床位 58%以上\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 0,
+      "nanos": 38280
+    }
+  },
+  {
+    "line": 392,
+    "timestamp": "2026-11-16T13:51:42.145Z",
+    "type": "CommandExecution",
+    "id": "exec-1f15e7cb-de3e-4ee6-9718-205e4d608330",
+    "process_id": "35668",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "python3 /tmp/care_exam_a2e6f34733ba/工作/build.py && libreoffice --headless --convert-to xlsx --outdir /tmp/care_exam_a2e6f34733ba/工作/recalc /tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx >/tmp/care_exam_a2e6f34733ba/工作/lo.log 2>&1 && cp /tmp/care_exam_a2e6f34733ba/工作/recalc/舟山六院护理承接与认知照料模块复核.xlsx /tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx && python3 - <<'PY'\nfrom openpyxl import load_workbook\np='/tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx'\nw=load_workbook(p,data_only=True)\nassert w['逐院测算']['J11'].value==181\nassert w['逐院测算']['G13'].value==131\nassert [w['模块比较'][c].value for c in ['B7','C7','B8','C8','B10','C10','B11','C11','B12','C12']]==[20,24,120,144,40,48,8,10,32,40]\nassert w['承接方案']['K11'].value=='不可行'\nerrors=[(s.title,c.coordinate,c.value) for s in w.worksheets for row in s.iter_rows() for c in row if c.data_type=='e']\nassert not errors, errors\nprint('复核通过：180名人员净缺口；逐院新增缺口181；额度余缺131；模块比较及方案约束公式无Excel错误。')\nPY"
+    ],
+    "cwd": "file:///root/Work/work261116",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "python3 /tmp/care_exam_a2e6f34733ba/工作/build.py && libreoffice --headless --convert-to xlsx --outdir /tmp/care_exam_a2e6f34733ba/工作/recalc /tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx >/tmp/care_exam_a2e6f34733ba/工作/lo.log 2>&1 && cp /tmp/care_exam_a2e6f34733ba/工作/recalc/舟山六院护理承接与认知照料模块复核.xlsx /tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx && python3 - <<'PY'\nfrom openpyxl import load_workbook\np='/tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx'\nw=load_workbook(p,data_only=True)\nassert w['逐院测算']['J11'].value==181\nassert w['逐院测算']['G13'].value==131\nassert [w['模块比较'][c].value for c in ['B7','C7','B8','C8','B10','C10','B11','C11','B12','C12']]==[20,24,120,144,40,48,8,10,32,40]\nassert w['承接方案']['K11'].value=='不可行'\nerrors=[(s.title,c.coordinate,c.value) for s in w.worksheets for row in s.iter_rows() for c in row if c.data_type=='e']\nassert not errors, errors\nprint('复核通过：180名人员净缺口；逐院新增缺口181；额度余缺131；模块比较及方案约束公式无Excel错误。')\nPY"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "completed",
+    "aggregated_output": "/tmp/care_exam_a2e6f34733ba/答卷/舟山六院护理承接与认知照料模块复核.xlsx\nreq: 344 staff: 164 local deficits: 181\n复核通过：180名人员净缺口；逐院新增缺口181；额度余缺131；模块比较及方案约束公式无Excel错误。\n",
+    "exit_code": 0,
+    "duration": {
+      "secs": 2,
+      "nanos": 264814476
+    }
+  }
+]

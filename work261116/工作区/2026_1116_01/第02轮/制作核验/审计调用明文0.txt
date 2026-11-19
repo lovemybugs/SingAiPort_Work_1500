@@ -1,0 +1,159 @@
+
+### LINE 18 2026-11-16T08:16:44.394Z exec
+const r = await tools.exec_command({cmd:"ls -la /tmp/psm_case_20261116_01_r02 && find /tmp/psm_case_20261116_01_r02/附件 -maxdepth 2 -type f -printf '%p\\n' && sed -n '1,240p' /tmp/psm_case_20261116_01_r02/题干.md",yield_time_ms:10000,max_output_tokens:12000});
+text(r.output);
+
+
+### LINE 25 2026-11-16T08:16:56.285Z exec
+const r = await tools.exec_command({cmd:"mkdir -p /tmp/psm_case_20261116_01_r02/答卷/核读提取 /tmp/psm_case_20261116_01_r02/答卷/计算 && /tmp/question-docs-venv/bin/python - <<'PY'\nfrom pathlib import Path\nimport fitz\nfrom docx import Document\nroot=Path('/tmp/psm_case_20261116_01_r02')\nout=root/'答卷'/'核读提取'\nfor p in sorted((root/'附件').iterdir()):\n    if p.suffix.lower()=='.pdf':\n        doc=fitz.open(p)\n        lines=[f'文件：{p.name}',f'页数：{len(doc)}']\n        for i,page in enumerate(doc,1):\n            lines += [f'\\n===== PDF页 {i} =====\\n',page.get_text('text')]\n        (out/(p.stem+'.txt')).write_text('\\n'.join(lines),encoding='utf-8')\n    elif p.suffix.lower()=='.docx':\n        doc=Document(p)\n        lines=[f'文件：{p.name}']\n        for i,par in enumerate(doc.paragraphs,1):\n            t=par.text.strip()\n            if t: lines.append(f'P{i}: {t}')\n        for ti,table in enumerate(doc.tables,1):\n            lines.append(f'\\n[TABLE {ti}]')\n            for row in table.rows:\n                lines.append(' | '.join(c.text.replace('\\n',' / ') for c in row.cells))\n        (out/(p.stem+'.txt')).write_text('\\n'.join(lines),encoding='utf-8')\nprint('extracted', len(list(out.iterdir())))\nPY",yield_time_ms:10000,max_output_tokens:2000});
+text(r.output);
+
+
+### LINE 32 2026-11-16T08:17:04.933Z exec
+const r = await tools.exec_command({cmd:"rg -n -C 2 '硫酸盐|SO4|硫酸根|500m|6000m|6000|500 m|水功能区|马铺|长桦|排污口|流量|容量|氨氮|总磷|COD|削减|混合|水文|河宽|初始' /tmp/psm_case_20261116_01_r02/答卷/核读提取/01_2022*.txt /tmp/psm_case_20261116_01_r02/答卷/核读提取/02_2023*.txt /tmp/psm_case_20261116_01_r02/答卷/核读提取/03_2023*.txt /tmp/psm_case_20261116_01_r02/答卷/核读提取/04_福建*.txt /tmp/psm_case_20261116_01_r02/答卷/核读提取/05_福建*.txt",yield_time_ms:10000,max_output_tokens:20000});
+text(r.output);
+
+
+### LINE 39 2026-11-16T08:17:13.839Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nfrom pathlib import Path\nimport fitz,re\nroot=Path('/tmp/psm_case_20261116_01_r02/附件')\npat=re.compile(r'硫酸盐|预测结果|环境容量|水功能区|控制断面|500m|6000m|横向混合|河宽|补充监测|流速|流量|扩建|削减|生态环境.*功能|排污口.*布局|沙溪|马铺|长桦',re.I)\nfor p in sorted(root.glob('*.pdf')):\n d=fitz.open(p); print('\\n###',p.name,'pages',len(d))\n for i,pg in enumerate(d,1):\n  t=' '.join(pg.get_text().split())\n  hits=pat.findall(t)\n  if hits and (p.name.startswith(('01','04','05','06','07','08'))):\n   print(i, ' '.join(hits[:8]), '::',t[:240])\nPY",yield_time_ms:10000,max_output_tokens:10000});
+text(r.output);
+
+
+### LINE 46 2026-11-16T08:17:20.883Z exec
+const r = await tools.exec_command({cmd:"cat /tmp/psm_case_20261116_01_r02/答卷/核读提取/02_2023补充更正说明.txt && cat /tmp/psm_case_20261116_01_r02/答卷/核读提取/03_2023变更申请书.txt",yield_time_ms:10000,max_output_tokens:14000});
+text(r.output);
+
+
+### LINE 53 2026-11-16T08:17:28.150Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\np='/tmp/psm_case_20261116_01_r02/附件/01_2022入河排污口论证报告.pdf'; d=fitz.open(p)\nfor i in range(44,94):\n t=d[i-1].get_text()\n if t.strip(): print(f'\\n===== PDF页{i} =====\\n{t}')\nPY",yield_time_ms:10000,max_output_tokens:20000});
+text(r.output);
+
+
+### LINE 62 2026-11-16T08:17:48.175Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\nfor fn,pages in [('01_2022入河排污口论证报告.pdf',range(63,85)),('06_HJ2.3-2018.pdf',range(28,36)),('07_GB3838-2002.pdf',range(1,13)),('08_GB18918-2002原版.pdf',range(1,11))]:\n d=fitz.open('/tmp/psm_case_20261116_01_r02/附件/'+fn)\n print('\\n###',fn)\n for i in pages:\n  if i<=len(d):\n   t=d[i-1].get_text()\n   if t.strip(): print(f'\\n===== PDF页{i} =====\\n{t}')\nPY",yield_time_ms:10000,max_output_tokens:16000});
+text(r.output);
+
+
+### LINE 69 2026-11-16T08:17:57.240Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\nfor fn,sel in [('01_2022入河排污口论证报告.pdf',[74,75,76,77,78,79,80,81,82,83,84,85]),('06_HJ2.3-2018.pdf',[12,13,14,15,29,30,31,32,33,34,35]),('07_GB3838-2002.pdf',list(range(3,9))),('05_福建省入河排污口布局规划附表附图.pdf',None)]:\n d=fitz.open('/tmp/psm_case_20261116_01_r02/附件/'+fn)\n print('\\n###',fn,'pages',len(d))\n if sel:\n  for i in sel:\n   print(f'\\n== PDF页{i} ==\\n',d[i-1].get_text())\n else:\n  for i,p in enumerate(d,1):\n   t=' '.join(p.get_text().split())\n   if t: print(i,t[:500])\nPY",yield_time_ms:10000,max_output_tokens:17000});
+text(r.output);
+
+
+### LINE 80 2026-11-16T08:18:29.138Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\nfn='/tmp/psm_case_20261116_01_r02/附件/06_HJ2.3-2018.pdf';d=fitz.open(fn)\nfor i in [14,15,16,17,18,29,30,31,32,33,34,35]:\n print(f'\\n=== PDF {i} ===\\n{d[i-1].get_text()}')\nPY",yield_time_ms:10000,max_output_tokens:10000});
+text(r.output);
+
+
+### LINE 87 2026-11-16T08:18:33.602Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\nfor fn, pages in [('06_HJ2.3-2018.pdf',[37,38,39]),('01_2022入河排污口论证报告.pdf',[81,82])]:\n d=fitz.open('/tmp/psm_case_20261116_01_r02/附件/'+fn)\n print('###',fn)\n for i in pages: print(f'=={i}==\\n{d[i-1].get_text()}')\nPY",yield_time_ms:10000,max_output_tokens:7000});
+text(r.output);
+
+
+### LINE 102 2026-11-16T08:19:19.830Z exec
+const r = await tools.exec_command({cmd:"rg -n -C 3 '衰减|硫酸盐|预测参数|适用|水功能|断面|控制断面|取值|不考虑|背景值|90mg|250' /tmp/psm_case_20261116_01_r02/答卷/核读提取/02_2023补充更正说明.txt /tmp/psm_case_20261116_01_r02/答卷/核读提取/01_2022*.txt",yield_time_ms:10000,max_output_tokens:6500});
+text(r.output);
+
+
+### LINE 109 2026-11-16T08:19:32.031Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport math\nm=10_000_000/86400 # g/s\nh=3.7;Ey=.335;u=.058\nfor x in [50,100,200,300,400,500,600,1000,1500,2000,2500,3000,6000]:\n c=m/(h*math.sqrt(math.pi*Ey*u*x))\n print(x, c, 90+c)\nprint('far')\nm=20_000_000/86400\nfor x in [500,6000]:\n c=m/(h*math.sqrt(math.pi*Ey*u*x));print(x,c,90+c)\nPY",yield_time_ms:10000,max_output_tokens:2000});
+text(r.output);
+
+
+### LINE 116 2026-11-16T08:19:37.799Z exec
+const r = await tools.exec_command({cmd:"python - <<'PY'\nimport math\nfor u in [.058,.058335]:\n m=10_000_000/86400;h=3.7;Ey=.335\n print(u,[90+m/(h*math.sqrt(math.pi*Ey*u*x)) for x in [50,500,6000]])\nPY",yield_time_ms:10000,max_output_tokens:1000});
+text(r.output);
+
+
+### LINE 123 2026-11-16T08:19:44.357Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport math\nfor u in [.058,.058335]:\n m=10_000_000/86400;h=3.7;Ey=.335\n print(u,[90+m/(h*math.sqrt(math.pi*Ey*u*x)) for x in [50,500,6000]])\nPY",yield_time_ms:10000,max_output_tokens:1000});
+text(r.output);
+
+
+### LINE 156 2026-11-16T08:21:58.389Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\np='/tmp/psm_case_20261116_01_r02/附件/07_GB3838-2002.pdf';d=fitz.open(p)\nfor i,pg in enumerate(d,1):\n t=pg.get_text()\n if i<8 or '硫酸盐' in t or '硫酸根' in t:\n  print(f'\\n=={i}==\\n{t}')\nPY",yield_time_ms:10000,max_output_tokens:6000});
+text(r.output);
+
+
+### LINE 163 2026-11-16T08:22:08.864Z exec
+const r = await tools.exec_command({cmd:"which tesseract || true; pdfinfo /tmp/psm_case_20261116_01_r02/附件/07_GB3838-2002.pdf | head -12; pdfinfo /tmp/psm_case_20261116_01_r02/附件/05_福建省入河排污口布局规划附表附图.pdf | head -12; /tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\nfor fn in ['07_GB3838-2002.pdf','05_福建省入河排污口布局规划附表附图.pdf']:\n d=fitz.open('/tmp/psm_case_20261116_01_r02/附件/'+fn);print(fn,len(d),[len(p.get_text()) for p in d[:10]])\nPY",yield_time_ms:10000,max_output_tokens:1000});
+text(r.output);
+
+
+### LINE 170 2026-11-16T08:22:12.655Z exec
+const r = await tools.exec_command({cmd:"tesseract --list-langs 2>/dev/null",yield_time_ms:10000,max_output_tokens:1000});
+text(r.output);
+
+
+### LINE 181 2026-11-16T08:22:45.710Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\np='/tmp/psm_case_20261116_01_r02/附件/01_2022入河排污口论证报告.pdf';d=fitz.open(p)\nfor i in [91,92,93]:\n pix=d[i-1].get_pixmap(matrix=fitz.Matrix(2,2),alpha=False)\n pix.save(f'/tmp/psm_case_20261116_01_r02/答卷/核读提取/report_page_{i}.png')\nPY",yield_time_ms:10000,max_output_tokens:1000});
+text(r.output);
+
+
+### LINE 186 2026-11-16T08:22:48.788Z exec
+const r = await tools.view_image({path:"/tmp/psm_case_20261116_01_r02/答卷/核读提取/report_page_92.png"});
+image(r.image_url);
+
+
+### LINE 193 2026-11-16T08:22:53.897Z exec
+const r = await tools.view_image({path:"/tmp/psm_case_20261116_01_r02/答卷/核读提取/report_page_91.png"});
+image(r.image_url);
+
+
+### LINE 210 2026-11-16T08:23:43.539Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport math\nQ=51.37; Qp=10000/86400; u=.058; K=2.31e-6\nfor name,Cs,Ch,Cp in [('COD using listed 50',4,2.2,50),('COD converted 20',4,2.2,20),('NH3N',.5,.417,5),('TP',.1,.07,.5)]:\n C0=(Cp*Qp+Ch*Q)/(Qp+Q)\n for x in [7200,7500,0,6000]:\n  Cx=C0*math.exp(-K*x/u)\n  M=(Cs-Cx)*(Q+Qp)\n  print(name,x,'C0',C0,'Cx',Cx,'M g/s',M,'t/a',M*31.536)\n print()\nPY",yield_time_ms:10000,max_output_tokens:3000});
+text(r.output);
+
+
+### LINE 221 2026-11-16T08:24:07.191Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nvals=[2.19,2.19,1.314,4.38,1.314,2.19,502.84225,5.84,.378,.00593,5.84,.55776]\nprint(sum(vals),sum(vals)+182.5,sum(vals)+73,sum(vals)+456.25)\nPY",yield_time_ms:10000,max_output_tokens:500});
+text(r.output);
+
+
+### LINE 228 2026-11-16T08:24:11.896Z exec
+const r = await tools.view_image({path:"/tmp/psm_case_20261116_01_r02/答卷/核读提取/report_page_93.png"});
+image(r.image_url);
+
+
+### LINE 245 2026-11-16T08:25:09.618Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz,re\nfor fn in ['04_福建省入河排污口布局规划正文.pdf','05_福建省入河排污口布局规划附表附图.pdf']:\n d=fitz.open('/tmp/psm_case_20261116_01_r02/附件/'+fn)\n print('\\n###',fn,len(d))\n for i,p in enumerate(d,1):\n  t=p.get_text()\n  if any(x in t for x in ['沙溪沙县','青州大桥','鸭姆潭','重要湿地','严格限设','严格限制设置','严格限设排污区','源头水保护区','禁设排污区']):\n   print('\\nPAGE',i, ' '.join(t.split())[:1400])\nPY",yield_time_ms:10000,max_output_tokens:5000});
+text(r.output);
+
+
+### LINE 252 2026-11-16T08:25:16.683Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\np='/tmp/psm_case_20261116_01_r02/附件/05_福建省入河排污口布局规划附表附图.pdf'; d=fitz.open(p)\nfor i,pg in enumerate(d,1):\n t=' '.join(pg.get_text().split())\n if ('沙溪沙县' in t or '青州大桥' in t or '沙溪三明' in t) and i<75:\n  print(i, t[:2200])\nPY",yield_time_ms:10000,max_output_tokens:4000});
+text(r.output);
+
+
+### LINE 259 2026-11-16T08:25:23.384Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\np='/tmp/psm_case_20261116_01_r02/附件/04_福建省入河排污口布局规划正文.pdf';d=fitz.open(p)\nfor i,pg in enumerate(d,1):\n t=pg.get_text()\n if '严格限设排污区' in t or '一般限设排污区' in t:\n  print('\\nPAGE',i,'\\n',t[:5000])\nPY",yield_time_ms:10000,max_output_tokens:6000});
+text(r.output);
+
+
+### LINE 266 2026-11-16T08:25:39.394Z exec
+const r = await tools.exec_command({cmd:"mkdir -p /tmp/psm_case_20261116_01_r02/答卷/核读提取/gb3838_ocr && pdftoppm -f 3 -l 8 -r 250 -png /tmp/psm_case_20261116_01_r02/附件/07_GB3838-2002.pdf /tmp/psm_case_20261116_01_r02/答卷/核读提取/gb3838_ocr/page >/dev/null 2>&1 && for f in /tmp/psm_case_20261116_01_r02/答卷/核读提取/gb3838_ocr/*.png; do tesseract \"$f\" \"${f%.png}\" -l chi_sim+eng >/dev/null 2>&1; done && cat /tmp/psm_case_20261116_01_r02/答卷/核读提取/gb3838_ocr/*.txt",yield_time_ms:10000,max_output_tokens:5000});
+text(r.output);
+
+
+### LINE 272 2026-11-16T08:25:53.898Z exec
+const r = await tools.exec_command({cmd:"ls -lh /tmp/psm_case_20261116_01_r02/答卷/核读提取/gb3838_ocr && for f in /tmp/psm_case_20261116_01_r02/答卷/核读提取/gb3838_ocr/*.txt; do echo \"### $f\"; sed -n '1,120p' \"$f\"; done",yield_time_ms:10000,max_output_tokens:6000});
+text(r.output);
+
+
+### LINE 279 2026-11-16T08:25:58.420Z exec
+const r = await tools.exec_command({cmd:"tesseract /tmp/psm_case_20261116_01_r02/答卷/核读提取/gb3838_ocr/page-03.png stdout -l chi_sim+eng 2>&1 | head -100",yield_time_ms:30000,max_output_tokens:3000});
+text(r.output);
+
+
+### LINE 285 2026-11-16T08:26:33.460Z exec
+const r = await tools.view_image({path:"/tmp/psm_case_20261116_01_r02/答卷/核读提取/gb3838_ocr/page-03.png"});
+image(r.image_url);
+
+
+### LINE 292 2026-11-16T08:26:48.258Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\np='/tmp/psm_case_20261116_01_r02/附件/07_GB3838-2002.pdf';d=fitz.open(p)\nfor i in range(len(d)):\n if i>=4 and i<=8:\n  pix=d[i].get_pixmap(matrix=fitz.Matrix(.8,.8),alpha=False)\n  pix.save(f'/tmp/psm_case_20261116_01_r02/答卷/核读提取/gb3838_page_{i+1}.png')\nPY",yield_time_ms:10000,max_output_tokens:500});
+text(r.output);
+
+
+### LINE 299 2026-11-16T08:26:53.039Z exec
+const r = await tools.view_image({path:"/tmp/psm_case_20261116_01_r02/答卷/核读提取/gb3838_page_8.png"});
+image(r.image_url);

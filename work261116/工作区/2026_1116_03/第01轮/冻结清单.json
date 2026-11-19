@@ -1,0 +1,50 @@
+{
+  "round": "第01轮",
+  "question_id": "2026_1116_03",
+  "reviewer": "Franklin /root/reviewer",
+  "root_thread_id": "01a1e47b-e109-79f2-8631-469b7541b446",
+  "maker_thread_id": "01a1e48d-93d4-7731-89a2-62f263765032",
+  "frozen_at_utc": "2026-11-16T13:39:19.860622+00:00",
+  "criterion_count": 27,
+  "total_score": 100,
+  "input_independent_pdfs": 3,
+  "input_pages": 252,
+  "files": [
+    {
+      "path": "题目.md",
+      "bytes": 39784,
+      "sha256": "7d8de4513f8018d5469d0e3587c70920a8a53e5e31e2f59efadb86798fdcd6f1"
+    },
+    {
+      "path": "输入/题干.md",
+      "bytes": 4980,
+      "sha256": "27e564b55569238ae742993ecfae818a1d82c9831ca5280944ffd8e7962d9b6a"
+    },
+    {
+      "path": "输入/附件/城市消防站建设标准_建标152-2017.pdf",
+      "bytes": 4412714,
+      "sha256": "ac7760d42e0c2a3d93ed4e841135f2e8cf12395ebb4cc128cbf95c749bbebea1",
+      "pages": 77
+    },
+    {
+      "path": "输入/附件/城市消防规划规范_GB51080-2015_公开转载.pdf",
+      "bytes": 1703212,
+      "sha256": "760131680f17524d4db1b0f5a12eff19a57c2c96619fea804f913530a03ad12d",
+      "pages": 37
+    },
+    {
+      "path": "输入/附件/象山县消防专项规划_2021报批说明书.pdf",
+      "bytes": 5870800,
+      "sha256": "ed964888d4d5d2cf7a71859833b6598149e26efdfafce4c852d4d0a0ae44856a",
+      "pages": 138
+    },
+    {
+      "path": "标准答案附件/象山县近期消防建设会审工作簿.xlsx",
+      "bytes": 29368,
+      "sha256": "97002f19cd73da4dcffdf257bb6cd666e59403c0f77f76c96b07380b774f5326"
+    }
+  ],
+  "student_input_root": "/tmp/public_service_student03_r01_01a1e48d/输入",
+  "student_output_root": "/tmp/public_service_student03_r01_01a1e48d/答卷",
+  "status": "冻结完成，允许启动全新gpt-6-luna/high独立学生；尚无成绩与盲测有效性结论"
+}

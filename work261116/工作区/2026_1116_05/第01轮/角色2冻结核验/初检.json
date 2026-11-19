@@ -1,0 +1,47 @@
+{
+  "formula_count": 4495,
+  "pdfs": [
+    {
+      "name": "国抽实施细则2024.pdf",
+      "pages": 394,
+      "sha256": "d0146d7b2731e9e6494476f22ca782eb6f1cb745c2362df2d4a168bc8be09217"
+    },
+    {
+      "name": "许昌2024抽检采购.pdf",
+      "pages": 100,
+      "sha256": "9536fbdbeb044e907733f107f1465874cd0ea87928f91f3744b781b601380d20"
+    },
+    {
+      "name": "食品安全抽样检验管理办法2022.pdf",
+      "pages": 23,
+      "sha256": "efcc4f5ec47181c6beda7511adc46b1337f3ff84936317a6b628ffb82dd5d552"
+    }
+  ],
+  "rubric_count": 37,
+  "score_total": 100,
+  "modified_ids": {
+    "G01": 18,
+    "G02": 19,
+    "M04": 37,
+    "RMS4": 65,
+    "FMS1": 49
+  },
+  "table_rows": 14,
+  "pipe_counts": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "reference_sha256": "1644b81251e0a3dd951e1cafbf80dcacb403afb4db93c640f011baf80d65bced"
+}

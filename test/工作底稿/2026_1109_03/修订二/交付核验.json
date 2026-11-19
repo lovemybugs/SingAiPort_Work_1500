@@ -1,0 +1,18 @@
+{
+  "fields": 12,
+  "rubric_items": 22,
+  "score": 100,
+  "attachment_pages": [
+    65,
+    53,
+    64,
+    49,
+    6,
+    7
+  ],
+  "test_bundle_files": 7,
+  "docx_xml_valid": true,
+  "task_matches_question": true,
+  "visual_word_review": false,
+  "model_test": "待实测"
+}

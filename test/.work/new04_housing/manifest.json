@@ -1,0 +1,68 @@
+[
+  {
+    "key": "annual23",
+    "file": "01_华夏北京保障房REIT_2023年年度报告.pdf",
+    "pages": 90,
+    "bytes": 1845151,
+    "sha256": "ecd0b17609c3dbb84e24b8b9fe3f99e02d062f0ef362a6b50ee5744381fe5790",
+    "date": "2024-03-28",
+    "source": "https://www.chinaamc.com/c/2024-03-28/688913.shtml",
+    "download": "https://static.cninfo.com.cn/finalpage/2024-03-28/1219432246.PDF",
+    "use": "2023全年原有两项目收入、年末面积、月均与期末区别、保障属性及配租程序"
+  },
+  {
+    "key": "annual24",
+    "file": "02_华夏北京保障房REIT_2024年年度报告.pdf",
+    "pages": 106,
+    "bytes": 2278462,
+    "sha256": "734907c7113df66405bd28b4d133212855100ee3dc2d08993bd1f6bdf389903c",
+    "date": "2025-03-31",
+    "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-03-31/508068_20250331_IXIQ.pdf",
+    "download": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-03-31/508068_20250331_IXIQ.pdf",
+    "use": "2024逐季配租、调租适用范围、历史资金与货币基金期末、资本支出及当年无激励原因"
+  },
+  {
+    "key": "prospectus",
+    "file": "03_2024年度第一次扩募招募说明书_2025年5月正式稿.pdf",
+    "pages": 1177,
+    "bytes": 78868327,
+    "sha256": "fefb082358a1dd83032dffa24f5fd98c579f9afc0251ca661f679b31fddfb97f",
+    "date": "2025-05-24",
+    "source": "https://www.chinaamc.com/c/2025-05-24/10000448074.shtml",
+    "download": "https://www.chinaamc.com/upload/resources/file/2025/05/23/华夏北京保障房中心租赁住房封闭式基础设施证券投资基金2024年度第一次扩募并新购入基础设施项目招募说明书.pdf",
+    "use": "历史扩募预测、2026逐项目收入预测、费用定义、配租周期及政策限制"
+  },
+  {
+    "key": "transaction",
+    "file": "04_2024年度第一次扩募交易实施情况报告书.pdf",
+    "pages": 4,
+    "bytes": 280657,
+    "sha256": "e177862d4310cf6365f4de82e51584aaa2956a2e01390351049de53bdbb0a0ce",
+    "date": "2025-06-17",
+    "source": "https://www.chinaamc.com/c/2025-06-17/894123.shtml",
+    "download": "https://www.chinaamc.com/upload/resources/file/2025/06/16/435951.pdf",
+    "use": "独立确认基金合同更新、股权交割时点、实际募集规模及交易层次"
+  },
+  {
+    "key": "interim25",
+    "file": "05_华夏北京保障房REIT_2025年中期报告.pdf",
+    "pages": 107,
+    "bytes": 1499847,
+    "sha256": "fe68fcfd900a44b4e72b68619ab5b44b959f64f7e37ce9f183ef1f70984b64bc",
+    "date": "2025-08-30",
+    "source": "https://www.chinaamc.com/c/2025-08-30/10000463442.shtml",
+    "download": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-08-30/508068_20250830_GSM5.pdf",
+    "use": "费用分类变更、四项目具体考核门槛、正负奖罚与达标免罚条款"
+  },
+  {
+    "key": "annual25",
+    "file": "06_华夏北京保障房REIT_2025年年度报告.pdf",
+    "pages": 129,
+    "bytes": 4037250,
+    "sha256": "04274c1dd800dbb5bb062dbf5cbe6c033c188b09e4437219e7ccc3bd5eab3627",
+    "date": "2026-03-27",
+    "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-27/508068_20260327_QEYG.pdf",
+    "download": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-27/508068_20260327_QEYG.pdf",
+    "use": "六资产期末经营参数、原有与新增项目分拆、预测完成度、两层收购现金、预留及管理费勾稽"
+  }
+]

@@ -1,0 +1,91 @@
+[
+  {
+    "case": "资金2200",
+    "input": {
+      "B4": 2200
+    },
+    "summary_row": 5,
+    "actual_B_to_I": [
+      9,
+      60,
+      3315,
+      1115,
+      5,
+      2,
+      "工业园+西周；",
+      "须分期或同时补足资源"
+    ],
+    "expected_max_stations": 2,
+    "expected_selected": "工业园+西周；",
+    "errors": [],
+    "passed": true,
+    "returncode": 0
+  },
+  {
+    "case": "同班44",
+    "input": {
+      "B5": 44
+    },
+    "summary_row": 5,
+    "actual_B_to_I": [
+      9,
+      60,
+      3315,
+      165,
+      16,
+      2,
+      "工业园+西周；",
+      "须分期或同时补足资源"
+    ],
+    "expected_max_stations": 2,
+    "expected_selected": "工业园+西周；",
+    "errors": [],
+    "passed": true,
+    "returncode": 0
+  },
+  {
+    "case": "充足资源",
+    "input": {
+      "B4": 4000,
+      "B5": 100
+    },
+    "summary_row": 6,
+    "actual_B_to_I": [
+      15,
+      90,
+      3825,
+      0,
+      0,
+      3,
+      "大目湾+工业园+西周；",
+      "全开资源可行"
+    ],
+    "expected_max_stations": 3,
+    "expected_selected": "大目湾+工业园+西周；",
+    "errors": [],
+    "passed": true,
+    "returncode": 0
+  },
+  {
+    "case": "等级改二级",
+    "input": {
+      "B15": "二级"
+    },
+    "summary_row": 5,
+    "actual_B_to_I": [
+      6,
+      45,
+      3060,
+      0,
+      0,
+      3,
+      "大目湾+工业园+西周；",
+      "全开资源可行"
+    ],
+    "expected_max_stations": 3,
+    "expected_selected": "大目湾+工业园+西周；",
+    "errors": [],
+    "passed": true,
+    "returncode": 0
+  }
+]

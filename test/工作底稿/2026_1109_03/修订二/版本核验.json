@@ -1,0 +1,17 @@
+{
+  "revision": "修订二",
+  "question_sha256": "633c6cbcd42fc752608bd67f32ccb00a637eef18f17ed9972ee183fa2d986619",
+  "attachments": {
+    "01_济南奥林匹克体育中心2021年度决算.pdf": "485d72c34d10dd1ff0787caed23666a0010706bb36f0999949c7a298e7e6a06f",
+    "02_济南市全民健身中心2021年度决算.pdf": "fb5b3e66c1d203e4419aa1b220f7cb9e5a9b0e4a871da499a5c0153cba6eca22",
+    "03_济南市全民健身中心2022年度决算.pdf": "72b9b41f6e7230d280bbbe41457a6dde381fc3ceb91961d873df67627943ceba",
+    "04_原济南奥林匹克体育中心2022年度决算.pdf": "06e6a1ca39f98ab10864030acb54f620d6d4936397ca258e894f1f05c882a4db",
+    "05_公共体育场馆基本公共服务规范_2021版.pdf": "1fa95a877b6ab0d5e061a9fd95a31d8417a908e8995c1c9837b6a484caf0e4f4",
+    "06_公共体育场馆免费低收费开放补助资金管理办法_2022版.pdf": "7ac171b6078d8fe59b90254c7f5096de14a9191393b3e3f9545a5b8818c1a7e8"
+  },
+  "test_bundle": "/root/Work/test/2026_1109_03_修订二_测试输入.zip",
+  "test_bundle_sha256": "dc129a61d3f351808c8b53f1c34992b006bd9ccd511f423a3b7f359838b8ba0d",
+  "rubric_items": 22,
+  "total_score": 100,
+  "model_test_status": "待再次实测"
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "host": 0,
+    "objective": [
+      0,
+      20
+    ],
+    "minimum_new_nurses": 46,
+    "extra_after_baseline": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "new_capacity": [
+      0,
+      4,
+      3,
+      3,
+      6,
+      7
+    ]
+  },
+  {
+    "host": 1,
+    "objective": [
+      20,
+      40
+    ],
+    "minimum_new_nurses": 50,
+    "extra_after_baseline": [
+      0,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "new_capacity": [
+      0,
+      24,
+      3,
+      3,
+      6,
+      7
+    ]
+  },
+  {
+    "host": 2,
+    "objective": [
+      20,
+      40
+    ],
+    "minimum_new_nurses": 50,
+    "extra_after_baseline": [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    "new_capacity": [
+      0,
+      4,
+      23,
+      3,
+      6,
+      7
+    ]
+  },
+  {
+    "host": 3,
+    "objective": [
+      20,
+      40
+    ],
+    "minimum_new_nurses": 50,
+    "extra_after_baseline": [
+      0,
+      0,
+      0,
+      4,
+      0,
+      0
+    ],
+    "new_capacity": [
+      0,
+      4,
+      3,
+      23,
+      6,
+      7
+    ]
+  },
+  {
+    "host": 4,
+    "objective": [
+      20,
+      40
+    ],
+    "minimum_new_nurses": 50,
+    "extra_after_baseline": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      1
+    ],
+    "new_capacity": [
+      0,
+      4,
+      3,
+      3,
+      21,
+      9
+    ]
+  },
+  {
+    "host": 5,
+    "objective": [
+      9,
+      29
+    ],
+    "minimum_new_nurses": 48,
+    "extra_after_baseline": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "new_capacity": [
+      0,
+      4,
+      3,
+      3,
+      11,
+      9
+    ]
+  }
+]

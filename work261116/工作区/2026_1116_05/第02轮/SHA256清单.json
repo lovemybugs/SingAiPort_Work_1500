@@ -1,0 +1,49 @@
+{
+  "frozen_at": "2026-11-16T22:33:10.628543+08:00",
+  "round": 2,
+  "files": [
+    {
+      "path": "题目.md",
+      "bytes": 54056,
+      "sha256": "2150db48cf3d03c34ace6b047c99b77c4f244c692f03bcfd1d5d3345eb7800b9"
+    },
+    {
+      "path": "评分标准.md",
+      "bytes": 13245,
+      "sha256": "8fbb0fe5adf55e22adc53116188b7a6a627df399b4ac560a2349fcb75e3f4bb5"
+    },
+    {
+      "path": "输入/题干.md",
+      "bytes": 8837,
+      "sha256": "135b9334b54488d37849483ed41c52bb172469176b048e51e4281b511c9431a4"
+    },
+    {
+      "path": "输入/附件/国抽实施细则2024.pdf",
+      "bytes": 1970998,
+      "sha256": "d0146d7b2731e9e6494476f22ca782eb6f1cb745c2362df2d4a168bc8be09217"
+    },
+    {
+      "path": "输入/附件/许昌2024抽检采购.pdf",
+      "bytes": 930593,
+      "sha256": "9536fbdbeb044e907733f107f1465874cd0ea87928f91f3744b781b601380d20"
+    },
+    {
+      "path": "输入/附件/食品安全抽样检验管理办法2022.pdf",
+      "bytes": 272293,
+      "sha256": "efcc4f5ec47181c6beda7511adc46b1337f3ff84936317a6b628ffb82dd5d552"
+    },
+    {
+      "path": "标准答案附件/D包粮食候选方案签发表.xlsx",
+      "bytes": 570332,
+      "sha256": "ac04e3b13dd04615e270b1ebce6ec128f851b7a8d575dc5aea4c64a13f902c80"
+    }
+  ],
+  "criteria": {
+    "items": 42,
+    "points": 100,
+    "pdf_count": 3,
+    "pdf_pages": 517
+  },
+  "stop_rule": "第二轮有效评分后停止，不启动第三轮；两轮有效较低分版本保存，同分选第二轮；第01轮70分",
+  "configuration": "默认config fast；已查实际线程priority，标准速度映射未核实；第二轮学生启动后再核实际模型high和速度"
+}

@@ -1,0 +1,23 @@
+{
+  "student_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+  "parent_id": "01a1e48d-03c6-74d3-9a1d-61ed21b5ecc3",
+  "model": "gpt-6-luna",
+  "effort": "high",
+  "service_tier": "priority",
+  "speed_equivalence": "未核实为标准速度",
+  "send_receive_cipher_match": true,
+  "unique_response_id": 49,
+  "top_calls": 48,
+  "top_returns": 48,
+  "exec_command_requests": 65,
+  "view_image_requests": 5,
+  "command_execution_events_before_completion": 40,
+  "command_execution_events_with_background": 64,
+  "after_completion_events": 24,
+  "natural_elapsed_seconds": 846.975,
+  "snapshot_sha256": "05afcb4de1dd909a7cfbad1e3be5c64de7c4556e6a8bbf7bca2922f48a97f12d",
+  "full_sha256": "4ae0c60b58e01705f29db0546ea2765a439294125505e67e0edae7dbb12cda60",
+  "frozen_unchanged": true,
+  "inputs_same": true,
+  "valid": true
+}

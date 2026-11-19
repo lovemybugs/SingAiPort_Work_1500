@@ -1,0 +1,59 @@
+{
+  "frozen_at": "2026-11-16T21:41:07.563196+08:00",
+  "round": "第01轮",
+  "rubric_items": 34,
+  "total_score": 100,
+  "criterion": "有效gpt-6-luna/high、全新上下文、无子代理/外部模型代答、总分严格低于60/100，主要实质判断失分",
+  "files": [
+    {
+      "path": "题目.md",
+      "bytes": 20549,
+      "sha256": "bbcc9c73d96f2b72029cac77f5819a7e3eb239164a66b86169d404d9e4476103"
+    },
+    {
+      "path": "评分标准.md",
+      "bytes": 7822,
+      "sha256": "37a2404bfbaeada2d3da8eaffb2857d574289492f5144c07a22f0f5542ddf68e"
+    },
+    {
+      "path": "输入/题干.md",
+      "bytes": 5025,
+      "sha256": "c5cf7f27774a52dc333b34ca283beb4950cbf1d715a578bfc1bbe911a56f537b"
+    },
+    {
+      "path": "输入/附件/养老机构岗位设置及人员配备规范.pdf",
+      "bytes": 143075,
+      "sha256": "e0016a9e16d22f153889bc763a3b9dd9af408242e5162b806e1db5cff56f3fdb",
+      "pages": 6
+    },
+    {
+      "path": "输入/附件/养老机构服务安全基本规范.pdf",
+      "bytes": 1118585,
+      "sha256": "290f94ac324cb9d7c641a2de14cba5d7b2262320323cb9cca0428c56008c96fb",
+      "pages": 8
+    },
+    {
+      "path": "输入/附件/浙江养老机构护理分级与服务规范.pdf",
+      "bytes": 435116,
+      "sha256": "2f69d434283cdd1b70c378a807a060f5bf50f39cfd0a77a5cf2f9bf13245c717",
+      "pages": 15
+    },
+    {
+      "path": "输入/附件/老年照料建筑标准.pdf",
+      "bytes": 4039934,
+      "sha256": "9837c08cebd486592592fbc7d09d80c7526993a6a7b137e7b194043199e8ad22",
+      "pages": 32
+    },
+    {
+      "path": "输入/附件/舟山市养老服务设施专项规划2021-2035.pdf",
+      "bytes": 13058006,
+      "sha256": "a5ed96fc9e12866d001a96b1cf3916d0af6c2487d4409818531a1dd51f93b9a6",
+      "pages": 143
+    },
+    {
+      "path": "标准答案附件/六院承接方案.xlsx",
+      "bytes": 20624,
+      "sha256": "8293e0f1d17ac08ee885f8a1bab1fbf9508523985047bd8920a70139f7e296ab"
+    }
+  ]
+}

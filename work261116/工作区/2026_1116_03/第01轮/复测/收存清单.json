@@ -1,0 +1,136 @@
+{
+  "copied_at_utc": "2026-11-16T13:56:54.058733+00:00",
+  "student_thread": "01a1e49c-c7aa-78c0-b1e8-50874edad62c",
+  "files": [
+    {
+      "path": "学生最终回复.md",
+      "bytes": 580,
+      "sha256": "29b53a2937e1098e0efab0583250a72a7ad2c7a72a9b2836b09ea62e9b0fda66"
+    },
+    {
+      "path": "学生完整会话.jsonl",
+      "bytes": 2336716,
+      "sha256": "625df7647c8c7c44a2bfaff6c7f9661e2e497632ce007d34ed6c19c0931fcfe1"
+    },
+    {
+      "path": "答卷/象山县消防近期建设会审意见与分期测算.xlsx",
+      "bytes": 32951,
+      "sha256": "6607a24e0b7b5dcbd822ede6d7b65a213405287c014fa1ffc032f8b8af200433"
+    },
+    {
+      "path": "答卷/work/build_workbook.py",
+      "bytes": 34745,
+      "sha256": "361ea63b92b4f2e090aae0f2ce32353042329713b4d5cbdde3731b80bef0011c"
+    },
+    {
+      "path": "答卷/work/象山县消防专项规划_2021报批说明书.txt",
+      "bytes": 233972,
+      "sha256": "093acce8bbe132c05b075bdcb7770ef92e35f302ffb81ee5274d5cf917dd8a4f"
+    },
+    {
+      "path": "答卷/work/城市消防规划规范_GB51080-2015_公开转载.txt",
+      "bytes": 53054,
+      "sha256": "862079c78ce32bcc3db29e2d2bb23d56c04b31328e13b2c085d70ad22d4b952c"
+    },
+    {
+      "path": "答卷/work/核验记录.txt",
+      "bytes": 1294,
+      "sha256": "de9e3713ed66b26b7db886bda596b93ff94e2e6b3952b68f38b3a3ad28933728"
+    },
+    {
+      "path": "答卷/work/std-20.png",
+      "bytes": 272618,
+      "sha256": "6f6ac65ffa6bf27e94eb11612345e54b5ef8a5598517300b10cc93193cd53d92"
+    },
+    {
+      "path": "答卷/work/test_changes.xlsx",
+      "bytes": 27008,
+      "sha256": "af7272fb01efebdd1836c8789f1f86abe9ae20017f65bf2484cb4ba063e05920"
+    },
+    {
+      "path": "答卷/work/vtab-28.png",
+      "bytes": 259916,
+      "sha256": "0b1c6041af6faaf4098c6882e75bd474a30ce2de94f62edfc819b20f309caa42"
+    },
+    {
+      "path": "答卷/work/std-22.png",
+      "bytes": 63892,
+      "sha256": "fbb12f1c8ca85afdada183d6e3f3d1ec3e439f13cfa3ae6fa0c836aa8c875be2"
+    },
+    {
+      "path": "答卷/work/城市消防站建设标准_建标152-2017.txt",
+      "bytes": 52717,
+      "sha256": "e79944a9886766294c1b265afe13bd75ab2a8e2ef0d93327faf88c0801bc3ff3"
+    },
+    {
+      "path": "答卷/work/std-18.png",
+      "bytes": 344970,
+      "sha256": "e0a2aa35fdfd5698665aee16a0293a78c9d2e517bcdb102bc5db65e06b826084"
+    },
+    {
+      "path": "答卷/work/std-19.png",
+      "bytes": 344663,
+      "sha256": "ddc321f6dfde0a84b7d0c23a13b89d38b38e17c93cc6991ee265128a84196b0c"
+    },
+    {
+      "path": "答卷/work/std-21.png",
+      "bytes": 346163,
+      "sha256": "a048b983524864b2ef1b976293c89ddfb0a123648f7c238b57990d8f824f0614"
+    },
+    {
+      "path": "答卷/work/lo/象山县消防近期建设会审意见与分期测算.xlsx",
+      "bytes": 33333,
+      "sha256": "3fdfd0890e282e37cd6da206c3d7ba9391bf4ccbc0bbb306951d5b2f17ac6d8c"
+    },
+    {
+      "path": "答卷/work/lo6/象山县消防近期建设会审意见与分期测算.xlsx",
+      "bytes": 33302,
+      "sha256": "2804ab31ba0ffdcd34d7cf22d5b8a52f86c75ef2a382524e528c2310742a3471"
+    },
+    {
+      "path": "答卷/work/lo2/象山县消防近期建设会审意见与分期测算.xlsx",
+      "bytes": 33287,
+      "sha256": "d1a020adb5547913e9dfaced539fc0b1eedb3e110a0d746f3447f12987d41f3b"
+    },
+    {
+      "path": "答卷/work/lo4/象山县消防近期建设会审意见与分期测算.xlsx",
+      "bytes": 33309,
+      "sha256": "0b2eb135b25e2d0e4ff7ca3bec3e72b50a4a6162fb52db624ce5872742f06156"
+    },
+    {
+      "path": "答卷/work/lo5/test_changes.xlsx",
+      "bytes": 33305,
+      "sha256": "ba9f2a3d6f26337983886534ca9e4b0e50140898652f46a1298734b3d9bf3bf7"
+    },
+    {
+      "path": "答卷/work/render/象山县消防近期建设会审意见与分期测算.pdf",
+      "bytes": 330602,
+      "sha256": "2372ad310f9c9862adc1308dbe9d9be45f4e766263fc7ecf0b172e19fb73cf15"
+    },
+    {
+      "path": "答卷/work/render/finalpage-6.png",
+      "bytes": 216863,
+      "sha256": "1d7f4aa2fceda4aa441a44f478d4a50193de37e4bd18bdde44bc36e4b6a32199"
+    },
+    {
+      "path": "答卷/work/render/finalpage-5.png",
+      "bytes": 38699,
+      "sha256": "48bec7f3036452e858bc24369a3a966a13903e0366a1468d2a15ffab87ce88fb"
+    },
+    {
+      "path": "答卷/work/render/page-5.png",
+      "bytes": 169432,
+      "sha256": "800e27e36c6d5a0c6e952a310e98ae6200e5d5d9580ccd71a2d1671579162ad9"
+    },
+    {
+      "path": "答卷/work/render/rendered.txt",
+      "bytes": 38196,
+      "sha256": "4af81eeeb36d32ebd590589a07524f0ef18e908a325a7b2c26536859962e8d9e"
+    },
+    {
+      "path": "答卷/work/lo3/象山县消防近期建设会审意见与分期测算.xlsx",
+      "bytes": 33284,
+      "sha256": "14bfdc63f74f08093aff022283607c39d23add424f99d9f31707383c3da7a6f3"
+    }
+  ]
+}

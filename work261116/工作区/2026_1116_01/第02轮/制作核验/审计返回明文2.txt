@@ -1,0 +1,1055 @@
+
+### LINE 684
+Script completed
+Wall time 0.7 seconds
+Output:
+
+1072.4704304887728 231.48237821095904 94.50617827936459 94.50616082307731 1.7456287281447658e-05
+1 1.000003873871343
+0.5 1.000003873871343
+0.25 1.0000038738713433
+0.1 1.000003873871343
+0.01 1.0000038738713433
+
+
+### LINE 691
+Script completed
+Wall time 0.3 seconds
+Output:
+
+/usr/local/lib/python3.12/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+HJ 2.3—2018 
+35 
+2
+h
+( , )
+exp(
+)exp(
+)
+4
+π
+y
+y
+m
+uy
+x
+C x y
+C
+k
+E x
+u
+h
+E ux
+=
++
+−
+−
+                 （E.35） 
+式中：
+( ,
+)
+C x y ——纵向距离x、横向距离y 点的污染物浓度，mg/L； 
+m ——污染物排放速率，g/s； 
+其他符号说明同式（E.1）、式（E.2）、式（E.4）、式（E.9）、式（E.30）。 
+当k=0 时，由式（E.36）得到污染混合区外边界等浓度线方程为： 
+e
+ln(
+)
+s
+s
+s
+x
+x
+y
+b
+L
+L
+=
+−
+                            （E.36） 
+其中：
+2
+(
+)
+1
+π
+s
+y
+m
+hCa
+L
+uE
+=
+——污染混合区纵向最大长度； 
+2
+y
+s
+s
+E L
+b
+eu
+=
+——污染混合区横向最大宽度； 
+C
+sL
+X
+e
+=
+——污染混合区最大宽度对应的纵坐标，e 为数学常数，取值2.718。 
+式中：
+a
+C ——允许升高浓度，
+a
+s
+h
+C
+C
+C
+=
+−
+，mg/L； 
+s
+C ——水功能区所执行的污染物浓度标准限值，mg/L。 
+考虑岸边反射影响的宽浅型平直恒定均匀河流，岸边点源稳定排放，浓度分布公式为： 
+2
+1
+h
+1
+(
+2
+)
+( , )
+exp(
+)
+exp
+4
+n
+y
+y
+m
+x
+u y
+nB
+C x y
+C
+k u
+E x
+h
+E ux
+=−
+
+
+−
+=
++
+−
+−
+
+
+π
+
+
+
+
+∑
+            （E.37） 
+宽浅型平直恒定均匀河流，离岸点源排放，浓度分布公式为： 
+2
+2
+1
+h
+1
+(
+2
+)
+(
+2
+2 )
+( , )
+exp(
+)
+exp
+exp
+4
+4
+n
+y
+y
+y
+m
+x
+u y
+nB
+u y
+nB
+a
+C x y
+C
+k u
+E x
+E x
+h
+E ux
+=−
+
+
+
+
+
+
+−
+−
++
+
+
+=
++
+−
+−
++
+−
+
+
+
+
+
+
+4π
+
+
+
+
+
+
+
+
+
+
+
+
+∑
+（E.38） 
+E.6.2.2  瞬时排放 
+不考虑岸边反射影响的宽浅型平直恒定均匀河流，岸边点源排放，浓度分布公式为： 
+2
+2
+h
+(
+)
+( , , )
+exp
+exp(
+)
+4
+4
+2π
+x
+y
+x
+y
+M
+x
+ut
+y
+C x y t
+C
+kt
+E t
+E t
+ht E E
+
+
+−
+=
++
+−
+−
+−
+
+
+
+
+
+
+          （E.39） 
+考虑岸边反射影响的宽浅型平直恒定均匀河流，岸边点源排放，浓度分布公式为： 
+2
+2
+1
+h
+1
+(
+)
+(
+2
+)
+( , , )
+exp(
+)
+exp
+4
+4
+2π
+n
+x
+y
+x
+y
+M
+x
+ut
+y
+nB
+C x y t
+C
+kt
+E t
+E t
+ht E E
+=−
+
+
+−
+−
+=
++
+−
+−
+−
+
+
+
+
+
+
+∑
+        （E.40） 
+宽浅型平直恒定均匀河流，离岸点源排放，浓度分布公式为： 
+2
+2
+1
+h
+2
+1
+(
+2
+)
+exp
+4
+(
+)
+( , , )
+exp(
+)
+4
+4π
+(
+2
+2 )
+exp
+4
+y
+n
+x
+x
+y
+y
+y
+nB
+E t
+M
+x
+ut
+C x y t
+C
+kt
+E t
+ht E E
+y
+nB
+a
+E t
+=−
+
+
+
+
+−
+−
+
+
+
+
+
+
+
+
+−
+
+
+=
++
+−
+−
+
+
+
+
+−
++
+
+
++
+−
+
+
+
+
+
+
+
+
+
+
+∑
+    （E.41） 
+
+
+
+### LINE 698
+Script completed
+Wall time 0.0 seconds
+Output:
+
+[IMAGE/BINARY:input_image]
+
+### LINE 707
+Script completed
+Wall time 0.1 seconds
+Output:
+
+
+
+### LINE 712
+Script completed
+Wall time 0.0 seconds
+Output:
+
+[IMAGE/BINARY:input_image]
+
+### LINE 725
+Script completed
+Wall time 0.0 seconds
+Output:
+
+17:def sulfate_profile(x, y, m_gs, ch=90.0, u=0.058335, ey=0.335, h=3.7, k=0.0):
+21:def sulfate_reflected_profile(x, y, m_gs, B=238.0, ch=90.0, u=0.058335, ey=0.335, h=3.7, k=0.0, nmax=10):
+38:    cs = [sulfate_reflected_profile(x, float(y), m_far, B=b, nmax=10) for y in ys]
+44:    no_ref_values = [sulfate_profile(x, float(y), m_far, ch=ch, u=u, ey=ey, h=h, k=k) for y in ys]
+84:            'near':{'QL_m3d':4000,'Qmapu_m3d':2000,'C_longhua_mgL':2500,'mixed_C_mgL':2500*4000/6000,'load_t_d':10.0,'load_t_a':3650.0,'m_g_s':m_near,'x500_y0_mgL':sulfate_profile(500,0,m_near),'x6000_unbounded_y0_mgL':sulfate_profile(6000,0,m_near),'fullymixed_ignore_Qp_mgL':90+m_near/qh,'fullymixed_include_Qp_mgL':(90*qh+(2500*4000/6000)*qp_near)/(qh+qp_near)},
+85:            'far':{'QL_m3d':8000,'Qmapu_m3d':2000,'C_longhua_mgL':2500,'mixed_C_mgL':2500*8000/10000,'load_t_d':20.0,'load_t_a':7300.0,'m_g_s':m_far,'x500_y0_mgL':sulfate_profile(500,0,m_far),'x6000_unbounded_y0_mgL':sulfate_profile(6000,0,m_far),'x6000_unbounded_yB_mgL':sulfate_profile(6000,b,m_far),'x6000_reflected_y0_mgL':sulfate_reflected_profile(6000,0,m_far,B=b),'x6000_reflected_yB_mgL':sulfate_reflected_profile(6000,b,m_far,B=b),'x6000_reflected_avg_mgL':ch+integral_excess/b,'mass_expected_g_s':m_far,'mass_recovered_g_s':m_recovered,'mass_closure_ratio':m_recovered/m_far,'unbounded_section_mass_ratio':no_ref_mass_fraction,'n5_y0_mgL':sulfate_reflected_profile(6000,0,m_far,B=b,nmax=5),'n10_y0_mgL':sulfate_reflected_profile(6000,0,m_far,B=b,nmax=10),'n5_yB_mgL':sulfate_reflected_profile(6000,b,m_far,B=b,nmax=5),'n10_yB_mgL':sulfate_reflected_profile(6000,b,m_far,B=b,nmax=10),'fullymixed_ignore_Qp_mgL':90+m_far/qh,'fullymixed_include_Qp_mgL':(90*qh+2000*qp_far)/(qh+qp_far)},
+
+
+### LINE 732
+Script completed
+Wall time 0.0 seconds
+Output:
+
+{}
+
+### LINE 739
+Script completed
+Wall time 0.6 seconds
+Output:
+
+Traceback (most recent call last):
+  File "/tmp/psm_case_20261116_01_r02/答卷/计算/生成交付物.py", line 704, in <module>
+    xlsx_build()
+  File "/tmp/psm_case_20261116_01_r02/答卷/计算/生成交付物.py", line 301, in xlsx_build
+    section_header(so, 37, headers)
+  File "/tmp/psm_case_20261116_01_r02/答卷/计算/生成交付物.py", line 59, in section_header
+    c = ws.cell(row, i, value)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/question-docs-venv/lib/python3.12/site-packages/openpyxl/worksheet/worksheet.py", line 246, in cell
+    cell.value = value
+    ^^^^^^^^^^
+AttributeError: 'MergedCell' object attribute 'value' is read-only
+
+
+### LINE 746
+Script completed
+Wall time 0.0 seconds
+Output:
+
+{}
+
+### LINE 753
+Script completed
+Wall time 1.2 seconds
+Output:
+
+/tmp/psm_case_20261116_01_r02/答卷/技术审查意见.docx
+/tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx
+
+
+### LINE 760
+Script completed
+Wall time 1.5 seconds
+Output:
+
+Warning: failed to launch javaldx - java may not function correctly
+convert /tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx as a Calc document -> /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx using filter : Calc MS Excel 2007 XML
+
+
+### LINE 767
+Script completed
+Wall time 0.7 seconds
+Output:
+
+
+ 源强分期
+E5 1666.66666666667 formula= =SUMIFS($F$14:$F$43,$A$14:$A$43,A5,$C$14:$C$43,"SO4调整后")*1000000/D5
+F5 109.5 formula= =SUMIFS($G$14:$G$43,$A$14:$A$43,A5,$C$14:$C$43,"COD")
+G5 10.95 formula= =SUMIFS($G$14:$G$43,$A$14:$A$43,A5,$C$14:$C$43,"TN")
+H5 1.095 formula= =SUMIFS($G$14:$G$43,$A$14:$A$43,A5,$C$14:$C$43,"TP")
+E6 2000 formula= =SUMIFS($F$14:$F$43,$A$14:$A$43,A6,$C$14:$C$43,"SO4调整后")*1000000/D6
+F6 182.5 formula= =SUMIFS($G$14:$G$43,$A$14:$A$43,A6,$C$14:$C$43,"COD")
+G6 10.95 formula= =SUMIFS($G$14:$G$43,$A$14:$A$43,A6,$C$14:$C$43,"TN")
+H6 1.825 formula= =SUMIFS($G$14:$G$43,$A$14:$A$43,A6,$C$14:$C$43,"TP")
+
+ SO4二维守恒
+E22 95.6459463776445 formula= =$B$4+B17/($B$7*SQRT(PI()*$B$9*$B$8*500))*EXP(-$B$8*0^2/(4*$B$9*500))*EXP(-$B$10*500/$B$8)
+E23 101.291892755289 formula= =$B$4+B19/($B$7*SQRT(PI()*$B$9*$B$8*500))*EXP(-$B$8*0^2/(4*$B$9*500))*EXP(-$B$10*500/$B$8)
+E24 93.2596886609632 formula= =$B$4+B19/($B$7*SQRT(PI()*$B$9*$B$8*6000))*EXP(-$B$8*0^2/(4*$B$9*6000))*EXP(-$B$10*6000/$B$8)
+E25 92.1611577179138 formula= =$B$4+B19/($B$7*SQRT(PI()*$B$9*$B$8*6000))*EXP(-$B$8*238^2/(4*$B$9*6000))*EXP(-$B$10*6000/$B$8)
+E26 93.259688660967 formula= =W38
+E27 90.0056817569992 formula= =W276
+E28 91.0883588917981 formula= =B4+SUMPRODUCT(Y38:Y276,Z38:Z276)*B12/3/B6
+E29 231.481481481482 formula= =B19
+E30 49233.4621168327 formula= =B5*B7*B12*SUMPRODUCT(Y38:Y276,Z38:Z276)/3
+E31 212.688556344717 formula= =E30/E29
+E32 212.651502355172 formula= =B5*B7*B12*SUMPRODUCT(AA38:AA276,Z38:Z276)/3/B19
+A35 93.259688660967 formula= =$B$4+$B$19/($B$7*SQRT(PI()*$B$9*$B$8*$B$11))*EXP(-$B$10*$B$11/$B$8)*SUM(EXP(-$B$8*(0-2*-5*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*-4*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*-3*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*-2*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*-1*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*0*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*1*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*2*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*3*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*4*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*5*$B$6)^2/(4*$B$9*$B$8*$B$11)))
+B35 93.259688660967 formula= =$B$4+$B$19/($B$7*SQRT(PI()*$B$9*$B$8*$B$11))*EXP(-$B$10*$B$11/$B$8)*SUM(EXP(-$B$8*(0-2*-10*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*-9*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*-8*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*-7*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*-6*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*-5*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*-4*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*-3*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*-2*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*-1*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*0*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*1*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*2*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*3*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*4*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*5*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*6*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*7*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*8*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*9*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*(0-2*10*$B$6)^2/(4*$B$9*$B$8*$B$11)))
+C35 0 formula= =ABS(B35-A35)
+D35 90.0056817569992 formula= =$B$4+$B$19/($B$7*SQRT(PI()*$B$9*$B$8*$B$11))*EXP(-$B$10*$B$11/$B$8)*SUM(EXP(-$B$8*($B$6-2*-5*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*-4*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*-3*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*-2*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*-1*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*0*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*1*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*2*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*3*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*4*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*5*$B$6)^2/(4*$B$9*$B$8*$B$11)))
+E35 90.0056817569992 formula= =$B$4+$B$19/($B$7*SQRT(PI()*$B$9*$B$8*$B$11))*EXP(-$B$10*$B$11/$B$8)*SUM(EXP(-$B$8*($B$6-2*-10*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*-9*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*-8*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*-7*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*-6*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*-5*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*-4*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*-3*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*-2*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*-1*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*0*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*1*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*2*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*3*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*4*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*5*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*6*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*7*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*8*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*9*$B$6)^2/(4*$B$9*$B$8*$B$11)),EXP(-$B$8*($B$6-2*10*$B$6)^2/(4*$B$9*$B$8*$B$11)))
+F35 0 formula= =ABS(E35-D35)
+
+ 完全混合
+F5 92.2530804115387 formula= =D5+(E5*C5)/B5
+G5 92.1285366108297 formula= =(D5*B5+E5*C5)/(B5+C5)
+F6 94.5061608230773 formula= =D6+(E6*C6)/B6
+G6 94.2937095132417 formula= =(D6*B6+E6*C6)/(B6+C6)
+
+ 容量核量
+N5 3544.50365780691 formula= =M5*31.536
+N6 3630.69820948217 formula= =M6*31.536
+N7 265.510748081178 formula= =M7*31.536
+N8 71.6325627584111 formula= =M8*31.536
+Q5 6494.6121408 formula= =C5*(F5+G5)*31.536
+Q6 6494.6121408 formula= =C6*(F6+G6)*31.536
+
+ 日量筛查
+F5 0.02 formula= =D5*E5/1000000
+G5 7.3 formula= =F5*365
+J5 0.2 formula= =H5*I5/1000000
+K5 0.18 formula= =J5-F5
+L5 65.7 formula= =K5*365
+M5 400 formula= =F5*1000000/I5
+N5 400 formula= =MIN($M$5:$M$7)
+M6 1200 formula= =F6*1000000/I6
+M7 2000 formula= =F7*1000000/I7
+F12 0.014 formula= =D12*E12/1000000
+I12 1750 formula= =F12*1000000/H12
+F13 0.005 formula= =D13*E13/1000000
+I13 10000 formula= =F13*1000000/H13
+
+
+### LINE 776
+Script completed
+Wall time 0.5 seconds
+Output:
+
+38 [0, 93.259688660967, 93.2596886609632, 3.25968866096697, 1, 3.25968866096322]
+39 [0, 93.2592832522665, 93.2592832522627, 3.25928325226646, 4, 3.25928325226266]
+100 [0, 92.0208581262896, 92.020858124491, 2.02085812628955, 2, 2.02085812449099]
+150 [0, 90.6848420951302, 90.6848418680518, 0.684842095130236, 2, 0.684841868051791]
+276 [0, 90.0056817569992, 90.0028408784996, 0.00568175699920914, 1, 0.00284087849961168]
+22 ['近期近岸复现', 500, 0, 'E.35', 95.6459463776445, 'mg/L；与补充表3-4比较']
+23 ['远期近岸复现', 500, 0, 'E.35', 101.291892755289, 'mg/L；与补充表3-5比较']
+24 ['远期6000m近岸', 6000, 0, 'E.35无反射', 93.2596886609632, 'mg/L；用于显示有限河宽截断问题']
+25 ['远期6000m对岸', 6000, 238, 'E.35无反射', 92.1611577179138, 'mg/L；用于显示有限河宽截断问题']
+26 ['远期6000m近岸', 6000, 0, 'E.37有限河宽', 93.259688660967, 'mg/L']
+27 ['远期6000m对岸', 6000, 238, 'E.37有限河宽', 90.0056817569992, 'mg/L']
+28 ['远期6000m断面均值', 6000, '0–238', 'E.37+Simpson', 91.0883588917981, 'mg/L；积分断面增量/B']
+29 ['应回收源质量', None, None, 'M', 231.481481481482, 'g/s']
+30 ['E.37断面积分回收', None, None, 'uH∫(C−Ch)dy', 49233.4621168327, 'g/s；mg/L×m按g/m³']
+31 ['有限河宽质量闭合', None, None, '回收/应回收', 212.688556344717, '比例']
+32 ['无反射E.35质量比例', None, None, 'uH∫(C−Ch)dy/M', 212.651502355172, '比例；未计岸反射']
+
+
+### LINE 783
+Script completed
+Wall time 0.5 seconds
+Output:
+
+[0, 0, 0, 0, 0, 1.0657462650166e-306, 1.5055613053322e-196, 7.07873044586188e-111, 1.10770626263754e-49, 5.76907457221817e-13, 1, 5.76907457221817e-13, 1.10770626263754e-49, 7.07873044586188e-111, 1.5055613053322e-196, 1.0657462650166e-306, 0, 0, 0, 0, 0]
+[0, 0, 0, 0, 0, 0, 1.45344831795025e-248, 1.18454174759856e-150, 3.21302019180175e-77, 2.9006066862449e-28, 0.000871518354997194, 0.000871518354997194, 2.9006066862449e-28, 3.21302019180175e-77, 1.18454174759856e-150, 1.45344831795025e-248, 0, 0, 0, 0, 0]
+
+
+### LINE 792
+Script completed
+Wall time 0.0 seconds
+Output:
+
+{}
+
+### LINE 799
+Script completed
+Wall time 0.0 seconds
+Output:
+
+{}
+
+### LINE 806
+Script completed
+Wall time 2.7 seconds
+Output:
+
+/tmp/psm_case_20261116_01_r02/答卷/技术审查意见.docx
+/tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx
+Warning: failed to launch javaldx - java may not function correctly
+convert /tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx as a Calc document -> /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx using filter : Calc MS Excel 2007 XML
+Overwriting: /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx
+
+
+### LINE 813
+Script completed
+Wall time 0.0 seconds
+Output:
+
+{
+  "year_days": 365,
+  "hydraulics": {
+    "Qh_m3s": 51.37,
+    "B_m": 238.0,
+    "H_m": 3.7,
+    "u_m_s": 0.0583352259822848,
+    "Ey_m2_s": 0.335,
+    "a_m": 0,
+    "k_s": 0.0,
+    "Ch_mgL": 90.0
+  },
+  "Lm": {
+    "factor": 0.44203915431767976,
+    "report_m": 3270.889,
+    "recalculated_m": 4360.126088889701,
+    "difference_m": 1089.2370888897012
+  },
+  "sulfate": {
+    "near": {
+      "QL_m3d": 4000,
+      "Qmapu_m3d": 2000,
+      "C_longhua_mgL": 2500,
+      "mixed_C_mgL": 1666.6666666666667,
+      "load_t_d": 10.0,
+      "load_t_a": 3650.0,
+      "m_g_s": 115.74074074074075,
+      "x500_y0_mgL": 95.64594637764445,
+      "x6000_unbounded_y0_mgL": 91.6298443304816,
+      "fullymixed_ignore_Qp_mgL": 92.25308041153866,
+      "fullymixed_include_Qp_mgL": 92.12853661082973
+    },
+    "far": {
+      "QL_m3d": 8000,
+      "Qmapu_m3d": 2000,
+      "C_longhua_mgL": 2500,
+      "mixed_C_mgL": 2000.0,
+      "load_t_d": 20.0,
+      "load_t_a": 7300.0,
+      "m_g_s": 231.4814814814815,
+      "x500_y0_mgL": 101.29189275528891,
+      "x6000_unbounded_y0_mgL": 93.25968866096322,
+      "x6000_unbounded_yB_mgL": 92.16115771791377,
+      "x6000_reflected_y0_mgL": 94.52842008756264,
+      "x6000_reflected_yB_mgL": 94.48390155926273,
+      "x6000_reflected_avg_mgL": 94.50616082307731,
+      "mass_expected_g_s": 231.4814814814815,
+      "mass_recovered_g_s": 231.48148148148152,
+      "mass_closure_ratio": 1.0000000000000002,
+      "unbounded_section_mass_ratio": 0.6353967211184064,
+      "n5_y0_mgL": 94.52842008756264,
+      "n10_y0_mgL": 94.52842008756264,
+      "n5_yB_mgL": 94.48390155926273,
+      "n10_yB_mgL": 94.48390155926273,
+      "fullymixed_ignore_Qp_mgL": 94.50616082307731,
+      "fullymixed_include_Qp_mgL": 94.29370951324172
+    },
+    "old600": {
+      "near_load_t_d": 2.4,
+      "near_load_t_a": 876,
+      "far_load_t_d": 4.8,
+      "far_load_t_a": 1752,
+      "near_mixed_mgL": 400.0,
+      "far_mixed_mgL": 480.0
+    },
+    "increases": {
+      "near_t_d": 7.6,
+      "near_t_a": 2774,
+      "far_t_d": 15.2,
+      "far_t_a": 5548
+    }
+  },
+  "capacity": {
+    "CODMn": {
+      "reported_ta": 8939.78,
+      "diagnostic": [
+        {
+          "Cp_mgL": 50.0,
+          "C0_mgL": 2.3074173993943954,
+          "Cx_mgL": 1.816957452753875,
+          "M_gs": 112.39547367474982,
+          "capacity_ta": 3544.5036578069107
+        },
+        {
+          "Cp_mgL": 20.0,
+          "C0_mgL": 2.2400006215318045,
+          "Cx_mgL": 1.763870647995344,
+          "M_gs": 115.12868497850609,
+          "capacity_ta": 3630.6982094821683
+        }
+      ]
+    },
+    "NH3-N": {
+      "reported_ta": 256.28,
+      "diagnostic": [
+        {
+          "Cp_mgL": 5.0,
+          "C0_mgL": 0.42729903643147515,
+          "Cx_mgL": 0.336473222834537,
+          "M_gs": 8.419290591107877,
+          "capacity_ta": 265.510748081178
+        }
+      ]
+    },
+    "TP": {
+      "reported_ta": 70.1,
+      "diagnostic": [
+        {
+          "Cp_mgL": 0.5,
+          "C0_mgL": 0.07096630714936382,
+          "Cx_mgL": 0.05588185332367672,
+          "M_gs": 2.2714536643331775,
+          "capacity_ta": 71.63256275841108
+        }
+      ]
+    }
+  },
+  "screening": {
+    "reductions_t_d": {
+      "COD": 0.02,
+      "NH3-N": 0.006,
+      "TP": 0.001
+    },
+    "reductions_t_a": {
+      "COD": 7.3,
+      "NH3-N": 2.19,
+      "TP": 0.365
+    },
+    "gross_longhua_near_t_d": {
+      "COD": 0.2,
+      "NH3-N": 0.02,
+      "TP": 0.002
+    },
+    "net_increase_t_d": {
+      "COD": 0.18000000000000002,
+      "NH3-N": 0.014,
+      "TP": 0.001
+    },
+    "net_increase_t_a": {
+      "COD": 65.7,
+      "NH3-N": 5.11,
+      "TP": 0.365
+    },
+    "qmax_m3d": {
+      "COD": 400.0,
+      "NH3-N": 1200.0,
+      "TP": 2000.0
+    },
+    "controlling": "COD"
+  },
+  "project_far_source_loads": {
+    "CODCr_ta": 182.5,
+    "CODMn_ta_if_2p5_ratio": 73.0,
+    "BOD5_ta": 36.5,
+    "SS_ta": 36.5,
+    "NH3N_ta": 18.25,
+    "TN_ta": 10.95,
+    "TP_ta": 1.825,
+    "SO4_ta": 7300.0
+  }
+}
+
+### LINE 820
+Script completed
+Wall time 0.7 seconds
+Output:
+
+
+源强分期
+E5 1666.66666666667 formula
+F5 109.5 formula
+G5 10.95 formula
+H5 1.095 formula
+E6 2000 formula
+F6 182.5 formula
+G6 10.95 formula
+H6 1.825 formula
+
+SO4二维守恒
+E22 95.6459463776445 formula
+E23 101.291892755289 formula
+E24 93.2596886609632 formula
+E25 92.1611577179138 formula
+E26 94.5284200875626 formula
+E27 94.4839015592627 formula
+E28 94.5061608230773 formula
+E29 231.481481481482 formula
+E30 203842.592592593 formula
+E31 880.6 formula
+E32 212.651502355172 formula
+A35 94.5284200875626 formula
+B35 94.5284200875626 formula
+C35 0 formula
+D35 94.4839015592627 formula
+E35 94.4839015592627 formula
+F35 0 formula
+
+完全混合
+F5 92.2530804115387 formula
+G5 92.1285366108297 formula
+F6 94.5061608230773 formula
+G6 94.2937095132417 formula
+
+容量核量
+N5 3544.50365780691 formula
+N6 3630.69820948217 formula
+N7 265.510748081178 formula
+N8 71.6325627584111 formula
+Q5 6494.6121408 formula
+Q6 6494.6121408 formula
+
+日量筛查
+F5 0.02 formula
+G5 7.3 formula
+J5 0.2 formula
+K5 0.18 formula
+L5 65.7 formula
+M5 400 formula
+N5 400 formula
+M6 1200 formula
+M7 2000 formula
+F12 0.014 formula
+I12 1750 formula
+F13 0.005 formula
+I13 10000 formula
+
+FORMULA_ERRORS [] count 0
+SHEETS ['阅读导航', '证据参数', '源强分期', 'SO4二维守恒', '完全混合', '容量核量', '日量筛查']
+
+
+### LINE 829
+Script completed
+Wall time 0.1 seconds
+Output:
+
+0.058 115.74074074074 95.66223897250964
+0.058 231.48148148148 101.32447794501928
+0.058335 115.74074074074 95.64595731346877
+0.058335 231.48148148148 101.29191462693753
+0.058335225982 115.74074074074 95.6459463776582
+0.058335225982 231.48148148148 101.2918927553164
+
+
+### LINE 836
+Script completed
+Wall time 0.0 seconds
+Output:
+
+{}
+
+### LINE 843
+Script completed
+Wall time 4.8 seconds
+Output:
+
+/tmp/psm_case_20261116_01_r02/答卷/技术审查意见.docx
+/tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx
+Warning: failed to launch javaldx - java may not function correctly
+convert /tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx as a Calc document -> /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx using filter : Calc MS Excel 2007 XML
+Overwriting: /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx
+Warning: failed to launch javaldx - java may not function correctly
+convert /tmp/psm_case_20261116_01_r02/答卷/技术审查意见.docx as a Writer document -> /tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/技术审查意见.pdf using filter : writer_pdf_Export
+
+
+### LINE 850
+Script completed
+Wall time 0.7 seconds
+Output:
+
+
+源强分期
+E5 1666.66666666667
+F5 109.5
+G5 10.95
+H5 1.095
+E6 2000
+F6 182.5
+G6 10.95
+H6 1.825
+
+SO4二维守恒
+E22 95.6459463776445
+E23 101.291892755289
+E24 93.2596886609632
+E25 92.1611577179138
+E26 94.5284200875626
+E27 94.4839015592627
+E28 94.5061608230773
+E29 231.481481481482
+E30 231.481481481482
+E31 1
+E32 0.241484785776938
+A35 94.5284200875626
+B35 94.5284200875626
+C35 0
+D35 94.4839015592627
+E35 94.4839015592627
+F35 0
+
+完全混合
+F5 92.2530804115387
+G5 92.1285366108297
+F6 94.5061608230773
+G6 94.2937095132417
+
+容量核量
+N5 3544.50365780691
+N6 3630.69820948217
+N7 265.510748081178
+N8 71.6325627584111
+Q5 6494.6121408
+Q6 6494.6121408
+
+日量筛查
+F5 0.02
+G5 7.3
+J5 0.2
+K5 0.18
+L5 65.7
+M5 400
+N5 400
+M6 1200
+M7 2000
+F12 0.014
+I12 1750
+F13 0.005
+I13 10000
+
+formula_count 6141 formula_errors [] 0
+file_size 134065
+
+
+### LINE 857
+Script completed
+Wall time 0.7 seconds
+Output:
+
+38 93.2596886609632 3.25968866096322 1 =$B$4+$B$19/($B$7*SQRT(PI()*$B$9*$B$8*$B$11))*EXP(-$B$10*$B$11/$B$8)*EXP(-$B$8*A38^2/(4*$B$9*$B$8*$B$11)) =X38-$B$4
+39 93.2592832522627 3.25928325226266 4 =$B$4+$B$19/($B$7*SQRT(PI()*$B$9*$B$8*$B$11))*EXP(-$B$10*$B$11/$B$8)*EXP(-$B$8*A39^2/(4*$B$9*$B$8*$B$11)) =X39-$B$4
+100 92.020858124491 2.02085812449099 2 =$B$4+$B$19/($B$7*SQRT(PI()*$B$9*$B$8*$B$11))*EXP(-$B$10*$B$11/$B$8)*EXP(-$B$8*A100^2/(4*$B$9*$B$8*$B$11)) =X100-$B$4
+150 90.6848418680518 0.684841868051791 2 =$B$4+$B$19/($B$7*SQRT(PI()*$B$9*$B$8*$B$11))*EXP(-$B$10*$B$11/$B$8)*EXP(-$B$8*A150^2/(4*$B$9*$B$8*$B$11)) =X150-$B$4
+276 90.0028408784996 0.00284087849961168 1 =$B$4+$B$19/($B$7*SQRT(PI()*$B$9*$B$8*$B$11))*EXP(-$B$10*$B$11/$B$8)*EXP(-$B$8*A276^2/(4*$B$9*$B$8*$B$11)) =X276-$B$4
+row32 formula =B8*B7*B12*SUMPRODUCT(AA38:AA276,Z38:Z276)/3/B19 result 0.241484785776938
+inputs [('B4', 90), ('B5', 51.37), ('B6', 238), ('B7', 3.7), ('B8', 0.0583352259822848), ('B9', 0.335), ('B10', 0), ('B11', 6000), ('B12', 1), ('B13', 10)]
+sums 776.9528666605999 3217.3988276772006
+
+
+### LINE 864
+Script completed
+Wall time 0.0 seconds
+Output:
+
+{}
+
+### LINE 871
+Script completed
+Wall time 3.2 seconds
+Output:
+
+/tmp/psm_case_20261116_01_r02/答卷/技术审查意见.docx
+/tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx
+Warning: failed to launch javaldx - java may not function correctly
+convert /tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx as a Calc document -> /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx using filter : Calc MS Excel 2007 XML
+Overwriting: /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx
+{'E22': 95.6459463776445, 'E23': 101.291892755289, 'E24': 93.2596886609632, 'E25': 92.1611577179138, 'E26': 94.5284200875626, 'E27': 94.4839015592627, 'E28': 94.5061608230773, 'E29': 231.481481481482, 'E30': 231.481481481482, 'E31': 1, 'E32': 0.635396721118406, 'C35': 0, 'F35': 0}
+formulas 6141 errors []
+
+
+### LINE 878
+Script completed
+Wall time 2.5 seconds
+Output:
+
+Warning: failed to launch javaldx - java may not function correctly
+convert /tmp/psm_case_20261116_01_r02/答卷/技术审查意见.docx as a Writer document -> /tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/技术审查意见.pdf using filter : writer_pdf_Export
+Overwriting: /tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/技术审查意见.pdf
+/usr/local/lib/python3.12/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+pages 6 bytes 349140
+PAGE 1 chars=1583 start=沙县共同排口硫酸盐变更申请 | 技术审查意见 | 审查时点：2023 年6 |     | 月申请材料 | |   受审排口：青州长桦与水南马铺共同入沙溪排口 | 事项 | 审查意见 | 结论性质 | 技术诊断意见， end=合浓度 | (mg/L) |   | 近期长桦 | 4000 | 2500（原600） | 10.000（原 | 2.400） | 3650.000（原 | 876.000） | — |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   1 | 
+PAGE 2 chars=2071 start=阶段/来源 | Q (m³/d) | SO₄²⁻ |   | 设计浓度 | (mg/L) | SO₄²⁻ |   | 负荷(t/d) | SO₄²⁻ |   | 负荷(t/a) |   | 共同口混合浓度 | (mg/L) |   | 近期马铺 end=要求参数依据、模型适用和验证/质量守恒等得到说明（PDF  | p18/印刷p15）。材料未提供本河段横向扩散实测、模型校准或同时段水位流量剖面。 |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   2 | 
+PAGE 3 chars=2041 start=四、硫酸盐模型独立复算及采用范围 | 模型采用HJ 2.3—2018 附录E 岸边连续稳定排放式E.35，并按有限河宽岸边反射式E.37 复核（PDF  | p38/印刷p35）；混合过程 end=t/a |   | 无衰减上限t/a | 判断 | CODMn，Cp=CODCr  | 8939.78 | 3544.504 | 6494.612 | 报告值高于流量/目标约 |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   3 | 
+PAGE 4 chars=1930 start=指标/源项口径 |   | 报告容量t/a | x=6000m |   | 诊断复算 | t/a |   | 无衰减上限t/a | 判断 | 50 | 束下理论上限；且浓度 | 指标不一致。 | CODMn，按注记暂换 | 算Cp=20 end=限1750  | m³/d；COD 仍为400 m³/d 控制。若TP 按2006 年前档B=3、A=0.5，TP 削减量变为0.005 t/d、 |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   4 | 
+PAGE 5 chars=2108 start=上限10000 m³/d，COD 仍控制。若实际流量、浓度基线、建设年份/水温、排放标准或核算边界改 | 变，须以核定实绩及适用标准重新计算三项削减与Q 上限。 | 七、分期处理条件与补件 end=/印刷p2 表1 无硫酸盐；PDF 物理p6/印刷p3 | 表2 饮用水源地补充项目SO₄²⁻ 250 mg/L。逐页核读记录在答 | 卷/核读提取。 |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   5 | 
+PAGE 6 chars=217 start=原件 | 本意见引用位置/用途 | 08_GB18918-2002 原版.pdf | PDF p6/印刷p5 表1 一级A/B 限值；PDF p9/印刷p8 §4.4.5 建设 | 时间口径。 | 交 end=》（含证据参数、源强、二维质量守恒、完 | 全混合、容量核量和日量筛查公式）；计算/核算模型.py、核算结果.json 和计算/生成交付物.py。 |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   6 | 
+
+
+### LINE 885
+Script completed
+Wall time 0.5 seconds
+Output:
+
+/usr/local/lib/python3.12/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+
+
+### LINE 890
+Script completed
+Wall time 0.0 seconds
+Output:
+
+[IMAGE/BINARY:input_image]
+
+### LINE 897
+Script completed
+Wall time 0.0 seconds
+Output:
+
+[IMAGE/BINARY:input_image]
+
+### LINE 904
+Script completed
+Wall time 0.0 seconds
+Output:
+
+[IMAGE/BINARY:input_image]
+
+### LINE 911
+Script completed
+Wall time 0.0 seconds
+Output:
+
+[IMAGE/BINARY:input_image]

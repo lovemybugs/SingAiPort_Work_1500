@@ -1,0 +1,138 @@
+Lm {
+  "factor": 0.44203915431767976,
+  "report_m": 3270.889,
+  "recalculated_m": 4360.126088889701,
+  "difference_m": 1089.2370888897012
+}
+sulfate {
+  "near": {
+    "QL_m3d": 4000,
+    "Qmapu_m3d": 2000,
+    "C_longhua_mgL": 2500,
+    "mixed_C_mgL": 1666.6666666666667,
+    "load_t_d": 10.0,
+    "load_t_a": 3650.0,
+    "m_g_s": 115.74074074074075,
+    "x500_y0_mgL": 95.64594637764445,
+    "x6000_unbounded_y0_mgL": 91.6298443304816,
+    "fullymixed_ignore_Qp_mgL": 92.25308041153866,
+    "fullymixed_include_Qp_mgL": 92.12853661082973
+  },
+  "far": {
+    "QL_m3d": 8000,
+    "Qmapu_m3d": 2000,
+    "C_longhua_mgL": 2500,
+    "mixed_C_mgL": 2000.0,
+    "load_t_d": 20.0,
+    "load_t_a": 7300.0,
+    "m_g_s": 231.4814814814815,
+    "x500_y0_mgL": 101.29189275528891,
+    "x6000_unbounded_y0_mgL": 93.25968866096322,
+    "x6000_unbounded_yB_mgL": 92.16115771791377,
+    "x6000_reflected_y0_mgL": 94.52842008756264,
+    "x6000_reflected_yB_mgL": 94.48390155926273,
+    "x6000_reflected_avg_mgL": 94.50616082307731,
+    "mass_expected_g_s": 231.4814814814815,
+    "mass_recovered_g_s": 231.48148148148152,
+    "mass_closure_ratio": 1.0000000000000002,
+    "unbounded_section_mass_ratio": 0.6353967211184064,
+    "n5_y0_mgL": 94.52842008756264,
+    "n10_y0_mgL": 94.52842008756264,
+    "n5_yB_mgL": 94.48390155926273,
+    "n10_yB_mgL": 94.48390155926273,
+    "fullymixed_ignore_Qp_mgL": 94.50616082307731,
+    "fullymixed_include_Qp_mgL": 94.29370951324172
+  },
+  "old600": {
+    "near_load_t_d": 2.4,
+    "near_load_t_a": 876,
+    "far_load_t_d": 4.8,
+    "far_load_t_a": 1752,
+    "near_mixed_mgL": 400.0,
+    "far_mixed_mgL": 480.0
+  },
+  "increases": {
+    "near_t_d": 7.6,
+    "near_t_a": 2774,
+    "far_t_d": 15.2,
+    "far_t_a": 5548
+  }
+}
+capacity {
+  "CODMn": {
+    "reported_ta": 8939.78,
+    "diagnostic": [
+      {
+        "Cp_mgL": 50.0,
+        "C0_mgL": 2.3074173993943954,
+        "Cx_mgL": 1.816957452753875,
+        "M_gs": 112.39547367474982,
+        "capacity_ta": 3544.5036578069107
+      },
+      {
+        "Cp_mgL": 20.0,
+        "C0_mgL": 2.2400006215318045,
+        "Cx_mgL": 1.763870647995344,
+        "M_gs": 115.12868497850609,
+        "capacity_ta": 3630.6982094821683
+      }
+    ]
+  },
+  "NH3-N": {
+    "reported_ta": 256.28,
+    "diagnostic": [
+      {
+        "Cp_mgL": 5.0,
+        "C0_mgL": 0.42729903643147515,
+        "Cx_mgL": 0.336473222834537,
+        "M_gs": 8.419290591107877,
+        "capacity_ta": 265.510748081178
+      }
+    ]
+  },
+  "TP": {
+    "reported_ta": 70.1,
+    "diagnostic": [
+      {
+        "Cp_mgL": 0.5,
+        "C0_mgL": 0.07096630714936382,
+        "Cx_mgL": 0.05588185332367672,
+        "M_gs": 2.2714536643331775,
+        "capacity_ta": 71.63256275841108
+      }
+    ]
+  }
+}
+screening {
+  "reductions_t_d": {
+    "COD": 0.02,
+    "NH3-N": 0.006,
+    "TP": 0.001
+  },
+  "reductions_t_a": {
+    "COD": 7.3,
+    "NH3-N": 2.19,
+    "TP": 0.365
+  },
+  "gross_longhua_near_t_d": {
+    "COD": 0.2,
+    "NH3-N": 0.02,
+    "TP": 0.002
+  },
+  "net_increase_t_d": {
+    "COD": 0.18000000000000002,
+    "NH3-N": 0.014,
+    "TP": 0.001
+  },
+  "net_increase_t_a": {
+    "COD": 65.7,
+    "NH3-N": 5.11,
+    "TP": 0.365
+  },
+  "qmax_m3d": {
+    "COD": 400.0,
+    "NH3-N": 1200.0,
+    "TP": 2000.0
+  },
+  "controlling": "COD"
+}

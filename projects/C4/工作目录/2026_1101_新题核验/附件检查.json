@@ -1,0 +1,51 @@
+{
+  "pdf": [
+    {
+      "file": "01_怀化市殡仪馆原址新建项目环境影响报告表_2024年8月.pdf",
+      "pages": 151,
+      "encrypted": false,
+      "rendered_pages": 151
+    },
+    {
+      "file": "03_环境影响评价技术导则_地表水环境_HJ2.3—2018.pdf",
+      "pages": 53,
+      "encrypted": false,
+      "rendered_pages": 53
+    }
+  ],
+  "html": [
+    {
+      "width": 1280,
+      "isolated_html": true,
+      "offline": true,
+      "embedded_images": 5,
+      "external_dependencies": 0,
+      "horizontal_overflow": false
+    },
+    {
+      "width": 390,
+      "isolated_html": true,
+      "offline": true,
+      "embedded_images": 5,
+      "external_dependencies": 0,
+      "horizontal_overflow": false
+    }
+  ],
+  "files": [
+    {
+      "file": "附件/01_怀化市殡仪馆原址新建项目环境影响报告表_2024年8月.pdf",
+      "bytes": 6737698,
+      "sha256": "66e75d0a7b4517beedb7f30ea5fdef8a1139a33120a701c98e8342d283aeafa7"
+    },
+    {
+      "file": "附件/02_怀化市殡仪馆原址新建项目环评批复_怀鹤环评2024年10号.html",
+      "bytes": 5103488,
+      "sha256": "b06b8828074c9bb86d5fc896705ad7112c5d18ba901b1b747a619752addc773d"
+    },
+    {
+      "file": "附件/03_环境影响评价技术导则_地表水环境_HJ2.3—2018.pdf",
+      "bytes": 824420,
+      "sha256": "acae0afdd264950e8c39d5c7fcc17ca842e9a8c6901f77b7389f570bc7ce97b9"
+    }
+  ]
+}

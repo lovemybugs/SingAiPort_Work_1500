@@ -1,0 +1,39 @@
+[
+  {
+    "width": 1280,
+    "client": 1280,
+    "scroll": 1280,
+    "tables": 18,
+    "characters": 47828,
+    "images": 0
+  },
+  {
+    "width": 390,
+    "client": 390,
+    "scroll": 390,
+    "tables": 18,
+    "characters": 47828,
+    "images": 0
+  },
+  {
+    "isolated_offline_characters": 47828
+  },
+  {
+    "file": "03_应急避难场所分级及分类_GBT44013—2024.pdf",
+    "pages": 15,
+    "all_pages_text_readable": false,
+    "encrypted": false
+  },
+  {
+    "file": "04_应急避难场所专项规划编制指南_2023年正式稿.pdf",
+    "pages": 16,
+    "all_pages_text_readable": true,
+    "encrypted": false
+  },
+  {
+    "file": "02_汕尾市应急避难场所专项规划说明书_2025年10月.pdf",
+    "pages": 119,
+    "all_pages_text_readable": true,
+    "encrypted": false
+  }
+]

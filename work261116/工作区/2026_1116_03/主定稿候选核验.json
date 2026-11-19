@@ -1,0 +1,24 @@
+{
+  "status": "候选主复核通过；按用户两轮择低指令保存第01轮有效70分（第二轮79），默认<60未达",
+  "changed_md_fields": [
+    "标准答案-文本"
+  ],
+  "criterion_count": 27,
+  "total_score": 100,
+  "xlsx_text_changed_cells": 9,
+  "formula_and_cache_identical_count": 341,
+  "changed_zip_members": [
+    "xl/sharedStrings.xml"
+  ],
+  "input_files_unchanged": true,
+  "hashes": {
+    "题目.md": "796bf14973d0efa0aa987b7342417b6a13d84b74e3480948f8bbd7078c969e6f",
+    "输入/题干.md": "27e564b55569238ae742993ecfae818a1d82c9831ca5280944ffd8e7962d9b6a",
+    "标准答案附件/象山县近期消防建设会审工作簿.xlsx": "be82aba7fb39675d990893aa1596b8e5bfcf2e3238c784f3675cd308257a2fd3",
+    "输入/附件/城市消防规划规范_GB51080-2015_公开转载.pdf": "760131680f17524d4db1b0f5a12eff19a57c2c96619fea804f913530a03ad12d",
+    "输入/附件/象山县消防专项规划_2021报批说明书.pdf": "ed964888d4d5d2cf7a71859833b6598149e26efdfafce4c852d4d0a0ae44856a",
+    "输入/附件/城市消防站建设标准_建标152-2017.pdf": "ac7760d42e0c2a3d93ed4e841135f2e8cf12395ebb4cc128cbf95c749bbebea1"
+  },
+  "visual": "主查看12页总览及第3/6/12页放大图，正文/表格/汇总可读，无明显溢出；角色4逐页审阅12页",
+  "font": "Office声明宋体；预览Noto Serif CJK SC，未验证真正宋体渲染"
+}

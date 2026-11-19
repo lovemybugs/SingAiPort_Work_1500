@@ -1,0 +1,400 @@
+{
+  "A": {
+    "grades": [
+      2,
+      2,
+      2
+    ],
+    "station": [
+      {
+        "car": 2,
+        "people": 15,
+        "cost": 1020
+      },
+      {
+        "car": 2,
+        "people": 15,
+        "cost": 1020
+      },
+      {
+        "car": 2,
+        "people": 15,
+        "cost": 1020
+      }
+    ],
+    "combinations": [
+      {
+        "selected": [
+          0,
+          0,
+          0
+        ],
+        "count": 0,
+        "cost": 0,
+        "people": 0,
+        "feasible": true
+      },
+      {
+        "selected": [
+          0,
+          0,
+          1
+        ],
+        "count": 1,
+        "cost": 1020,
+        "people": 15,
+        "feasible": true
+      },
+      {
+        "selected": [
+          0,
+          1,
+          0
+        ],
+        "count": 1,
+        "cost": 1020,
+        "people": 15,
+        "feasible": true
+      },
+      {
+        "selected": [
+          0,
+          1,
+          1
+        ],
+        "count": 2,
+        "cost": 2040,
+        "people": 30,
+        "feasible": true
+      },
+      {
+        "selected": [
+          1,
+          0,
+          0
+        ],
+        "count": 1,
+        "cost": 1020,
+        "people": 15,
+        "feasible": true
+      },
+      {
+        "selected": [
+          1,
+          0,
+          1
+        ],
+        "count": 2,
+        "cost": 2040,
+        "people": 30,
+        "feasible": true
+      },
+      {
+        "selected": [
+          1,
+          1,
+          0
+        ],
+        "count": 2,
+        "cost": 2040,
+        "people": 30,
+        "feasible": true
+      },
+      {
+        "selected": [
+          1,
+          1,
+          1
+        ],
+        "count": 3,
+        "cost": 3060,
+        "people": 45,
+        "feasible": true
+      }
+    ],
+    "best": [
+      {
+        "selected": [
+          1,
+          1,
+          1
+        ],
+        "count": 3,
+        "cost": 3060,
+        "people": 45,
+        "feasible": true
+      }
+    ],
+    "additional_cost": 0,
+    "additional_people": 0
+  },
+  "B": {
+    "grades": [
+      1,
+      2,
+      2
+    ],
+    "station": [
+      {
+        "car": 5,
+        "people": 30,
+        "cost": 1275
+      },
+      {
+        "car": 2,
+        "people": 15,
+        "cost": 1020
+      },
+      {
+        "car": 2,
+        "people": 15,
+        "cost": 1020
+      }
+    ],
+    "combinations": [
+      {
+        "selected": [
+          0,
+          0,
+          0
+        ],
+        "count": 0,
+        "cost": 0,
+        "people": 0,
+        "feasible": true
+      },
+      {
+        "selected": [
+          0,
+          0,
+          1
+        ],
+        "count": 1,
+        "cost": 1020,
+        "people": 15,
+        "feasible": true
+      },
+      {
+        "selected": [
+          0,
+          1,
+          0
+        ],
+        "count": 1,
+        "cost": 1020,
+        "people": 15,
+        "feasible": true
+      },
+      {
+        "selected": [
+          0,
+          1,
+          1
+        ],
+        "count": 2,
+        "cost": 2040,
+        "people": 30,
+        "feasible": true
+      },
+      {
+        "selected": [
+          1,
+          0,
+          0
+        ],
+        "count": 1,
+        "cost": 1275,
+        "people": 30,
+        "feasible": true
+      },
+      {
+        "selected": [
+          1,
+          0,
+          1
+        ],
+        "count": 2,
+        "cost": 2295,
+        "people": 45,
+        "feasible": true
+      },
+      {
+        "selected": [
+          1,
+          1,
+          0
+        ],
+        "count": 2,
+        "cost": 2295,
+        "people": 45,
+        "feasible": true
+      },
+      {
+        "selected": [
+          1,
+          1,
+          1
+        ],
+        "count": 3,
+        "cost": 3315,
+        "people": 60,
+        "feasible": false
+      }
+    ],
+    "best": [
+      {
+        "selected": [
+          1,
+          0,
+          1
+        ],
+        "count": 2,
+        "cost": 2295,
+        "people": 45,
+        "feasible": true
+      },
+      {
+        "selected": [
+          1,
+          1,
+          0
+        ],
+        "count": 2,
+        "cost": 2295,
+        "people": 45,
+        "feasible": true
+      }
+    ],
+    "additional_cost": 165,
+    "additional_people": 5
+  },
+  "C": {
+    "grades": [
+      1,
+      1,
+      1
+    ],
+    "station": [
+      {
+        "car": 5,
+        "people": 30,
+        "cost": 1275
+      },
+      {
+        "car": 5,
+        "people": 30,
+        "cost": 1275
+      },
+      {
+        "car": 5,
+        "people": 30,
+        "cost": 1275
+      }
+    ],
+    "combinations": [
+      {
+        "selected": [
+          0,
+          0,
+          0
+        ],
+        "count": 0,
+        "cost": 0,
+        "people": 0,
+        "feasible": true
+      },
+      {
+        "selected": [
+          0,
+          0,
+          1
+        ],
+        "count": 1,
+        "cost": 1275,
+        "people": 30,
+        "feasible": true
+      },
+      {
+        "selected": [
+          0,
+          1,
+          0
+        ],
+        "count": 1,
+        "cost": 1275,
+        "people": 30,
+        "feasible": true
+      },
+      {
+        "selected": [
+          0,
+          1,
+          1
+        ],
+        "count": 2,
+        "cost": 2550,
+        "people": 60,
+        "feasible": false
+      },
+      {
+        "selected": [
+          1,
+          0,
+          0
+        ],
+        "count": 1,
+        "cost": 1275,
+        "people": 30,
+        "feasible": true
+      },
+      {
+        "selected": [
+          1,
+          0,
+          1
+        ],
+        "count": 2,
+        "cost": 2550,
+        "people": 60,
+        "feasible": false
+      },
+      {
+        "selected": [
+          1,
+          1,
+          0
+        ],
+        "count": 2,
+        "cost": 2550,
+        "people": 60,
+        "feasible": false
+      },
+      {
+        "selected": [
+          1,
+          1,
+          1
+        ],
+        "count": 3,
+        "cost": 3825,
+        "people": 90,
+        "feasible": false
+      }
+    ],
+    "best": [
+      {
+        "selected": [
+          1,
+          0,
+          0
+        ],
+        "count": 1,
+        "cost": 1275,
+        "people": 30,
+        "feasible": true
+      }
+    ],
+    "additional_cost": 675,
+    "additional_people": 35
+  }
+}

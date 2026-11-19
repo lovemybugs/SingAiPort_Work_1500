@@ -1,0 +1,522 @@
+LINE 21: 前期来源读取返回2719字符；[]
+
+LINE 28: 前期来源读取返回19195字符；['Syntax Error (3979969): No font in show', 'Syntax Error (3980040): No font in show', 'Syntax Error (3980061): No font in show', 'Syntax Error (3980152): No font in show', 'Syntax Error (3983396): No font in show', 'Syntax Error (3983467): No font in show', 'Syntax Error (3983488): No font in show', 'Syntax Error (3983579): No font in show', 'Syntax Error (3985098): No font in show', 'Syntax Error (3985169): No font in show', 'Syntax Error (3985190): No font in show', 'Syntax Error (3985281): No font in show', 'Syntax Error (3986836): No font in show', 'Syntax Error (3986907): No font in show', 'Syntax Error (3986928): No font in show']
+
+LINE 35: 前期来源读取返回8646字符；[]
+
+LINE 42: 前期来源读取返回5488字符；[]
+
+LINE 49: 前期来源读取返回3457字符；[]
+
+LINE 56: 前期来源读取返回8251字符；[]
+
+LINE 63: 前期来源读取返回8790字符；[]
+
+LINE 70: 前期来源读取返回7077字符；[]
+
+LINE 77: 前期来源读取返回13021字符；['Syntax Error (3979969): No font in show', 'Syntax Error (3980040): No font in show', 'Syntax Error (3980061): No font in show', 'Syntax Error (3980152): No font in show', 'Syntax Error (3983396): No font in show', 'Syntax Error (3983467): No font in show', 'Syntax Error (3983488): No font in show', 'Syntax Error (3983579): No font in show', 'Syntax Error (3985098): No font in show', 'Syntax Error (3985169): No font in show', 'Syntax Error (3985190): No font in show', 'Syntax Error (3985281): No font in show', 'Syntax Error (3986836): No font in show', 'Syntax Error (3986907): No font in show', 'Syntax Error (3986928): No font in show']
+
+LINE 84: 前期来源读取返回2456字符；[]
+
+LINE 91: 前期来源读取返回220字符；[]
+
+LINE 97: 前期来源读取返回49字符；[]
+
+LINE 104
+Script completed
+Wall time 0.1 seconds
+Output:
+
+p-23.jpg
+p-24.jpg
+p-25.jpg
+p-26.jpg
+p-27.jpg
+p-28.jpg
+p-29.jpg
+p-30.jpg
+p-31.jpg
+p-32.jpg
+rg: /tmp/care_exam_b0a8317b57b2/工作/jgj.txt: IO error for operation on /tmp/care_exam_b0a8317b57b2/工作/jgj.txt: No such file or directory (os error 2)
+
+
+LINE 111
+Script completed
+Wall time 0.1 seconds
+Output:
+
+ls: cannot access '/tmp/care_exam_b0a8317b2/工作/jgj/*.txt': No such file or directory
+0
+/bin/bash: line 1: /tmp/care_exam_b0a8317b2/工作/jgj.txt: No such file or directory
+rg: /tmp/care_exam_b0a8317b2/工作/jgj.txt: IO error for operation on /tmp/care_exam_b0a8317b2/工作/jgj.txt: No such file or directory (os error 2)
+
+
+LINE 118
+Script completed
+Wall time 1.1 seconds
+Output:
+
+
+
+LINE 125
+Script completed
+Wall time 0.1 seconds
+Output:
+
+ls: cannot access '/tmp/care_exam_b0a8317b2/工作/jgj': No such file or directory
+
+
+LINE 131
+Script completed
+Wall time 30.2 seconds
+Output:
+
+p-01.jpg
+p-01.txt
+p-02.jpg
+p-03.jpg
+p-04.jpg
+p-05.jpg
+p-06.jpg
+p-07.jpg
+p-08.jpg
+p-09.jpg
+
+
+LINE 138
+Script completed
+Wall time 0.1 seconds
+Output:
+
+1
+
+
+LINE 145
+Script completed
+Wall time 0.1 seconds
+Output:
+
+
+
+LINE 151
+Script completed
+Wall time 30.2 seconds
+Output:
+
+
+
+LINE 157
+Script completed
+Wall time 10.7 seconds
+Output:
+
+10:undefined 11:undefined 12:undefined 13:undefined 14:undefined 15:undefined 16:undefined 17:undefined 18:undefined 19:undefined 20:undefined 21:undefined 22:undefined 23:undefined 24:undefined 25:undefined 26:undefined 27:undefined 28:undefined 29:undefined 30:undefined 31:undefined 32:undefined
+
+LINE 164
+Script completed
+Wall time 0.4 seconds
+Output:
+
+26
+
+
+LINE 171
+Script completed
+Wall time 0.3 seconds
+Output:
+
+[图像返回]
+
+LINE 178
+Script completed
+Wall time 0.4 seconds
+Output:
+
+[图像返回]
+
+LINE 185
+Script completed
+Wall time 0.7 seconds
+Output:
+
+[图像返回]
+
+LINE 192
+Script completed
+Wall time 0.3 seconds
+Output:
+
+[图像返回]
+
+LINE 199
+Script completed
+Wall time 0.4 seconds
+Output:
+
+[图像返回]
+
+LINE 245
+Script completed
+Wall time 0.7 seconds
+Output:
+
+34: 4.1 护理级别 ........................................................................2
+41: 5.4 一级护理规范 ....................................................................5
+42: 5.5 特级护理 1（特 1）护理规范 .......................................................5
+43: 5.6 特级护理 2（特 2）护理规范 .......................................................6
+44: 5.7 特级护理 3（特 3）护理规范 .......................................................6
+46:附录 A（规范性附录） Barthel 指数 ......................................................7
+167:4.1 护理级别
+170:二级护理、一级护理、特级护理1（特1）、特级护理2（特2）、特级护理3（特3）、专需护理共七个级
+177:4.2.2 使用 Barthel 指数（BI，见附录 A）、感知觉与沟通评估表（见附录 B）、精神状态评估表（见
+186:估，根据老年人自理能力和病情的变化动态调整护理级别。
+204:4.3.3 符合下列条件之一，可确定为一级护理：
+207: ——日常生活自理能力轻度受损，BI 评分 65～95 分；
+213:4.3.4 符合下列条件之一，可确定为特级护理 1（特 1）：
+214: ——日常生活自理能力中度受损，BI 评分 45～60 分
+222:4.3.5 符合下列条件之一，可确定为特级护理 2（特 2）：
+223: ——日常生活自理能力严重受损，BI 评分≤40 分；
+233:4.3.6 符合下列条件之一，可确定为特级护理 3（特 3）：
+265:食、压疮、烫伤、坠床、跌倒、他伤和自伤、走失、文娱活动意外方面的风险。期间根据老年人能力变
+266:化，结合护理分级标准，随时调整护理级别。
+278:5.1.13 制定噎食、压疮、坠床、烫伤、跌倒、走失、他伤和自伤、食品药品误食、文娱活动意外突发
+303:5.4 一级护理规范
+313:5.5 特级护理 1（特 1）
+331:5.6 特级护理 2（特 2）
+343:5.7 特级护理 3（特 3）
+377: Barthel 指数
+379: Barthel指数见表A.1所示。
+381: 表A.1 Barthel 指数
+423: 表 A.1 Barthel 指数（续）
+
+
+LINE 252
+Script completed
+Wall time 0.4 seconds
+Output:
+
+
+ 养老机构 the elderly institutions
+
+ 为老年人提供集中居住和照料服务的机构。
+
+4 护理分级
+
+4.1 护理级别
+
+  根据老年人自理能力、精神状态、感知觉和沟通、健康风险及照护难易程度等情况分为三级护理、
+二级护理、一级护理、特级护理1（特1）、特级护理2（特2）、特级护理3（特3）、专需护理共七个级
+别。
+
+4.2 分级方法
+
+4.2.1 老年人入住养老机构后对老年人进行全面的入住评估来确定自理能力、精神状态、感知觉和沟
+通、社会参与能力及健康风险等情况。
+4.2.2 使用 Barthel 指数（BI，见附录 A）、感知觉与沟通评估表（见附录 B）、精神状态评估表（见
+附录 C）、时间/空间、人物定向和社会交往评估表（见附录 D）、Braden 压疮评估量表（见附录 E）来
+评估自理能力、精神状态、感知觉与沟通、社会参与能力、压疮风险等。
+4.2.3 根据老年人自理能力、精神状态、感知觉与沟通、社会参与能力、压疮风险及其他疾病情况评
+定，综合其中对老年人自理能力起决定性作用的指标和照护的难易程度，确定护理等级。
+ 2
+ DB33/T 2267—2020
+
+4.2.4 老年人入住后应每年至少进行 1 次定期评估，若老年人情况发生重大变化时应当及时进行再评
+估，根据老年人自理能力和病情的变化动态调整护理级别。
+4.2.5 老年人评估需由医学、护理、康复、老年服务与管理、老年保健与管理、养老护理、社会工作
+等专业背景并经过专门培训的专业人员进行评估。评估环境安静、整洁、光线明亮、空气清新、温湿度
+适宜。
+
+4.3 分级依据
+
+4.3.1 符合下列全部条件，可确定为三级护理：
+ ——年龄 80 周岁以下；
+ ——老年人能力完好，包括日常生活完全自理，精神状态、感知觉和沟通、时间/空间定向、人物
+ 定向、社会参与等能力完好；
+ ——能参加力所能及的工作和劳动。
+4.3.2 符合下列条件之一，可确定为二级护理：
+ ——年龄 80～90 周岁；
+ ——患有慢性病；
+ ——日常生活基本自理；
+ ——听力明显下降，正常交流有些困难，需在安静环境下或大声说话才能听到；
+ ——无法自行乘坐公共交通。
+4.3.3 符合下列条件之一，可确定为一级护理：
+ ——年龄 90 周岁以上；
+ ——各类慢性病患者，器官功能失代偿；
+ ——日常生活自理能力轻度受损，BI 评分 65～95 分；
+ ——上下楼梯需要借助辅具或者他人帮助；
+ ——洗澡需要他人帮助准备和洗后清理；
+ ——视力明显下降，看不清报纸大标题；
+ ——需要送餐服务；
+ ——表达需要和理解他人有些困难，无法单独出行。
+4.3.4 符合下列条件之一，可确定为特级护理 1（特 1）：
+ ——日常生活自理能力中度受损，BI 评分 45～60 分
+ ——需要他人管理服药、饮食和日常起居；
+ ——平地行走需借助于助行辅具或者他人的帮助；
+ ——无法自行洗澡；
+ ——需要协助如厕；
+ ——视力明显下降，辨认物体有困难；
+ ——无法自行参与一般的社交活动、兴趣活动、休闲娱乐活动等；
+ ——记忆能力明显下降，时间、空间定位障碍，与人交流有些困难。
+4.3.5 符合下列条件之一，可确定为特级护理 2（特 2）：
+ ——日常生活自理能力严重受损，BI 评分≤40 分；
+ ——需要喂食、喂水；
+ ——不能平地行走，无法床椅转移；
+ ——尿失禁，穿戴纸尿裤需要协助；
+ ——无法自行如厕，需要帮助便后清洁；
+ ——视力障碍，眼睛不能随物体移动；
+ 3
+ DB33/T 2267—2020
+
+ ——人物定向混乱，无法与人正常交流；
+4.3.6 符合下列条件之一，可确定为特级护理 3（特 3）：
+ ——无法自行翻身；
+ ——昏迷状态或植物人状态；
+ ——大便失禁，无法自行处理；
+ ——高度压疮风险。
+4.3.7 符合下列条件之一，可确定为专需护理：
+ ——不同程度认知功能障碍，医疗诊断为老年痴呆，无身体攻击行为，无特殊麻烦行为；
+ ——有异常行为，影响他人日常生活和睡眠，需要专门照护者；
+ ——有鼻饲或者留置导尿或者膀胱造瘘或者胃肠道造瘘者；
+ ——Ⅲ度以上压疮；
+ ——经医生确认可以入住机构的气管切开者；
+ ——其他非老年人身心原因，经双方商定需要专门照护者（此项不作为长期照护保险的支付依据）。
+4.3.8 年龄大于 80 周岁，身体功能良好，老人及家属要求低级别护理，需要签订协议，相关风险自担。
+4.3.8 年龄大于 80 周岁，身体功能良好，老人及家属要求低级别护理，需要签订协议，相关风险自担。
+
+5 分级护理规范
+
+5.1 基本服务
+
+5.1.1 每天清扫房间 1 次，早晚通风，保持环境清洁，空气清新，无异味；室内无蝇、无蚊、无鼠、
+无障螂、无臭虫、无蛛网。
+5.1.2 保持老年人身体清洁，衣着整洁得体，定期理发（费用自理）。
+5.1.3 保持床单位整洁，定期清洗床单、被套、枕套，夏天使用凉席者每天擦拭清洁。
+5.1.4 每天定时送开水 2 次，提供一周膳食食谱，开展营养指导。同时定期检查，严格管理相关第三
+方给老人的送餐，防止老年人误食过期或变质的食品。
+5.1.5 护理人员 24 小时值班，提供床头呼叫服务。
+5.1.6 为老年人提供文化、娱乐、体育活动及各种兴趣活动等场所，定期组织老年人参与各类活动；
+同时，建立一定的激励机制，发挥老年人的主观能动性，促进老年人积极参与或者协助老年人自行组织
+各类娱乐、健身、兴趣活动，营造积极乐观的生活氛围；此外，定期组织机构内部和外部的志愿服务组
+织，开展各类志愿服务活动，增进老年人心身健康。有条件的机构可组织老年人开展可持续的互助服务。
+5.1.7 教育、督促、协助老人经常户外活动，或者于阳台、露台等处，接受阳光照射。
+5.1.8 每天巡视老人房间，沟通交流，发现身心健康问题，及时处理异常情况。
+5.1.9 建立老年人入住评估、定期评估制度，同时对服务安全风险进行评估，包括噎食、食品药品误
+食、压疮、烫伤、坠床、跌倒、他伤和自伤、走失、文娱活动意外方面的风险。期间根据老年人能力变
+化，结合护理分级标准，随时调整护理级别。
+5.1.10 根据老年人评估结果，制订合适的照护计划并定期总结、调整。
+5.1.11 根据老年人情况提供合适的医疗护理和康复护理服务，建立良好的就医渠道。提供服药管理服
+务时，与老年人或者监护人签订服药管理协议，准确核对发放药品。
+5.1.12 建立老年人健康档案，定期记录老年人情况，有变化随时记录。
+
+
+
+
+ 4
+ DB33/T 2267—2020
+
+5.1.13 制定噎食、压疮、坠床、烫伤、跌倒、走失、他伤和自伤、食品药品误食、文娱活动意外突发
+事件应急预案，并每年至少演练 1 次。同时开展老年人健康教育活动每月至少 2 次，采取多种形式对这
+些意外事件预防和应急处理等进行科普教育。
+5.1.14 建立信息交流渠道，接受反馈信息，及时处理各类问题。
+5.1.15 建立并严格执行老年人外出请假登记制度，与老人及监护人签订相关协议，明确责任，二级护
+理以上老人不单独外出。
+
+5.2 三级护理规范
+
+  基本服务之外，还应提供以下服务：
+  ——每天巡视房间 2 次，及时了解老人的身心变化，为老人提供咨询、指导服务；
+  ——引导老人建立健康的生活方式，做好个人卫生，保持床单位及个人物品的整洁；
+  ——鼓励老人积极参与娱乐、健身、兴趣、学习等活动；
+
+
+LINE 271
+Script completed
+Wall time 0.7 seconds
+Output:
+
+/bin/bash: line 231: python: command not found
+
+
+LINE 279
+Script completed
+Wall time 10.5 seconds
+Output:
+
+/tmp/care_exam_b0a8317b57b2/答卷/舟山六院分阶段护理承接与认知单元配置.xlsx
+
+
+LINE 287
+Script completed
+Wall time 9.0 seconds
+Output:
+
+/usr/bin/libreoffice
+total 28K
+-rw-r--r-- 1 root root 28K Nov 16 22:20 舟山六院分阶段护理承接与认知单元配置.xlsx
+['会议结论', '逐院基期与人员', '控制与說明', '空间设计比较', '分阶段配置与约束', '证据索引与启用条件']
+会议结论 13 6
+逐院基期与人员 12 14
+控制与說明 21 3
+空间设计比较 27 12
+分阶段配置与约束 35 18
+证据索引与启用条件 15 5
+空间设计比较 [('I18', "='控制与說明'!$B$6"), ('J18', "='控制与說明'!$B$7"), ('K18', "='控制与說明'!$B$8"), ('L18', '=IF(AND(C18<=I18,F18<=J18,H18<=K18,D18<=\'控制与說明\'!$B$12,E18<=\'控制与說明\'!$B$12),"空间可行","超限")'), ('I20', "='控制与說明'!$B$6+'控制与說明'!$B$9"), ('J20', "='控制与說明'!$B$7+'控制与說明'!$B$10"), ('K20', "='控制与說明'!$B$8+'控制与說明'!$B$11"), ('L20', '=IF(AND(C20<=I20,F20<=J20,H20<=K20,D20<=\'控制与說明\'!$B$12,E20<=\'控制与說明\'!$B$12),"空间可行","超限")')]
+分阶段配置与约束 [('K4', '=C4+G4+H4'), ('M4', "=ROUNDUP(K4/'控制与說明'!$B$3,0)"), ('R4', '=IF(AND(K4<=\'逐院基期与人员\'!C4,L4>=M4,E4<=\'控制与說明\'!$B$4, TRUE),"通过","超限/连续性错误")'), ('E30', '=C30+D30'), ('F30', '=SUM(K4:K9)'), ('G30', '=SUM(E4:E9)'), ('H30', "='控制与說明'!$B$4"), ('I30', '=H30-G30'), ('L30', '=IF(AND(E30<=\'控制与說明\'!$B$17+\'控制与說明\'!$B$18,G30<=H30,C30<=23,D30<=20),"汇总通过","汇总超限")')]
+
+
+LINE 297
+Script completed
+Wall time 10.8 seconds
+Output:
+
+70: vals=[i-3,name,beds,occ,rate,f'=D{i}/C{i}',staff,cert,f'=ROUNDUP(D{i}/\'控制与說明\'!$B$3,0)',f'=MAX(I{i}-G{i},0)',f'=G{i}-I{i}',f'=C{i}-D{i}',project,evidence]
+81:note(ws,12,'汇总校核：核定床位1,299；入住1,027；复算入住率79.06%；护理人员164；持证护理员88。原住民逐院1:5护理员需求合计208，逐院先补人数合计46。超额现有护理员不可跨院抵扣缺口。普陀山颐养院规划披露入住率2.7%，按4/132复算为3.03%，须核对统计口径/人数时点。',14)
+103: r=[design,unit,room,beds,f'=MAX(D{i}*\'控制与說明\'!$B$13,16)',f'=D{i}*\'控制与說明\'!$B$13',None,None,None,None,'房间实际最低面积按6㎡/床且双人及以上居室单间≥16㎡。',None]
+118: ws.cell(r,7,f'=ROUNDUP(D{r}*\'控制与說明\'!$B$15,0)+ROUNDUP(E{r}*\'控制与說明\'!$B$15,0)')
+
+
+LINE 305
+Script completed
+Wall time 0.5 seconds
+Output:
+
+ else: unit1='=SUM(D12:D13)'; unit2='=SUM(D14:D15)'
+ ws.cell(r,4,unit1); ws.cell(r,5,unit2)
+ ws.cell(r,6,f'=B{r}*\'控制与說明\'!$B$14')
+ ws.cell(r,7,f'=ROUNDUP(D{r}*\'控制与說明\'!$B$15,0)+ROUNDUP(E{r}*\'控制与說明\'!$B$15,0)')
+ ws.cell(r,8,f'=G{r}*\'控制与說明\'!$B$16')
+ ws.cell(r,9,"='控制与說明'!$B$6" if r<20 else "='控制与說明'!$B$6+'控制与說明'!$B$9")
+ ws.cell(r,10,"='控制与說明'!$B$7" if r<20 else "='控制与說明'!$B$7+'控制与說明'!$B$10")
+ ws.cell(r,11,"='控制与說明'!$B$8" if r<20 else "='控制与說明'!$B$8+'控制与說明'!$B$11")
+ ws.cell(r,12,f'=IF(AND(C{r}<=I{r},F{r}<=J{r},H{r}<=K{r},D{r}<=\'控制与說明\'!$B$12,E{r}<=\'控制与說明\'!$B$12),"空间可行","超限")')
+body(ws,18,20,1,12)
+# design results formulas for individual rows informative
+for i in range(4,16):
+ # underlying unit aggregate lookup formula based on design+unit
+ ws.cell(i,7,f'=SUMIFS($D$4:$D$15,$A$4:$A$15,A{i},$B$4:$B$15,B{i})')
+
+
+LINE 311
+Script completed
+Wall time 10.3 seconds
+Output:
+
+
+
+LINE 319
+Script completed
+Wall time 0.6 seconds
+Output:
+
+ ws.cell(r,11,"='控制与說明'!$B$8" if r<20 else "='控制与說明'!$B$8+'控制与說明'!$B$11")
+ ws.cell(r,12,f'=IF(AND(C{r}<=I{r},F{r}<=J{r},H{r}<=K{r},D{r}<=\'控制与說明\'!$B$12,E{r}<=\'控制与說明\'!$B$12,COUNTIFS($A$4:$A$15,A{r},$D$4:$D$15,">6")=0),"空间可行","超限")')
+body(ws,18,20,1,12)
+# design results formulas for individual rows informative
+for i in range(4,16):
+ # underlying unit aggregate lookup formula based on design+unit
+
+
+LINE 325
+Script completed
+Wall time 30.4 seconds
+Output:
+
+Warning: failed to launch javaldx - java may not function correctly
+convert /tmp/care_exam_b0a8317b57b2/答卷/舟山六院分阶段护理承接与认知单元配置.xlsx as a Calc document -> /tmp/care_exam_b0a8317b57b2/工作/recalc/舟山六院分阶段护理承接与认知单元配置.xlsx using filter : Calc MS Excel 2007 XML
+
+
+LINE 333
+Script completed
+Wall time 0.4 seconds
+Output:
+
+total 40K
+-rw-r--r-- 1 root root 37K Nov 16 22:22 舟山六院分阶段护理承接与认知单元配置.xlsx
+
+
+LINE 340
+Script completed
+Wall time 9.0 seconds
+Output:
+
+逐院基期与人员 [('I4', 30), ('J4', 13), ('I5', 39), ('J5', 10), ('I9', 1), ('J9', 0), ('E10', '—'), ('F10', 0.790608160123172)]
+空间设计比较 [('B18', 20), ('C18', 124), ('F18', 40), ('G18', 8), ('H18', 32), ('L18', '空间可行'), ('B19', 22), ('C19', 132), ('F19', 44), ('G19', 9), ('H19', 36), ('L19', '空间可行'), ('B20', 23), ('C20', 138), ('F20', 46), ('G20', 10), ('H20', 40), ('L20', '空间可行')]
+分阶段配置与约束 [('K30', 9), ('E30', 28), ('F30', 1055), ('G30', 49), ('H30', 49), ('I30', 0), ('J30', 20), ('L30', '汇总通过'), ('K31', 9), ('E31', 38), ('F31', 1065), ('G31', 49), ('H31', 49), ('I31', 0), ('J31', 21), ('L31', '汇总通过'), ('K32', 9), ('E32', 42), ('F32', 1069), ('G32', 50), ('H32', 50), ('I32', 0), ('J32', 22), ('L32', '汇总通过'), ('K33', 9), ('E33', 43), ('F33', 1070), ('G33', 50), ('H33', 50), ('I33', 0), ('J33', 23), ('L33', '汇总通过')]
+
+
+LINE 348
+Script failed
+Wall time 0.1 seconds
+Output:
+
+Script error:
+exec_command failed: CreateProcess { message: "Rejected(\"`/bin/bash -lc \\\"python3 - <<'PY'\\np='/tmp/care_exam_b0a8317b57b2/工作/make_book.py'; s=open(p).read()\\ns=s.replace(\\\\\\\"'Ⅰ甲':[(13,0,0,0),(10,0,0,0),(14,0,0,0),(9,0,0,0),(3,20,1,20),(0,0,7,0)]\\\\\\\", \\\\\\\"'Ⅰ甲':[(13,0,0,0),(10,0,4,0),(14,0,3,0),(9,0,3,0),(3,20,1,20),(0,0,7,0)]\\\\\\\")\\nopen(p,'w').write(s)\\nPY\\npython3 /tmp/care_exam_b0a8317b57b2/工作/make_book.p…233 chars truncated…'PY'\\nfrom openpyxl import load_workbook\\np='/tmp/care_exam_b0a8317b57b2/工作/recalc/舟山六院分阶段护理承接与认知单元配置.xlsx'; w=load_workbook(p,data_only=True)\\ns=w['分阶段配置与约束']\\nfor r in range(30,34): print(r,[s.cell(r,c).value for c in range(1,13)])\\nprint('row statuses',[(r,s.cell(r,18).value) for r in range(4,28)])\\nPY\\\"` rejected: rm -f style commands are not permitted. Use a safer approach\")" }
+
+LINE 355
+Script completed
+Wall time 30.3 seconds
+Output:
+
+/tmp/care_exam_b0a8317b57b2/答卷/舟山六院分阶段护理承接与认知单元配置.xlsx
+
+
+LINE 362
+Script completed
+Wall time 0.5 seconds
+Output:
+
+total 0
+-rw------- 1 root root 0 Nov 16 22:23 lu89603351kf.tmp
+
+
+LINE 369
+Script completed
+Wall time 0.9 seconds
+Output:
+
+total 28K
+-rw-r--r-- 1 root root 28K Nov 16 22:23 舟山六院分阶段护理承接与认知单元配置.xlsx
+
+
+LINE 377
+Script completed
+Wall time 26.4 seconds
+Output:
+
+Warning: failed to launch javaldx - java may not function correctly
+convert /tmp/care_exam_b0a8317b57b2/答卷/舟山六院分阶段护理承接与认知单元配置.xlsx as a Calc document -> /tmp/care_exam_b0a8317b57b2/工作/recalc2/舟山六院分阶段护理承接与认知单元配置.xlsx using filter : Calc MS Excel 2007 XML
+Overwriting: /tmp/care_exam_b0a8317b57b2/工作/recalc2/舟山六院分阶段护理承接与认知单元配置.xlsx
+
+
+LINE 384
+Script completed
+Wall time 9.0 seconds
+Output:
+
+30 ['Ⅰ甲', 1027, 20, 18, 38, 1065, 49, 49, 0, 20, 9, '汇总通过']
+31 ['Ⅰ乙', 1027, 21, 17, 38, 1065, 49, 49, 0, 21, 9, '汇总通过']
+32 ['Ⅱ乙', 1027, 22, 20, 42, 1069, 50, 50, 0, 22, 9, '汇总通过']
+33 ['Ⅲ乙', 1027, 23, 20, 43, 1070, 50, 50, 0, 23, 9, '汇总通过']
+statuses [(4, '通过'), (5, '通过'), (6, '通过'), (7, '通过'), (8, '通过'), (9, '通过'), (10, '通过'), (11, '通过'), (12, '通过'), (13, '通过'), (14, '通过'), (15, '通过'), (16, '通过'), (17, '通过'), (18, '通过'), (19, '通过'), (20, '通过'), (21, '通过'), (22, '通过'), (23, '通过'), (24, '通过'), (25, '通过'), (26, '通过'), (27, '通过')]
+
+
+LINE 398
+Script completed
+Wall time 10.4 seconds
+Output:
+
+
+
+LINE 409
+Script completed
+Wall time 10.4 seconds
+Output:
+
+
+
+LINE 417
+Script completed
+Wall time 8.2 seconds
+Output:
+
+['会议结论', '逐院基期与人员', '控制与說明', '空间设计比较', '分阶段配置与约束', '证据索引与启用条件'] =MAX((G4+J4)*'控制与說明'!$B$3-D4,0) =SUM(K4:K9) =MIN(43,1299-1027,49*5-(1027-164*5))

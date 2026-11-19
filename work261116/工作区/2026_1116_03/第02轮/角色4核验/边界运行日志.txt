@@ -1,0 +1,3 @@
+convert /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/边界输入/首批1000.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/边界重算/首批1000.xlsx using filter : Calc MS Excel 2007 XML
+convert /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/边界输入/默认.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/边界重算/默认.xlsx using filter : Calc MS Excel 2007 XML
+Warning: failed to launch javaldx - java may not function correctly

@@ -1,0 +1,17 @@
+{
+  "round": "第01轮",
+  "submission_snapshot_lines": 401,
+  "submission_snapshot_sha256": "1a1dba1ee06881b647db697a9c377e9252f6766b1cbacbbbec35fc7c877f9f0b",
+  "complete_with_background_lines": 404,
+  "complete_with_background_sha256": "5f470c31c2c73ee61fee5ee54dac8ed5abe3a63309d00f8aa7825b22f08dd309",
+  "task_complete_time": "2026-11-16T13:51:46.313Z",
+  "last_background_event": "2026-11-16T14:28:25.473Z",
+  "added_events": 3,
+  "added_types": [
+    "CommandExecution",
+    "CommandExecution",
+    "CommandExecution"
+  ],
+  "all_frozen_files_unchanged": true,
+  "answer_files_unchanged": true
+}

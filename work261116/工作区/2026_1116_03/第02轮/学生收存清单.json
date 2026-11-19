@@ -1,0 +1,106 @@
+{
+  "copied_at_utc": "2026-11-16T14:33:08.388052+00:00",
+  "student_thread": "01a1e4ba-44c0-7193-8867-9428495c8f37",
+  "files": [
+    {
+      "path": "答卷/象山县消防近期建设与装备采购会审.xlsx",
+      "bytes": 37463,
+      "sha256": "65428c9f6d680aa96aca6f7e14cb55e63120033da8ebcb985d5b3d0af435cef2"
+    },
+    {
+      "path": "答卷/工作记录/preview-1.png",
+      "bytes": 374694,
+      "sha256": "ab1767197c8bec566e0f2d1d7f51a55c4f0719618f1886dc2070e408dc085bbe"
+    },
+    {
+      "path": "答卷/工作记录/站标.txt",
+      "bytes": 52717,
+      "sha256": "e79944a9886766294c1b265afe13bd75ab2a8e2ef0d93327faf88c0801bc3ff3"
+    },
+    {
+      "path": "答卷/工作记录/stdpage-29.png",
+      "bytes": 256616,
+      "sha256": "c54b6626e446c244b5099ac38a451bb615f5c626bb699e115af0b035fb895303"
+    },
+    {
+      "path": "答卷/工作记录/stdpage-28.png",
+      "bytes": 190066,
+      "sha256": "6e604bfd12633ffced8703fe6d0526d2db2c766b784cb7794e95e9ebefe978bb"
+    },
+    {
+      "path": "答卷/工作记录/stdpage-47.png",
+      "bytes": 447632,
+      "sha256": "3e138cccd81945c2db7d1ce0fb38eafb5d0412efb0df6c063cb1eb3b82a54e0d"
+    },
+    {
+      "path": "答卷/工作记录/gbp-07.png",
+      "bytes": 53342,
+      "sha256": "293c2bb71602707fcb9c1dc1c0c55d837784e165dc8479879b6572c3bb9f41ee"
+    },
+    {
+      "path": "答卷/工作记录/build.py",
+      "bytes": 37177,
+      "sha256": "354b2cdb58e5a542125bea6ea50a8a6efcf79fec3e54cf5f5380f9f2733cb12f"
+    },
+    {
+      "path": "答卷/工作记录/stdpage-30.png",
+      "bytes": 461655,
+      "sha256": "4bc6af2a9a927bdf27e79c47b975c2c6b19e3bedb92fde22e85ca27bc7a1e4f2"
+    },
+    {
+      "path": "答卷/工作记录/gbp-10.png",
+      "bytes": 221232,
+      "sha256": "d5a0bee7a85ec5e6f48328fe905ae40202e2a943d0e42ab212ba4c9a233cf050"
+    },
+    {
+      "path": "答卷/工作记录/preview-2.png",
+      "bytes": 367980,
+      "sha256": "24665ceb0fa277831b1aeb30e2d88e5facb4e018bd538deb862cddbf7be1175f"
+    },
+    {
+      "path": "答卷/工作记录/规划规范.txt",
+      "bytes": 53054,
+      "sha256": "862079c78ce32bcc3db29e2d2bb23d56c04b31328e13b2c085d70ad22d4b952c"
+    },
+    {
+      "path": "答卷/工作记录/规划.txt",
+      "bytes": 233972,
+      "sha256": "093acce8bbe132c05b075bdcb7770ef92e35f302ffb81ee5274d5cf917dd8a4f"
+    },
+    {
+      "path": "答卷/工作记录/lo/象山县消防近期建设与装备采购会审.xlsx",
+      "bytes": 37463,
+      "sha256": "65428c9f6d680aa96aca6f7e14cb55e63120033da8ebcb985d5b3d0af435cef2"
+    },
+    {
+      "path": "答卷/工作记录/lo/象山县消防近期建设与装备采购会审.pdf",
+      "bytes": 344468,
+      "sha256": "a694d2ff624989e9b5903ecc8c9c67916acf0aaf822f15a68b059948a306ce7a"
+    },
+    {
+      "path": "答卷/工作记录/sensitivity/recalc.log",
+      "bytes": 287,
+      "sha256": "29c6109191d2858c1495529431ec22ef5ba7297e4ecfb36647816322606b73a5"
+    },
+    {
+      "path": "答卷/工作记录/sensitivity/sensitivity.xlsx",
+      "bytes": 31562,
+      "sha256": "19e4b88e780a52226c7da982c52bf308013a2e60a68a4219cf57c8fa9dee3be3"
+    },
+    {
+      "path": "答卷/工作记录/sensitivity/recalc/sensitivity.xlsx",
+      "bytes": 34466,
+      "sha256": "f4fcaa44cacb77d481168e1a45c3cd45888eddb4ada48c4a5fda8be49c0b54a8"
+    },
+    {
+      "path": "学生完整会话.jsonl",
+      "bytes": 4779541,
+      "sha256": "48fb2d88f0bf035225e39e5985b5731fffd684e17e68d6c44802894de031b999"
+    },
+    {
+      "path": "学生最终回复.md",
+      "bytes": 519,
+      "sha256": "7417b18e33cfca85054613aa8703173fe6083078335201b35c8da386464f45ab"
+    }
+  ]
+}

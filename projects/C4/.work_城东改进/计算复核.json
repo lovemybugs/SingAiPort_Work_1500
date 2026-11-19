@@ -1,0 +1,310 @@
+{
+  "parameters": {
+    "M": 679.63,
+    "D": 382.8,
+    "A": 14272.23,
+    "B": 6124.8,
+    "H": 5804.11
+  },
+  "baseline": {
+    "net": "10099.51",
+    "debt": "4295.400",
+    "interest": 1395.4,
+    "coverage": 2.3512385342459377,
+    "endcash": 5843.87
+  },
+  "no_cost_drop": {
+    "net": 3974.71,
+    "coverage": 0.925341062532011,
+    "debt_gap": 320.69,
+    "endcash": -280.93
+  },
+  "frontier": {
+    "a29": 0.7776775598487412,
+    "b_min_when_a1": 0.052359260710553815,
+    "b_switch": 0.5704230342215256,
+    "a_min_when_b0": 1.0224695089695164,
+    "annual_cost_drop_min": 20.043125,
+    "annual_cost_drop_switch": 218.3579375,
+    "annual_reclaimed_min_when_b1": 528.533,
+    "b_min_for_endcash_only": 0.045867620167189135
+  },
+  "no_reclaimed": {
+    "net": -4172.72,
+    "2025cash": -481.965,
+    "endcash": -8428.36
+  },
+  "vertices": [
+    {
+      "a": 1.0,
+      "b": 0.052359260710553815
+    },
+    {
+      "a": 0.7776775598487412,
+      "b": 0.5704230342215256
+    },
+    {
+      "a": 0.7776775598487412,
+      "b": 1.0
+    },
+    {
+      "a": 1.0,
+      "b": 1.0
+    }
+  ],
+  "probe_count": 373,
+  "rows": [
+    {
+      "year": 2025,
+      "n": 1,
+      "m": 0,
+      "net": "215.59",
+      "interest": "54.485",
+      "principal": "0",
+      "baseline_annual": "197.665",
+      "baseline_cum": "197.665",
+      "no_drop_annual": 197.665,
+      "no_drop_cum": 197.665
+    },
+    {
+      "year": 2026,
+      "n": 2,
+      "m": 0,
+      "net": "213.43",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "142.86",
+      "baseline_cum": "340.525",
+      "no_drop_annual": 142.86,
+      "no_drop_cum": 340.525
+    },
+    {
+      "year": 2027,
+      "n": 3,
+      "m": 0,
+      "net": "211.21",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "140.64",
+      "baseline_cum": "481.165",
+      "no_drop_annual": 140.64,
+      "no_drop_cum": 481.165
+    },
+    {
+      "year": 2028,
+      "n": 4,
+      "m": 0,
+      "net": "208.91",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "138.34",
+      "baseline_cum": "619.505",
+      "no_drop_annual": 138.34,
+      "no_drop_cum": 619.505
+    },
+    {
+      "year": 2029,
+      "n": 5,
+      "m": 0,
+      "net": "206.55",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "135.98",
+      "baseline_cum": "755.485",
+      "no_drop_annual": 135.98,
+      "no_drop_cum": 755.485
+    },
+    {
+      "year": 2030,
+      "n": 6,
+      "m": 1,
+      "net": "586.93",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "516.36",
+      "baseline_cum": "1271.845",
+      "no_drop_annual": 133.56,
+      "no_drop_cum": 889.045
+    },
+    {
+      "year": 2031,
+      "n": 7,
+      "m": 2,
+      "net": "584.43",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "513.86",
+      "baseline_cum": "1785.705",
+      "no_drop_annual": 131.06,
+      "no_drop_cum": 1020.105
+    },
+    {
+      "year": 2032,
+      "n": 8,
+      "m": 3,
+      "net": "581.85",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "511.28",
+      "baseline_cum": "2296.985",
+      "no_drop_annual": 128.48,
+      "no_drop_cum": 1148.585
+    },
+    {
+      "year": 2033,
+      "n": 9,
+      "m": 4,
+      "net": "579.19",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "508.62",
+      "baseline_cum": "2805.605",
+      "no_drop_annual": 125.82,
+      "no_drop_cum": 1274.405
+    },
+    {
+      "year": 2034,
+      "n": 10,
+      "m": 5,
+      "net": "576.45",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "505.88",
+      "baseline_cum": "3311.485",
+      "no_drop_annual": 123.08,
+      "no_drop_cum": 1397.485
+    },
+    {
+      "year": 2035,
+      "n": 11,
+      "m": 6,
+      "net": "573.63",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "503.06",
+      "baseline_cum": "3814.545",
+      "no_drop_annual": 120.26,
+      "no_drop_cum": 1517.745
+    },
+    {
+      "year": 2036,
+      "n": 12,
+      "m": 7,
+      "net": "570.73",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "500.16",
+      "baseline_cum": "4314.705",
+      "no_drop_annual": 117.36,
+      "no_drop_cum": 1635.105
+    },
+    {
+      "year": 2037,
+      "n": 13,
+      "m": 8,
+      "net": "567.74",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "497.17",
+      "baseline_cum": "4811.875",
+      "no_drop_annual": 114.37,
+      "no_drop_cum": 1749.475
+    },
+    {
+      "year": 2038,
+      "n": 14,
+      "m": 9,
+      "net": "564.66",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "494.09",
+      "baseline_cum": "5305.965",
+      "no_drop_annual": 111.29,
+      "no_drop_cum": 1860.765
+    },
+    {
+      "year": 2039,
+      "n": 15,
+      "m": 10,
+      "net": "561.48",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "490.91",
+      "baseline_cum": "5796.875",
+      "no_drop_annual": 108.11,
+      "no_drop_cum": 1968.875
+    },
+    {
+      "year": 2040,
+      "n": 16,
+      "m": 11,
+      "net": "558.22",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "487.65",
+      "baseline_cum": "6284.525",
+      "no_drop_annual": 104.85,
+      "no_drop_cum": 2073.725
+    },
+    {
+      "year": 2041,
+      "n": 17,
+      "m": 12,
+      "net": "554.85",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "484.28",
+      "baseline_cum": "6768.805",
+      "no_drop_annual": 101.48,
+      "no_drop_cum": 2175.205
+    },
+    {
+      "year": 2042,
+      "n": 18,
+      "m": 13,
+      "net": "551.38",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "480.81",
+      "baseline_cum": "7249.615",
+      "no_drop_annual": 98.01,
+      "no_drop_cum": 2273.215
+    },
+    {
+      "year": 2043,
+      "n": 19,
+      "m": 14,
+      "net": "547.81",
+      "interest": "70.57",
+      "principal": "0",
+      "baseline_annual": "477.24",
+      "baseline_cum": "7726.855",
+      "no_drop_annual": 94.44,
+      "no_drop_cum": 2367.655
+    },
+    {
+      "year": 2044,
+      "n": 20,
+      "m": 15,
+      "net": "544.13",
+      "interest": "51.37",
+      "principal": "1500",
+      "baseline_annual": "-1007.24",
+      "baseline_cum": "6719.615",
+      "no_drop_annual": -1390.04,
+      "no_drop_cum": 977.615
+    },
+    {
+      "year": 2045,
+      "n": 21,
+      "m": 16,
+      "net": "540.34",
+      "interest": "16.085",
+      "principal": "1400",
+      "baseline_annual": "-875.745",
+      "baseline_cum": "5843.870",
+      "no_drop_annual": -1258.545,
+      "no_drop_cum": -280.93
+    }
+  ]
+}

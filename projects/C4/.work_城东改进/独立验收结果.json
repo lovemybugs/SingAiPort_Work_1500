@@ -1,0 +1,71 @@
+{
+  "table_fields": 12,
+  "criteria": 33,
+  "points": 100,
+  "files": [
+    {
+      "name": "01_2024年用途调整信用评级公告_联合202411169号.pdf",
+      "pages": 3,
+      "text_pages": 3,
+      "rendered_pages": 3
+    },
+    {
+      "name": "02_2025年1月城东污水项目财务咨询评估报告.pdf",
+      "pages": 18,
+      "text_pages": 14,
+      "rendered_pages": 18
+    },
+    {
+      "name": "03_2025年首批新增专项债券发行公开.pdf",
+      "pages": 46,
+      "text_pages": 46,
+      "rendered_pages": 46
+    },
+    {
+      "name": "04_24山西15上市交易通知及债券条款.pdf",
+      "pages": 1,
+      "text_pages": 1,
+      "rendered_pages": 1
+    },
+    {
+      "name": "05_25山西债05银行间上市流通公告.html",
+      "body_chars": 636
+    },
+    {
+      "name": "06_污水处理费征收使用管理办法_财税2014151号.pdf",
+      "pages": 11,
+      "text_pages": 11,
+      "rendered_pages": 11
+    },
+    {
+      "name": "07_地方政府专项债券项目资金绩效管理办法_财预202161号.html",
+      "body_chars": 3909
+    }
+  ],
+  "pdf_pages": 79,
+  "original_pdf_net_rows": 21,
+  "original_net_total": "10099.51",
+  "updated_endcash": "5843.870",
+  "no_drop_endcash": "-280.930",
+  "all_halfplane_count": 26,
+  "feasible_vertices": [
+    {
+      "a": 0.7776775598487412,
+      "b": 0.5704230342215256
+    },
+    {
+      "a": 0.7776775598487412,
+      "b": 1.0
+    },
+    {
+      "a": 1.0,
+      "b": 0.052359260710553815
+    },
+    {
+      "a": 1.0,
+      "b": 1.0
+    }
+  ],
+  "final_question_sha256": "ea43322668e4b8f636461f5d7e2b40da1b9e6691e6428bd6b3d9ab057d851930",
+  "post_numeric_validation_change": "仅将参考答案“凑合成立”改为“条件性反推”；最终结构、分值及哈希重核。"
+}

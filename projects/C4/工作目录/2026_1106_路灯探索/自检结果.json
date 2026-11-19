@@ -1,0 +1,13 @@
+{
+  "schema": "12字段，单个表格，14行",
+  "rubric": {
+    "items": 18,
+    "sum": 100
+  },
+  "attachment_count": 2,
+  "answer_chars": 5982,
+  "question_chars": 1348,
+  "input_bytes_unchanged": true,
+  "question_sha256": "ed83c9b337bbf0b19a9c11b6946deb46ebdc89737cf65d00636b7e479ddb14f6",
+  "checked": "/workspace/C4/题目收集/2026_1106_06"
+}

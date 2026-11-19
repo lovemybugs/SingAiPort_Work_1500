@@ -1,0 +1,3 @@
+convert /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/预览/思源宋体预览.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/预览/思源宋体预览.pdf using filter : calc_pdf_Export
+Overwriting: /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/预览/思源宋体预览.pdf
+Warning: failed to launch javaldx - java may not function correctly

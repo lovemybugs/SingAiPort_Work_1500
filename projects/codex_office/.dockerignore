@@ -1,0 +1,7 @@
+# Allow only build inputs; exclude credentials, project files and business data.
+**
+!Dockerfile
+!.dockerignore
+!requirements.txt
+!scripts/
+!scripts/smoke-test.sh

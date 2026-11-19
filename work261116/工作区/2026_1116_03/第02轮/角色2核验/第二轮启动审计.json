@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-11-16T14:21:02.860357+00:00",
+  "student_thread": "01a1e4ba-44c0-7193-8867-9428495c8f37",
+  "student_log": "/root/.codex/sessions/2026/11/16/rollout-2026-11-16T22-19-34-01a1e4ba-44c0-7193-8867-9428495c8f37.jsonl",
+  "parent_thread": "01a1e47b-e109-79f2-8631-469b7541b446",
+  "model": "gpt-6-luna",
+  "effort": "high",
+  "actual_fork_none": true,
+  "initial_agent_message_count": 1,
+  "parent_spawn_count_for_name": 1,
+  "encrypted_initial_matches_parent_spawn": true,
+  "encrypted_sha256": "d22e9535e0b66771a7448f0d8f98c5283a6cae61583dc199c696c7f60fa924df",
+  "preregister_matches_root_observed_plaintext": true,
+  "first_tool_read_instruction_matches_preregister": true,
+  "all_five_input_hashes_match": true,
+  "limitation": "初始密文未解密，以事前可读任务登记、主直接观察、父子相同密文及首次读取说明共同核验；本文件只核启动，完整行为待自然结束后审计。"
+}

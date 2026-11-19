@@ -1,0 +1,34 @@
+{
+  "sheets": [
+    "参数",
+    "基期与人员",
+    "模块与候选",
+    "本批方案",
+    "上界与复核",
+    "结论与采用",
+    "证据与实施"
+  ],
+  "formula_count": 118,
+  "formula_caches_present": true,
+  "error_cells": [],
+  "declared_fonts": [
+    "宋体"
+  ],
+  "final_residents": [
+    150,
+    197,
+    280,
+    405,
+    25,
+    10
+  ],
+  "final_nurses": [
+    30,
+    40,
+    56,
+    81,
+    5,
+    2
+  ],
+  "social_worker_total": 9
+}

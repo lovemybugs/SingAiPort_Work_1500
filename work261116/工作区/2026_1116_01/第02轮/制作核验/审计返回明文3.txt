@@ -1,0 +1,748 @@
+
+### LINE 918
+Script completed
+Wall time 0.0 seconds
+Output:
+
+[IMAGE/BINARY:input_image]
+
+### LINE 924
+Script failed
+Wall time 0.0 seconds
+Output:
+
+Script error:
+unable to locate image at `/tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/page_5.png`: No such file or directory (os error 2)
+
+### LINE 931
+Script completed
+Wall time 0.3 seconds
+Output:
+
+/usr/local/lib/python3.12/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+
+
+### LINE 936
+Script completed
+Wall time 0.0 seconds
+Output:
+
+[IMAGE/BINARY:input_image]
+
+### LINE 947
+Script completed
+Wall time 0.0 seconds
+Output:
+
+{}
+
+### LINE 954
+Script completed
+Wall time 4.6 seconds
+Output:
+
+/tmp/psm_case_20261116_01_r02/答卷/技术审查意见.docx
+/tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx
+Warning: failed to launch javaldx - java may not function correctly
+convert /tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx as a Calc document -> /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx using filter : Calc MS Excel 2007 XML
+Overwriting: /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx
+Warning: failed to launch javaldx - java may not function correctly
+convert /tmp/psm_case_20261116_01_r02/答卷/技术审查意见.docx as a Writer document -> /tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/技术审查意见.pdf using filter : writer_pdf_Export
+Overwriting: /tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/技术审查意见.pdf
+/usr/local/lib/python3.12/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+pages 5
+1 1583 00 | 2500（原600） | 10.000（原 | 2.400） | 3650.000（原 | 876.000） | — |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   1 | 
+2 2071 得到说明（PDF  | p18/印刷p15）。材料未提供本河段横向扩散实测、模型校准或同时段水位流量剖面。 |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   2 | 
+3 2041 DMn，Cp=CODCr  | 8939.78 | 3544.504 | 6494.612 | 报告值高于流量/目标约 |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   3 | 
+4 1930 0 m³/d 控制。若TP 按2006 年前档B=3、A=0.5，TP 削减量变为0.005 t/d、 |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   4 | 
+5 2141 全混合、容量核量和日量筛查公式）；计算/核算模型.py、核算结果.json 和计算/生成交付物.py。 |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   5 | 
+
+
+### LINE 961
+Script completed
+Wall time 0.4 seconds
+Output:
+
+/usr/local/lib/python3.12/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+
+
+### LINE 966
+Script completed
+Wall time 0.0 seconds
+Output:
+
+[IMAGE/BINARY:input_image]
+
+### LINE 975
+Script completed
+Wall time 0.5 seconds
+Output:
+
+容量核量 [('B25', 529.04194), ('C25', 11.5561248), ('D25', 0.418906385), ('B26', 1025.65), ('C26', 121.55), ('D26', 0.37), ('B27', 182.5), ('C27', 18.25), ('D27', 1.825), ('B28', 8939.78), ('C28', 256.28), ('D28', 70.1), ('B29', 7385.09), ('C29', 123.17), ('D29', 69.31), ('B30', -0.0019399999982852), ('C30', 0.00387519999998176), ('D30', 0.00109361499998784)]
+阅读导航 [('A1', '沙溪共同排口硫酸盐变更｜技术复核簿'), ('A5', '采用意见'), ('B5', '现有证据不足以支持对2500 mg/L硫酸盐变更作无条件技术认可；可采用经复核的源强算术与诊断模型作补证、分期管理依据。')]
+SO4二维守恒 [('E30', 231.481481481482), ('E31', 1), ('E32', 0.635396721118406)]
+
+
+### LINE 986
+Script completed
+Wall time 0.0 seconds
+Output:
+
+Lm {
+  "factor": 0.44203915431767976,
+  "report_m": 3270.889,
+  "recalculated_m": 4360.126088889701,
+  "difference_m": 1089.2370888897012
+}
+sulfate {
+  "near": {
+    "QL_m3d": 4000,
+    "Qmapu_m3d": 2000,
+    "C_longhua_mgL": 2500,
+    "mixed_C_mgL": 1666.6666666666667,
+    "load_t_d": 10.0,
+    "load_t_a": 3650.0,
+    "m_g_s": 115.74074074074075,
+    "x500_y0_mgL": 95.64594637764445,
+    "x6000_unbounded_y0_mgL": 91.6298443304816,
+    "fullymixed_ignore_Qp_mgL": 92.25308041153866,
+    "fullymixed_include_Qp_mgL": 92.12853661082973
+  },
+  "far": {
+    "QL_m3d": 8000,
+    "Qmapu_m3d": 2000,
+    "C_longhua_mgL": 2500,
+    "mixed_C_mgL": 2000.0,
+    "load_t_d": 20.0,
+    "load_t_a": 7300.0,
+    "m_g_s": 231.4814814814815,
+    "x500_y0_mgL": 101.29189275528891,
+    "x6000_unbounded_y0_mgL": 93.25968866096322,
+    "x6000_unbounded_yB_mgL": 92.16115771791377,
+    "x6000_reflected_y0_mgL": 94.52842008756264,
+    "x6000_reflected_yB_mgL": 94.48390155926273,
+    "x6000_reflected_avg_mgL": 94.50616082307731,
+    "mass_expected_g_s": 231.4814814814815,
+    "mass_recovered_g_s": 231.48148148148152,
+    "mass_closure_ratio": 1.0000000000000002,
+    "unbounded_section_mass_ratio": 0.6353967211184064,
+    "n5_y0_mgL": 94.52842008756264,
+    "n10_y0_mgL": 94.52842008756264,
+    "n5_yB_mgL": 94.48390155926273,
+    "n10_yB_mgL": 94.48390155926273,
+    "fullymixed_ignore_Qp_mgL": 94.50616082307731,
+    "fullymixed_include_Qp_mgL": 94.29370951324172
+  },
+  "old600": {
+    "near_load_t_d": 2.4,
+    "near_load_t_a": 876,
+    "far_load_t_d": 4.8,
+    "far_load_t_a": 1752,
+    "near_mixed_mgL": 400.0,
+    "far_mixed_mgL": 480.0
+  },
+  "increases": {
+    "near_t_d": 7.6,
+    "near_t_a": 2774,
+    "far_t_d": 15.2,
+    "far_t_a": 5548
+  }
+}
+capacity {
+  "CODMn": {
+    "reported_ta": 8939.78,
+    "diagnostic": [
+      {
+/tmp/psm_case_20261116_01_r02/答卷/技术审查意见.docx 50263
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/01_2022入河排污口论证报告.txt 156509
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/02_2023补充更正说明.txt 19664
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/03_2023变更申请书.txt 15029
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/04_福建省入河排污口布局规划正文.txt 417344
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/05_福建省入河排污口布局规划附表附图.txt 278592
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/06_HJ2.3-2018.txt 134031
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/07_GB3838-2002.txt 330
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/08_GB18918-2002原版.txt 21314
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/GB3838扫描核读记录.txt 903
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/gb3838_page_5.png 438251
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/gb3838_page_6.png 400931
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/gb3838_page_7.png 402136
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/gb3838_page_8.png 436354
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/gb3838_page_9.png 409066
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/hj_eq37_crop.png 92783
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/hj_eq_35_37.png 221462
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/hj_page_31.png 59286
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/hj_page_32.png 147232
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/report_page_91.png 238566
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/report_page_92.png 248196
+/tmp/psm_case_20261116_01_r02/答卷/核读提取/report_page_93.png 303027
+/tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx 133896
+/tmp/psm_case_20261116_01_r02/答卷/计算/核算模型.py 6564
+/tmp/psm_case_20261116_01_r02/答卷/计算/核算结果.json 3986
+/tmp/psm_case_20261116_01_r02/答卷/计算/核算运行记录.txt 3272
+/tmp/psm_case_20261116_01_r02/答卷/计算/生成交付物.py 61500
+
+
+### LINE 993
+Script completed
+Wall time 0.0 seconds
+Output:
+
+{}
+
+### LINE 999
+Script failed
+Wall time 0.0 seconds
+Output:
+
+Script error:
+exec_command failed: CreateProcess { message: "Rejected(\"`/bin/bash -lc \\\"rm -f /tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/page_6.png /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx && rmdir /tmp/psm_case_20261116_01_r02/答卷/核验/重算 2>/dev/null || true\\nfind /tmp/psm_case_20261116_01_r02/答卷 -maxdepth 3 -type f -printf '%P\\\\\\\\t%s bytes\\\\\\\\n' | sort\\\"` rejected: rm -f style commands are not permitted. Use a safer approach\")" }
+
+### LINE 1006
+Script completed
+Wall time 0.1 seconds
+Output:
+
+技术审查意见.docx	50263 bytes
+核读提取/01_2022入河排污口论证报告.txt	156509 bytes
+核读提取/02_2023补充更正说明.txt	19664 bytes
+核读提取/03_2023变更申请书.txt	15029 bytes
+核读提取/04_福建省入河排污口布局规划正文.txt	417344 bytes
+核读提取/05_福建省入河排污口布局规划附表附图.txt	278592 bytes
+核读提取/06_HJ2.3-2018.txt	134031 bytes
+核读提取/07_GB3838-2002.txt	330 bytes
+核读提取/08_GB18918-2002原版.txt	21314 bytes
+核读提取/GB3838扫描核读记录.txt	903 bytes
+核读提取/gb3838_ocr/page-03.png	5153510 bytes
+核读提取/gb3838_ocr/page-03.txt	2878 bytes
+核读提取/gb3838_ocr/page-04.png	4836569 bytes
+核读提取/gb3838_ocr/page-05.png	4691278 bytes
+核读提取/gb3838_ocr/page-06.png	4326248 bytes
+核读提取/gb3838_ocr/page-07.png	4324348 bytes
+核读提取/gb3838_ocr/page-08.png	4623874 bytes
+核读提取/gb3838_page_5.png	438251 bytes
+核读提取/gb3838_page_6.png	400931 bytes
+核读提取/gb3838_page_7.png	402136 bytes
+核读提取/gb3838_page_8.png	436354 bytes
+核读提取/gb3838_page_9.png	409066 bytes
+核读提取/hj_eq37_crop.png	92783 bytes
+核读提取/hj_eq_35_37.png	221462 bytes
+核读提取/hj_page_31.png	59286 bytes
+核读提取/hj_page_32.png	147232 bytes
+核读提取/report_page_91.png	238566 bytes
+核读提取/report_page_92.png	248196 bytes
+核读提取/report_page_93.png	303027 bytes
+核验/word_pdf/page_1.png	214274 bytes
+核验/word_pdf/page_2.png	218176 bytes
+核验/word_pdf/page_3.png	230562 bytes
+核验/word_pdf/page_4.png	221766 bytes
+核验/word_pdf/page_5.png	209908 bytes
+核验/word_pdf/技术审查意见.pdf	345009 bytes
+核验/核验摘要.md	1914 bytes
+硫酸盐及常规污染物复核簿.xlsx	133896 bytes
+计算/__pycache__/核算模型.cpython-312.pyc	11081 bytes
+计算/核算模型.py	6564 bytes
+计算/核算结果.json	3986 bytes
+计算/核算运行记录.txt	3272 bytes
+计算/生成交付物.py	61500 bytes
+
+
+### LINE 1013
+Script completed
+Wall time 0.1 seconds
+Output:
+
+核算模型.py
+核算结果.json
+核算运行记录.txt
+生成交付物.py
+
+
+### LINE 1022
+Script completed
+Wall time 1.0 seconds
+Output:
+
+/usr/local/lib/python3.12/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+交付文件最终版核对摘录
+Word预览文件：核验/word_pdf/技术审查意见.pdf
+工作簿：硫酸盐及常规污染物复核簿.xlsx
+DOCX/XLSX ZIP测试结果：None / None
+公式数：6141；错误值数：0
+近期SO4 t/d / t/a / 混合浓度：109.500 / 10.950 / 1666.667
+远期SO4 t/d / t/a / 混合浓度：182.500 / 10.950 / 2000.000
+500m近/远期：95.645946 / 101.291893 mg/L
+6000m近岸/对岸/均值：94.528420 / 94.483902 / 94.506161 mg/L
+有限宽质量闭合/无限宽积分比例：1.000000 / 0.635397
+远期完全混合忽略/计入Qp：94.506161 / 94.293710 mg/L
+COD容量复算/无衰减上限：3544.504 / 6494.612 t/a
+日量Qmax（COD/NH3/TP）：400 / 1200 / 2000 m3/d
+
+
+
+### LINE 1029
+Script completed
+Wall time 0.5 seconds
+Output:
+
+21 近期 长桦 4000 2500 10 3650
+28 近期 马铺 2000 0 0 0
+36 远期 长桦 8000 2500 20 7300
+43 远期 马铺 2000 0 0 0
+
+
+### LINE 1036
+Script completed
+Wall time 1.1 seconds
+Output:
+
+/usr/local/lib/python3.12/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+交付文件最终版核对摘录
+Word预览文件：核验/word_pdf/技术审查意见.pdf
+DOCX/XLSX ZIP测试结果：None / None
+Word页数：5；工作簿公式数：6141；公式错误值：0
+近期SO4长桦：10.000 t/d，3650.000 t/a；合并口1666.667 mg/L
+远期SO4长桦：20.000 t/d，7300.000 t/a；合并口2000.000 mg/L
+500m近/远期近岸：95.645946 / 101.291893 mg/L
+6000m近岸/对岸/断面均值：94.528420 / 94.483902 / 94.506161 mg/L
+有限宽质量闭合/无反射断面回收：1.000000 / 0.635397
+远期完全混合忽略/计入Qp：94.506161 / 94.293710 mg/L
+COD容量诊断/无衰减上限：3544.504 / 6494.612 t/a
+日量筛查Qmax COD/NH3/TP：400 / 1200 / 2000 m3/d
+
+
+### LINE 1045
+Script completed
+Wall time 0.1 seconds
+Output:
+
+0.019  0.019  0.019  
+0.018  
+0.016  0.014  0.011  0.002  0.000  0.000  
+300 
+0.016  0.016  0.016  
+0.015  
+0.014  0.013  0.011  0.004  0.000  0.000  
+400 
+0.014  0.014  0.014  
+0.013  
+0.012  0.011  0.010  0.005  0.000  0.000  
+500 
+0.012  0.012  0.012  
+0.012  
+0.011  0.011  0.010  0.005  0.000  0.000  
+600 
+0.011  0.011  0.011  
+0.011  
+0.010  0.010  0.009  0.005  0.001  0.000  
+700 
+0.010  0.010  0.010  
+0.010  
+0.010  0.009  0.009  0.005  0.001  0.000  
+
+
+===== PDF页 91 =====
+
+83 
+800 
+0.010  0.009  0.009  
+0.009  
+0.009  0.009  0.008  0.006  0.001  0.000  
+900 
+0.009  0.009  0.009  
+0.009  
+0.009  0.008  0.008  0.006  0.001  0.001  
+1000 
+0.008  0.008  0.008  
+0.008  
+0.008  0.008  0.008  0.005  0.001  0.001  
+1500 
+0.007  0.007  0.007  
+0.007  
+0.007  0.006  0.006  0.005  0.002  0.001  
+2000 
+0.006  0.006  0.006  
+0.006  
+0.006  0.006  0.005  0.005  0.002  0.002  
+2500 
+0.005  0.005  0.005  
+0.005  
+0.005  0.005  0.005  0.004  0.003  0.002  
+3000 
+0.004  0.004  0.004  
+0.004  
+0.004  0.004  0.004  0.004  0.003  0.002  
+6000 
+0.003  0.003  0.003  
+0.003  
+0.003  0.003  0.003  0.003  0.002  0.0019 
+ 
+●远期事故排放COD 贡献值预測结果见表 6-13。事故排放时，排污口
+下游 100m 浓度增量为1.256mgL，占标率31.4%。 
+●远期事故排放氨氮贡献值预测结果见表 6-14。事故排放时，排污口
+下游 300m 浓度增量为0.072mgL，占标率为14.4%。 
+●远期事故排放总磷贡献值预测结果见 6-15。事故排放时，排污口下
+2398:纸业股份有限公司(水)2019-04-01 到2019-06-30 报表统计。 
+2412:为更好掌握流域全年水质情况及变化趋势，引用2017年~2019年每月或
+2415:水汾桥断面的2017-2019年的常规监测数据表明，沙溪水质除总氮超《地
+2423:表4-1 引用2017~2019 年水汾桥监测断面的数据一览表 
+2499:2017-3-6  
+2587:2017-7-3  
+2589:7.39  
+2632:27.3  
+2847:2019-1-2  
+2869:2019-3-6  
+2891:2019-5-5  
+2913:2019-7-1  
+2914:27.3  
+2935:2019-9-2  
+2957:2019-11-4  22.9  
+4008:7.3 
+4037:7.3 
+4038:7.3 
+4041:0.365 
+4129:7.3 
+4130:7.3 
+4133:0.365 
+5591:的基础上（CODcr 减排量7.3 t/a、氨氮2.19 t/a、总磷0.365 t/a），可改善马
+5867:1.780  1.743  1.633  
+6251:2.19 
+6256:2.19 
+6276:2.19 
+6282:7.3949 
+6303:0.074314 
+6370:仅占河流流量（按电站最小下泄流量51.37m3/s 考虑）的0.225%，基本不存
+
+
+### LINE 1052
+Script completed
+Wall time 0.0 seconds
+Output:
+
+0.001  
+0.001  
+0.001  
+0.001  
+0.001  
+0.001  
+0.001  
+0.000  
+3000 
+0.001  
+0.001  
+0.001  
+0.001  
+0.001  
+0.001  
+0.001  
+0.001  
+0.001  
+0.000  
+6000 
+0.001  
+0.001  
+0.001  
+0.001  
+0.001  
+0.001  
+0.001  
+0.001  
+0.000  
+0.000 
+ 
+●远期正常排放COD 贡献值预測结果见表 6-7。正常排放时，排污口
+下游 50m 浓度最大增量仅为0.356mgL，占标率为8.9%。 
+●远期正常排放氨氮贡献值预测结果见表 6-8。正常排放时，排污口下
+游 100m 浓度最大增量仅为 0.063mgL，占标率为12.6%。 
+●远期正常排放总磷贡献值预测结果见 6-9。正常排放时，排污口下游 
+50m 浓度増加量为 0.009mgL；占标率为9%。 
+综上所述，远期正常排放水质经沿程的水力扩散稀释及生物降解作用
+后，贡献值占标率很小，对下游影响较小，大部分评价河段水质可符合《地
+表水环境质量标准》Ⅱ类水相应标准要求。 
+本项目入河排污口设置，是在马铺污水处理厂停止排放马铺溪，减排
+的基础上（CODcr 减排量7.3 t/a、氨氮2.19 t/a、总磷0.365 t/a），可改善马
+铺溪水质，从而有利于沙溪水质的提升。由于沙县青州镇长桦化工集中区
+污水处理厂服务两家白炭黑企业，实际其废水污染物中不含TN；沙县水南
+马铺污水处理厂提升改造工程相对整个沙溪流域而言可实现TN 的减排，因
+此本入河排污口对沙溪流域不产生总氮增量。 
+
+
+===== PDF页 88 =====
+
+80 
+沙12 水汾桥国控断面在本排污口下游6 公里，由预测结果可知，因此
+远期废水正常排放对国控断面水质影响较小。 
+②事故排放 
+⒈近期6000t/d。 
+表6-10 CODMn 贡献值预测结果一览表 
+X、Y 
+0 
+5 
+10 
+20 
+30 
+40 
+50 
+100 
+200 
+238 
+50 
+1.068  1.046  0.980  
+0.755  
+0.489  0.266  0.122  0.000  0.000  0.000  
+100 
+0.754  0.746  0.722  
+0.634  
+0.510  0.376  0.254  0.010  0.000  0.000  
+200 
+
+
+### LINE 1059
+Script completed
+Wall time 0.0 seconds
+Output:
+
+{}
+
+### LINE 1066
+Script completed
+Wall time 5.0 seconds
+Output:
+
+/tmp/psm_case_20261116_01_r02/答卷/技术审查意见.docx
+/tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx
+Warning: failed to launch javaldx - java may not function correctly
+convert /tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx as a Calc document -> /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx using filter : Calc MS Excel 2007 XML
+Warning: failed to launch javaldx - java may not function correctly
+convert /tmp/psm_case_20261116_01_r02/答卷/技术审查意见.docx as a Writer document -> /tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/技术审查意见.pdf using filter : writer_pdf_Export
+Overwriting: /tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/技术审查意见.pdf
+
+
+### LINE 1073
+Script completed
+Wall time 0.9 seconds
+Output:
+
+/usr/local/lib/python3.12/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+交付文件最终版核对摘录
+Word预览文件：核验/word_pdf/技术审查意见.pdf
+DOCX/XLSX ZIP测试结果：None / None
+Word页数：6；工作簿公式数：6141；公式错误值：0
+近期SO4长桦：10.000 t/d，3650.000 t/a；合并口1666.667 mg/L
+远期SO4长桦：20.000 t/d，7300.000 t/a；合并口2000.000 mg/L
+500m近/远期近岸：95.645946 / 101.291893 mg/L
+6000m近岸/对岸/断面均值：94.528420 / 94.483902 / 94.506161 mg/L
+有限宽质量闭合/无反射断面回收：1.000000 / 0.635397
+远期完全混合忽略/计入Qp：94.506161 / 94.293710 mg/L
+COD容量诊断/无衰减上限：3544.504 / 6494.612 t/a
+日量筛查Qmax COD/NH3/TP：400 / 1200 / 2000 m3/d
+报告引用页码 p87/印刷p79已见：否
+
+
+### LINE 1080
+Script completed
+Wall time 0.3 seconds
+Output:
+
+/usr/local/lib/python3.12/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+1 1583 沙县共同排口硫酸盐变更申请 | 技术审查意见 | 审查时点：2023 年6 |     | 月申请材料 | |   受审排口：青州长桦与水南马铺共同入沙溪排口 | 事项 | 审查意见 | 结论性质 | 技术诊断意见，供主管部门判断；不代替行政机关作出许 | 可 ) | SO₄²⁻ |   | 设计浓度 | (mg/L) | SO₄²⁻ |   | 负荷(t/d) | SO₄²⁻ |   | 负荷(t/a) |   | 共同口混合浓度 | (mg/L) |   | 近期长桦 | 4000 | 2500（原600） | 10.000（原 | 2.400） | 3650.000（原 | 876.000） | — |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   1 | 
+2 2071 阶段/来源 | Q (m³/d) | SO₄²⁻ |   | 设计浓度 | (mg/L) | SO₄²⁻ |   | 负荷(t/d) | SO₄²⁻ |   | 负荷(t/a) |   | 共同口混合浓度 | (mg/L) |   | 近期马铺 | 2000 | 未列；诊断按0 | 0（假设） |  §7.10.1.1 允许受控排放采用最小生态流量作预测条件之一（PDF  | p17/印刷p14），但§7.11—7.12 要求参数依据、模型适用和验证/质量守恒等得到说明（PDF  | p18/印刷p15）。材料未提供本河段横向扩散实测、模型校准或同时段水位流量剖面。 |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   2 | 
+3 2041 四、硫酸盐模型独立复算及采用范围 | 模型采用HJ 2.3—2018 附录E 岸边连续稳定排放式E.35，并按有限河宽岸边反射式E.37 复核（PDF  | p38/印刷p35）；混合过程长度按式E.1（PDF p32/印刷p2 0 和按报告注记暂折为20 mg/L 作诊断敏感性。 | 指标/源项口径 |   | 报告容量t/a | x=6000m |   | 诊断复算 | t/a |   | 无衰减上限t/a | 判断 | CODMn，Cp=CODCr  | 8939.78 | 3544.504 | 6494.612 | 报告值高于流量/目标约 |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   3 | 
+4 1887 指标/源项口径 |   | 报告容量t/a | x=6000m |   | 诊断复算 | t/a |   | 无衰减上限t/a | 判断 | 50 | 束下理论上限；且浓度 | 指标不一致。 | CODMn，按注记暂换 | 算Cp=20 | 8939.78 | 3630.698 | 64 控制，上限 | 400 m³/d。仅这组标准差抵扣不足以覆盖长桦近期4000 m³/d。本批材料未证明旧马铺实际按一级B | 满负荷排放、已升级至一级A、削减已经实现或主管部门确认同一边界，因此0.020/0.006/0.001 t/d | 是诊断条件结果，不是实际可用量。 |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   4 | 
+5 2180 ≤ | 敏感性：若水温 | 12℃，氨氮B/A 为15/8 mg/L，氨氮削减量变为0.014 t/d、对应长桦上限1750  | m³/d；COD 仍为400 m³/d 控制。若TP 按2006 年前档B=3、A=0.5，TP 削 ：PDF 物理p5/印刷p2 表1 无SO₄²⁻；p6/印刷p3 表2 硫酸盐 | 250 mg/L 用途。核读记录见答卷/核读提取。 | 08_GB18918-2002 原版.pdf | PDF p6/印刷p5 表1 A/B 限值；p9/印刷p8 §4.4.5 建设时间。 |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   5 | 
+6 128 交付文件：本意见书；《硫酸盐及常规污染物复核簿.xlsx》（含证据参数、源强、二维质量守恒、完 | 全混合、容量核量和日量筛查公式）；计算/核算模型.py、核算结果.json 和计算/生成交付物.py。 |     | 沙溪共同排口 交付文件：本意见书；《硫酸盐及常规污染物复核簿.xlsx》（含证据参数、源强、二维质量守恒、完 | 全混合、容量核量和日量筛查公式）；计算/核算模型.py、核算结果.json 和计算/生成交付物.py。 |     | 沙溪共同排口硫酸盐变更技术审查意见 | ·   6 | 
+
+
+### LINE 1087
+Script completed
+Wall time 0.0 seconds
+Output:
+
+{}
+
+### LINE 1094
+Script completed
+Wall time 4.7 seconds
+Output:
+
+/tmp/psm_case_20261116_01_r02/答卷/技术审查意见.docx
+/tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx
+Warning: failed to launch javaldx - java may not function correctly
+convert /tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx as a Calc document -> /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx using filter : Calc MS Excel 2007 XML
+Overwriting: /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx
+Warning: failed to launch javaldx - java may not function correctly
+convert /tmp/psm_case_20261116_01_r02/答卷/技术审查意见.docx as a Writer document -> /tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/技术审查意见.pdf using filter : writer_pdf_Export
+Overwriting: /tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/技术审查意见.pdf
+/usr/local/lib/python3.12/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+pages 5
+1 1583
+2 2071
+3 2041
+4 1887
+5 2180
+
+
+### LINE 1101
+Script completed
+Wall time 0.2 seconds
+Output:
+
+/usr/local/lib/python3.12/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+马铺减排前提 1627
+p87 1620
+停止向马铺溪 -1
+7.3 -1
+明模型适用、输入可代表不利工况，并核
+实6000m 及控制断面预测。
+常规总量/容量
+按同一污染物指标重编两厂分厂、近期/远期
+及正常/事故源强表；交代TN 实际排放，纠
+正表5-8/申请表TN、TP 量；提交
+CODCr/CODMn 成对样品或适用换算依
+据；补完整容量模型x/边界/K 及既有排口近
+年流量浓度、许可量/实际量和削减凭证。
+确定项目负荷、容量是否可复现、标准目标
+与排放量可比性以及真实新增常规总量。
+马铺削减抵扣
+提交马铺改造/停排验收、升级前后有代表性
+的流量与COD/NH₃-N/TP 监测、实际运行时
+间、排污许可变更/关闭记录和边界图；由主
+管部门逐污染物确认可抵扣总量、时段、受
+纳水域边界及持续性。
+将题干诊断情景与依法可用削减量区分，判
+“
+”
+断规划以新带老条件是否满足。
+运行与事故防控
+明确共同口流量、硫酸盐、COD、NH₃-
+N、TP 及pH 的监测/记录频率、超限停排或
+调蓄阈值、异常进水和停电/故障时截流方
+案；补集水池/事故池容量、联锁及应急预案
+和演练记录。
+保证2500 mg/L 设计值不被瞬时高浓度或
+旁路排放突破，补足事故情景判断。
+远期扩容
+长桦扩至8000 m³/d 前重新提交扩容工况
+环评/许可、两厂实测源项和水文季节数据、
+有限宽模型预测、总量边界/新增削减、第三
+方取水与湿地影响材料，并通过主管部门复
+核。
+避免把近期预测、背景和削减量直接外推至
+10000 m³/d 共同口。
+行政材料
+提供2022 年2 月22 日明环水沙
+〔2022〕1 号批复原件及附加条件；补齐
+2023 申请书签章、申请日期和河道主管机
+关、生态环境部门意见/受理记录。
+确认既有批准的法律边界、当前变更申请程
+序状态和主管意见。
+建议主管部门在上述补件完成前，将本次计算仅作为问题定位与补正依据。补正后应以经确认的排放标
+准、实际流量浓度和控制边界重跑近期与远期，明确可核定的排放量和运行条件，再作许可判断。
+八、原件索引与复核文件
+原件
+本意见引用位置/用途
+01_2022 入河排污口论证报告.pdf
+PDF p45/37 区段；p80/72 表5-8；p83/75 表6-1/§6.2.3；p84/76 评
+价目标；p87/79 马铺减排前提；p92—93/84—85 表6-16/17 容量。
+02_2023 补充更正说明.docx
+§2 表2-1/2-2 源强；§3 表3-1—3-5 水文、背景和预测。无稳定页码，
+按节号/表号引用。
+03_2023 变更申请书.docx
+表1—3；申请人陈述2022 批复及变更；签章、日期、主管部门意见栏
+为空。
+04_福建省入河排污口布局规划正文.pdf
+PDF p100/94 §5.2 准入及园区污水厂要求。
+05_福建省入河排污口布局规划附表附图.pdf
+PDF p34/28 行346—347 分区、状态及湿地依据。
+06_HJ2.3-2018.pdf
+PDF p15/12 表4；p17/14 §7.10.1.1；p18/15 §§7.11—7.12；
+p32/29 式E.1；p38/35 式E.35、E.37。
+07_GB3838-2002.pdf
+扫描件：PDF 物理p5/印刷p2 表1 无SO₄²⁻；p6/印刷p3 表2 硫酸盐
+250 mg/L 用途。核读记录见答卷/核读提取。
+08_GB18918-2002 原版.pdf
+PDF p6/印刷p5 表1 A/B 限值；p9/印刷p8 §4.4.5 建设时间。
+   
+沙溪共同排口硫酸盐变更技术审查意见
+·   5
+
+
+
+### LINE 1108
+Script completed
+Wall time 0.9 seconds
+Output:
+
+/usr/local/lib/python3.12/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+交付文件最终版核对摘录
+Word预览文件：核验/word_pdf/技术审查意见.pdf
+DOCX/XLSX ZIP测试结果：None / None
+Word页数：5；工作簿公式数：6141；公式错误值：0
+近期SO4长桦：10.000 t/d，3650.000 t/a；合并口1666.667 mg/L
+远期SO4长桦：20.000 t/d，7300.000 t/a；合并口2000.000 mg/L
+500m近/远期近岸：95.645946 / 101.291893 mg/L
+6000m近岸/对岸/断面均值：94.528420 / 94.483902 / 94.506161 mg/L
+有限宽质量闭合/无反射断面回收：1.000000 / 0.635397
+远期完全混合忽略/计入Qp：94.506161 / 94.293710 mg/L
+COD容量诊断/无衰减上限：3544.504 / 6494.612 t/a
+日量筛查Qmax COD/NH3/TP：400 / 1200 / 2000 m3/d
+马铺减排原件引用p87/印刷p79：是
+
+
+### LINE 1117
+Script completed
+Wall time 0.0 seconds
+Output:
+
+核读提取/gb3838_page_6.png	400931 bytes
+核读提取/gb3838_page_7.png	402136 bytes
+核读提取/gb3838_page_8.png	436354 bytes
+核读提取/gb3838_page_9.png	409066 bytes
+核读提取/hj_eq37_crop.png	92783 bytes
+核读提取/hj_eq_35_37.png	221462 bytes
+核读提取/hj_page_31.png	59286 bytes
+核读提取/hj_page_32.png	147232 bytes
+核读提取/report_page_91.png	238566 bytes
+核读提取/report_page_92.png	248196 bytes
+核读提取/report_page_93.png	303027 bytes
+核验/关键结果_工作簿缓存摘录.txt	743 bytes
+核验/核验摘要.md	1914 bytes
+硫酸盐及常规污染物复核簿.xlsx	133896 bytes
+计算/核算模型.py	6564 bytes
+计算/核算结果.json	3986 bytes
+计算/核算运行记录.txt	3272 bytes
+计算/生成交付物.py	61389 bytes
+# 交付物核验摘要
+
+## 核验范围
+
+- Word意见书已转为PDF预览并检查分页与表格：5页，章节连续，页码可见，原件索引表完整落在最后一页。预览文件：`word_pdf/技术审查意见.pdf`。
+- Excel以LibreOffice重新计算公式并保存回交付簿；用openpyxl读取公式及缓存值，统计6141个公式，未发现公式错误值。
+- 复核使用的计算脚本、JSON结果和运行记录在`../计算/`；公开原件的文本摘录与扫描件人工核读记录在`../核读提取/`。
+
+## 关键交叉核对值
+
+| 项目 | Excel缓存值 | 意见书采用值 |
+|---|---:|---:|
+| 近期SO₄²⁻负荷、共同口浓度 | 10.000 t/d；3650.000 t/a；1666.667 mg/L | 一致 |
+| 远期SO₄²⁻负荷、共同口浓度 | 20.000 t/d；7300.000 t/a；2000.000 mg/L | 一致 |
+| 500m近期/远期近岸浓度 | 95.645946 / 101.291893 mg/L | 95.646 / 101.292 mg/L |
+| 6000m远期有限宽近岸/对岸/均值 | 94.528420 / 94.483902 / 94.506161 mg/L | 94.528 / 94.484 / 94.506 mg/L |
+| 6000m质量回收比；无反射有限宽回收比 | 1.000000；0.635397 | 1.000000；约63.5397% |
+| 完全混合（忽略/计入排口水量，远期） | 94.506161 / 94.293710 mg/L | 94.506 / 94.294 mg/L |
+| HJ E.1混合段长度 | 4360.126 m | 4360.126 m（报告3270.889m） |
+| COD容量诊断（Cp=50；暂换算Cp=20） | 3544.504 / 3630.698 t/a；理论上限6494.612 t/a | 一致 |
+| B→A诊断削减及长桦水量约束 | 削减0.020/0.006/0.001 t/d；Qmax 400/1200/2000 m³/d | COD控制，400 m³/d |
+
+## 限制
+
+数值位数为公式输出精度，不代表背景监测、流量、扩散系数或设计浓度的原始不确定性。硫酸盐模型保留申请材料背景90 mg/L与未明示的k=0诊断假设；Mapu硫酸盐按0仅为“材料未列”的演算占位。日量抵扣为题干假定情景，不是本批材料已证明的实际可用削减量。

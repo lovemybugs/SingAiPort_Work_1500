@@ -1,0 +1,32 @@
+[
+  {
+    "file": "01_济南奥林匹克体育中心2021年度决算.pdf",
+    "status": "failed",
+    "reason": "HTTPSConnectionPool(host='jnstyj.jinan.gov.cn', port=443): Max retries exceeded with url: /cms_files/jcms1/web30/site/attach/0/005accc303da48a6abcb681e7c5e84bc.pdf?fileName=005accc303da48a6abcb681e7c5e84bc.pdf (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0xf774881ec6e0>: Failed to resolve 'jnstyj.jinan.gov.cn' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "file": "02_济南市全民健身中心2021年度决算.pdf",
+    "status": "failed",
+    "reason": "HTTPSConnectionPool(host='jnstyj.jinan.gov.cn', port=443): Max retries exceeded with url: /cms_files/jcms1/web30/site/attach/0/1891b532cfa6498bb831be5035e99f57.pdf?fileName=1891b532cfa6498bb831be5035e99f57.pdf (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0xf774881ed520>: Failed to resolve 'jnstyj.jinan.gov.cn' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "file": "03_济南市全民健身中心2022年度决算.pdf",
+    "status": "failed",
+    "reason": "HTTPSConnectionPool(host='jnstyj.jinan.gov.cn', port=443): Max retries exceeded with url: /cms_files/jcms1/web30/site/attach/0/a698c720be044f69b45f3882bb94a074.pdf?fileName=a698c720be044f69b45f3882bb94a074.pdf (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0xf774881edc10>: Failed to resolve 'jnstyj.jinan.gov.cn' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "file": "04_原济南奥林匹克体育中心2022年度决算.pdf",
+    "status": "failed",
+    "reason": "HTTPSConnectionPool(host='jnstyj.jinan.gov.cn', port=443): Max retries exceeded with url: /api-gateway/jpaas-web-server/front/document/download?fileName=edbdb214bdcd4f5abf0073004eaa2ea9.pdf&fileUrl=n9s7FT%2FT21J6Ntg6aan3xKDFUSJy%2BvKxUutOOQ6dNMRiW9DhrZ2y9LfwpzF%2BHOASf6DMTLXoLJmAtREKAGWhfhL5rRbXf8LTsSGVxOZI%2FcLUjHJYfntzG5cL9NTkFnOJ (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0xf774881ee1e0>: Failed to resolve 'jnstyj.jinan.gov.cn' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "file": "05_公共体育场馆基本公共服务规范_2021版.pdf",
+    "status": "failed",
+    "reason": "HTTPSConnectionPool(host='jtj.pds.gov.cn', port=443): Max retries exceeded with url: /upload/files/2022/1/14171851437.pdf (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0xf774881bc230>: Failed to resolve 'jtj.pds.gov.cn' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "file": "06_公共体育场馆免费低收费开放补助资金管理办法_2022版.pdf",
+    "status": "failed",
+    "reason": "HTTPSConnectionPool(host='tyj.hubei.gov.cn', port=443): Max retries exceeded with url: /fbjd/xxgkml/sjfb_44844/dxtycg/202211/P020221108566325798267.pdf (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0xf774881ee060>: Failed to resolve 'tyj.hubei.gov.cn' ([Errno -2] Name or service not known)\"))"
+  }
+]

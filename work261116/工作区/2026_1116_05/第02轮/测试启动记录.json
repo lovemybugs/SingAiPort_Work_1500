@@ -1,0 +1,66 @@
+{
+  "prepared_at": "2026-11-16T22:31:59.148423+08:00",
+  "message_file": "/root/Work/work261116/工作区/2026_1116_05/第02轮/运行日志/拟发送学生启动消息.md",
+  "message_sha256": "97bdb763b9bafe66debeb838bfc69d056ca19020416d81c200088825853ba300",
+  "requested_model": "gpt-6-luna",
+  "requested_effort": "high",
+  "fork_turns": "none",
+  "planned_agent": "/root/maker/student_round02",
+  "parent_id": "01a1e48b-3be6-7923-b426-bf2ed35135f6",
+  "status": "有效盲测已完成并正式评分74/100；两轮比较首轮70较低，停止迭代",
+  "isolation": "共享文件系统，独立目录及明示访问范围，不构成工具级或物理隔离，须全日志审计",
+  "speed": "spawn_agent无速度参数；config默认fast不是线程实际速度证据；实际service_tier待日志核验，priority与标准速度映射未核实",
+  "stop_rule": "第二轮后停止；两轮有效分数择低保存，同分默认第二轮",
+  "start_request_local": "2026-11-16T22:34:05.817849+08:00",
+  "freeze_record": "第02轮/冻结审查.md",
+  "student_session_id": "01a1e4c7-aacc-7722-aada-a1c506ebf574",
+  "student_source_log": "/root/.codex/sessions/2026/11/16/rollout-2026-11-16T22-34-13-01a1e4c7-aacc-7722-aada-a1c506ebf574.jsonl",
+  "actual_start_timestamp": "2026-11-16T14:34:13.078Z",
+  "actual_turn_context": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "high",
+      "service_tier": null
+    }
+  ],
+  "actual_thread_settings": [
+    {
+      "type": "thread_settings_applied",
+      "thread_id": "01a1e4c7-aacc-7722-aada-a1c506ebf574",
+      "thread_settings": {
+        "model": "gpt-6-luna",
+        "model_provider_id": "openai",
+        "service_tier": "priority",
+        "approval_policy": "never",
+        "approvals_reviewer": "user",
+        "requested_approvals_reviewer": "user",
+        "permission_profile": {
+          "type": "disabled"
+        },
+        "active_permission_profile": {
+          "id": ":danger-full-access"
+        },
+        "cwd": "/root/Work/work261116",
+        "runtime_workspace_roots": [
+          "/root/Work/work261116"
+        ],
+        "reasoning_effort": "high",
+        "reasoning_summary": "none",
+        "collaboration_mode": {
+          "mode": "default",
+          "settings": {
+            "model": "gpt-6-luna",
+            "reasoning_effort": "high",
+            "developer_instructions": null
+          }
+        },
+        "disabled_plugin_ids": []
+      }
+    }
+  ],
+  "actual_last_timestamp": "2026-11-16T14:45:58.105Z",
+  "elapsed_seconds": 705.027,
+  "final_submission": "答卷/D包粮食候选方案签发表.xlsx",
+  "score": 74,
+  "validity": "角色2完整日志审计有效；速度与标准速度映射未核实"
+}

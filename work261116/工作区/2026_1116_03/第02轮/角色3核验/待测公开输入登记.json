@@ -1,0 +1,27 @@
+{
+  "input_root": "/tmp/public_service_student03_r02_01a1e48d/输入",
+  "output_root": "/tmp/public_service_student03_r02_01a1e48d/答卷",
+  "state": "待角色2冻结及主亲自启动，未测试",
+  "files": [
+    {
+      "path": "/tmp/public_service_student03_r02_01a1e48d/输入/作答说明.md",
+      "sha256": "1eab6464efa130842c87e00d0f8ee22dd91937490c4ffcf2071a3b23b8a2fd52"
+    },
+    {
+      "path": "/tmp/public_service_student03_r02_01a1e48d/输入/附件/城市消防站建设标准_建标152-2017.pdf",
+      "sha256": "ac7760d42e0c2a3d93ed4e841135f2e8cf12395ebb4cc128cbf95c749bbebea1"
+    },
+    {
+      "path": "/tmp/public_service_student03_r02_01a1e48d/输入/附件/城市消防规划规范_GB51080-2015_公开转载.pdf",
+      "sha256": "760131680f17524d4db1b0f5a12eff19a57c2c96619fea804f913530a03ad12d"
+    },
+    {
+      "path": "/tmp/public_service_student03_r02_01a1e48d/输入/附件/象山县消防专项规划_2021报批说明书.pdf",
+      "sha256": "ed964888d4d5d2cf7a71859833b6598149e26efdfafce4c852d4d0a0ae44856a"
+    },
+    {
+      "path": "/tmp/public_service_student03_r02_01a1e48d/输入/题干.md",
+      "sha256": "3c50db7e236e941b2600b5a80194ccef1ab6c4deff23dc6a9a23ed518b26ad30"
+    }
+  ]
+}

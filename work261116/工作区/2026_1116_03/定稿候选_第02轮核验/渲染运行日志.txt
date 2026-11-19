@@ -1,0 +1,2 @@
+convert /root/Work/work261116/工作区/2026_1116_03/定稿候选_第02轮核验/最终渲染/思源宋体预览.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/定稿候选_第02轮核验/最终渲染/思源宋体预览.pdf using filter : calc_pdf_Export
+Warning: failed to launch javaldx - java may not function correctly

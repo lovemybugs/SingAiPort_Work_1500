@@ -1,0 +1,100 @@
+{
+  "pdf": [
+    {
+      "name": "养老机构岗位设置及人员配备规范.pdf",
+      "pages": 6,
+      "bytes": 143075,
+      "sha256": "e0016a9e16d22f153889bc763a3b9dd9af408242e5162b806e1db5cff56f3fdb"
+    },
+    {
+      "name": "养老机构服务安全基本规范.pdf",
+      "pages": 8,
+      "bytes": 1118585,
+      "sha256": "290f94ac324cb9d7c641a2de14cba5d7b2262320323cb9cca0428c56008c96fb"
+    },
+    {
+      "name": "浙江养老机构护理分级与服务规范.pdf",
+      "pages": 15,
+      "bytes": 435116,
+      "sha256": "2f69d434283cdd1b70c378a807a060f5bf50f39cfd0a77a5cf2f9bf13245c717"
+    },
+    {
+      "name": "老年照料建筑标准.pdf",
+      "pages": 32,
+      "bytes": 4039934,
+      "sha256": "9837c08cebd486592592fbc7d09d80c7526993a6a7b137e7b194043199e8ad22"
+    },
+    {
+      "name": "舟山市养老服务设施专项规划2021-2035.pdf",
+      "pages": 143,
+      "bytes": 13058006,
+      "sha256": "a5ed96fc9e12866d001a96b1cf3916d0af6c2487d4409818531a1dd51f93b9a6"
+    }
+  ],
+  "pages": 204,
+  "sheets": [
+    {
+      "name": "参数",
+      "state": "visible",
+      "formulas": 0,
+      "errors": [],
+      "fonts": [
+        "宋体"
+      ]
+    },
+    {
+      "name": "基期与人员",
+      "state": "visible",
+      "formulas": 38,
+      "errors": [],
+      "fonts": [
+        "宋体"
+      ]
+    },
+    {
+      "name": "空间构造",
+      "state": "visible",
+      "formulas": 74,
+      "errors": [],
+      "fonts": [
+        "宋体"
+      ]
+    },
+    {
+      "name": "阶段配置",
+      "state": "visible",
+      "formulas": 236,
+      "errors": [],
+      "fonts": [
+        "宋体"
+      ]
+    },
+    {
+      "name": "上界与增量",
+      "state": "visible",
+      "formulas": 48,
+      "errors": [],
+      "fonts": [
+        "宋体"
+      ]
+    },
+    {
+      "name": "会议结论",
+      "state": "visible",
+      "formulas": 0,
+      "errors": [],
+      "fonts": [
+        "宋体"
+      ]
+    },
+    {
+      "name": "证据与实施",
+      "state": "visible",
+      "formulas": 0,
+      "errors": [],
+      "fonts": [
+        "宋体"
+      ]
+    }
+  ]
+}

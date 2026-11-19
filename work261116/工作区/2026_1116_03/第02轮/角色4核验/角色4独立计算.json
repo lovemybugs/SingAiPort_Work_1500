@@ -1,0 +1,2973 @@
+{
+  "old": [
+    {
+      "state": "基线",
+      "station": 0,
+      "retain": 7,
+      "buy": 0,
+      "total": 7,
+      "people": 42,
+      "fixed": 400,
+      "cost": 400
+    },
+    {
+      "state": "基线",
+      "station": 1,
+      "retain": 4,
+      "buy": 1,
+      "total": 5,
+      "people": 30,
+      "fixed": 850,
+      "cost": 935
+    },
+    {
+      "state": "差归大队",
+      "station": 0,
+      "retain": 6,
+      "buy": 0,
+      "total": 6,
+      "people": 36,
+      "fixed": 400,
+      "cost": 400
+    },
+    {
+      "state": "差归大队",
+      "station": 1,
+      "retain": 4,
+      "buy": 1,
+      "total": 5,
+      "people": 30,
+      "fixed": 850,
+      "cost": 935
+    },
+    {
+      "state": "差归石浦",
+      "station": 0,
+      "retain": 7,
+      "buy": 0,
+      "total": 7,
+      "people": 42,
+      "fixed": 400,
+      "cost": 400
+    },
+    {
+      "state": "差归石浦",
+      "station": 1,
+      "retain": 3,
+      "buy": 2,
+      "total": 5,
+      "people": 30,
+      "fixed": 850,
+      "cost": 1020
+    },
+    {
+      "state": "差归产业园",
+      "station": 0,
+      "retain": 7,
+      "buy": 0,
+      "total": 7,
+      "people": 42,
+      "fixed": 400,
+      "cost": 400
+    },
+    {
+      "state": "差归产业园",
+      "station": 1,
+      "retain": 4,
+      "buy": 1,
+      "total": 5,
+      "people": 30,
+      "fixed": 850,
+      "cost": 935
+    }
+  ],
+  "new": [
+    {
+      "scenario": 0,
+      "station": 0,
+      "grade": "二级",
+      "cars": 2,
+      "lower": 15,
+      "people": 15,
+      "fixed": 850,
+      "cost": 1020
+    },
+    {
+      "scenario": 0,
+      "station": 1,
+      "grade": "二级",
+      "cars": 2,
+      "lower": 15,
+      "people": 15,
+      "fixed": 850,
+      "cost": 1020
+    },
+    {
+      "scenario": 0,
+      "station": 2,
+      "grade": "二级",
+      "cars": 2,
+      "lower": 15,
+      "people": 15,
+      "fixed": 850,
+      "cost": 1020
+    },
+    {
+      "scenario": 1,
+      "station": 0,
+      "grade": "一级",
+      "cars": 5,
+      "lower": 30,
+      "people": 30,
+      "fixed": 850,
+      "cost": 1275
+    },
+    {
+      "scenario": 1,
+      "station": 1,
+      "grade": "二级",
+      "cars": 2,
+      "lower": 15,
+      "people": 15,
+      "fixed": 850,
+      "cost": 1020
+    },
+    {
+      "scenario": 1,
+      "station": 2,
+      "grade": "二级",
+      "cars": 2,
+      "lower": 15,
+      "people": 15,
+      "fixed": 850,
+      "cost": 1020
+    },
+    {
+      "scenario": 2,
+      "station": 0,
+      "grade": "一级",
+      "cars": 5,
+      "lower": 30,
+      "people": 30,
+      "fixed": 850,
+      "cost": 1275
+    },
+    {
+      "scenario": 2,
+      "station": 1,
+      "grade": "一级",
+      "cars": 5,
+      "lower": 30,
+      "people": 30,
+      "fixed": 850,
+      "cost": 1275
+    },
+    {
+      "scenario": 2,
+      "station": 2,
+      "grade": "一级",
+      "cars": 5,
+      "lower": 30,
+      "people": 30,
+      "fixed": 850,
+      "cost": 1275
+    }
+  ],
+  "full": [
+    {
+      "scenario": 0,
+      "state": 0,
+      "old_cost": 1335,
+      "old_people": 72,
+      "new_buy": 6,
+      "all_buy": 7,
+      "all_cars": 18,
+      "all_cost": 4395,
+      "all_people": 117,
+      "extra_people": 0
+    },
+    {
+      "scenario": 0,
+      "state": 1,
+      "old_cost": 1335,
+      "old_people": 66,
+      "new_buy": 6,
+      "all_buy": 7,
+      "all_cars": 17,
+      "all_cost": 4395,
+      "all_people": 111,
+      "extra_people": 0
+    },
+    {
+      "scenario": 0,
+      "state": 2,
+      "old_cost": 1420,
+      "old_people": 72,
+      "new_buy": 6,
+      "all_buy": 8,
+      "all_cars": 18,
+      "all_cost": 4480,
+      "all_people": 117,
+      "extra_people": 0
+    },
+    {
+      "scenario": 0,
+      "state": 3,
+      "old_cost": 1335,
+      "old_people": 72,
+      "new_buy": 6,
+      "all_buy": 7,
+      "all_cars": 18,
+      "all_cost": 4395,
+      "all_people": 117,
+      "extra_people": 0
+    },
+    {
+      "scenario": 1,
+      "state": 0,
+      "old_cost": 1335,
+      "old_people": 72,
+      "new_buy": 9,
+      "all_buy": 10,
+      "all_cars": 21,
+      "all_cost": 4650,
+      "all_people": 132,
+      "extra_people": 0
+    },
+    {
+      "scenario": 1,
+      "state": 1,
+      "old_cost": 1335,
+      "old_people": 66,
+      "new_buy": 9,
+      "all_buy": 10,
+      "all_cars": 20,
+      "all_cost": 4650,
+      "all_people": 126,
+      "extra_people": 0
+    },
+    {
+      "scenario": 1,
+      "state": 2,
+      "old_cost": 1420,
+      "old_people": 72,
+      "new_buy": 9,
+      "all_buy": 11,
+      "all_cars": 21,
+      "all_cost": 4735,
+      "all_people": 132,
+      "extra_people": 0
+    },
+    {
+      "scenario": 1,
+      "state": 3,
+      "old_cost": 1335,
+      "old_people": 72,
+      "new_buy": 9,
+      "all_buy": 10,
+      "all_cars": 21,
+      "all_cost": 4650,
+      "all_people": 132,
+      "extra_people": 0
+    },
+    {
+      "scenario": 2,
+      "state": 0,
+      "old_cost": 1335,
+      "old_people": 72,
+      "new_buy": 15,
+      "all_buy": 16,
+      "all_cars": 27,
+      "all_cost": 5160,
+      "all_people": 162,
+      "extra_people": 12
+    },
+    {
+      "scenario": 2,
+      "state": 1,
+      "old_cost": 1335,
+      "old_people": 66,
+      "new_buy": 15,
+      "all_buy": 16,
+      "all_cars": 26,
+      "all_cost": 5160,
+      "all_people": 156,
+      "extra_people": 6
+    },
+    {
+      "scenario": 2,
+      "state": 2,
+      "old_cost": 1420,
+      "old_people": 72,
+      "new_buy": 15,
+      "all_buy": 17,
+      "all_cars": 27,
+      "all_cost": 5245,
+      "all_people": 162,
+      "extra_people": 12
+    },
+    {
+      "scenario": 2,
+      "state": 3,
+      "old_cost": 1335,
+      "old_people": 72,
+      "new_buy": 15,
+      "all_buy": 16,
+      "all_cars": 27,
+      "all_cost": 5160,
+      "all_people": 162,
+      "extra_people": 12
+    }
+  ],
+  "combinations": [
+    {
+      "scenario": 0,
+      "state": 0,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "cost": 1335,
+      "people": 72,
+      "back": 3060,
+      "feasible": 1,
+      "score": 0,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 0,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "cost": 2355,
+      "people": 87,
+      "back": 2040,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 0,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "cost": 2355,
+      "people": 87,
+      "back": 2040,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 0,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "cost": 3375,
+      "people": 102,
+      "back": 1020,
+      "feasible": 1,
+      "score": 4,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 0,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "cost": 2355,
+      "people": 87,
+      "back": 2040,
+      "feasible": 1,
+      "score": 3,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 0,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "cost": 3375,
+      "people": 102,
+      "back": 1020,
+      "feasible": 1,
+      "score": 5,
+      "best": true
+    },
+    {
+      "scenario": 0,
+      "state": 0,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "cost": 3375,
+      "people": 102,
+      "back": 1020,
+      "feasible": 1,
+      "score": 5,
+      "best": true
+    },
+    {
+      "scenario": 0,
+      "state": 0,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "cost": 4395,
+      "people": 117,
+      "back": 0,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 1,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "cost": 1335,
+      "people": 66,
+      "back": 3060,
+      "feasible": 1,
+      "score": 0,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 1,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "cost": 2355,
+      "people": 81,
+      "back": 2040,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 1,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "cost": 2355,
+      "people": 81,
+      "back": 2040,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 1,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "cost": 3375,
+      "people": 96,
+      "back": 1020,
+      "feasible": 1,
+      "score": 4,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 1,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "cost": 2355,
+      "people": 81,
+      "back": 2040,
+      "feasible": 1,
+      "score": 3,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 1,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "cost": 3375,
+      "people": 96,
+      "back": 1020,
+      "feasible": 1,
+      "score": 5,
+      "best": true
+    },
+    {
+      "scenario": 0,
+      "state": 1,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "cost": 3375,
+      "people": 96,
+      "back": 1020,
+      "feasible": 1,
+      "score": 5,
+      "best": true
+    },
+    {
+      "scenario": 0,
+      "state": 1,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "cost": 4395,
+      "people": 111,
+      "back": 0,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 2,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "cost": 1420,
+      "people": 72,
+      "back": 3060,
+      "feasible": 1,
+      "score": 0,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 2,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "cost": 2440,
+      "people": 87,
+      "back": 2040,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 2,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "cost": 2440,
+      "people": 87,
+      "back": 2040,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 2,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "cost": 3460,
+      "people": 102,
+      "back": 1020,
+      "feasible": 1,
+      "score": 4,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 2,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "cost": 2440,
+      "people": 87,
+      "back": 2040,
+      "feasible": 1,
+      "score": 3,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 2,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "cost": 3460,
+      "people": 102,
+      "back": 1020,
+      "feasible": 1,
+      "score": 5,
+      "best": true
+    },
+    {
+      "scenario": 0,
+      "state": 2,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "cost": 3460,
+      "people": 102,
+      "back": 1020,
+      "feasible": 1,
+      "score": 5,
+      "best": true
+    },
+    {
+      "scenario": 0,
+      "state": 2,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "cost": 4480,
+      "people": 117,
+      "back": 0,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 3,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "cost": 1335,
+      "people": 72,
+      "back": 3060,
+      "feasible": 1,
+      "score": 0,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 3,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "cost": 2355,
+      "people": 87,
+      "back": 2040,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 3,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "cost": 2355,
+      "people": 87,
+      "back": 2040,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 3,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "cost": 3375,
+      "people": 102,
+      "back": 1020,
+      "feasible": 1,
+      "score": 4,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 3,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "cost": 2355,
+      "people": 87,
+      "back": 2040,
+      "feasible": 1,
+      "score": 3,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "state": 3,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "cost": 3375,
+      "people": 102,
+      "back": 1020,
+      "feasible": 1,
+      "score": 5,
+      "best": true
+    },
+    {
+      "scenario": 0,
+      "state": 3,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "cost": 3375,
+      "people": 102,
+      "back": 1020,
+      "feasible": 1,
+      "score": 5,
+      "best": true
+    },
+    {
+      "scenario": 0,
+      "state": 3,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "cost": 4395,
+      "people": 117,
+      "back": 0,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 0,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "cost": 1335,
+      "people": 72,
+      "back": 3315,
+      "feasible": 1,
+      "score": 0,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 0,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "cost": 2355,
+      "people": 87,
+      "back": 2295,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 0,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "cost": 2355,
+      "people": 87,
+      "back": 2295,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 0,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "cost": 3375,
+      "people": 102,
+      "back": 1275,
+      "feasible": 1,
+      "score": 4,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 0,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "cost": 2610,
+      "people": 102,
+      "back": 2040,
+      "feasible": 1,
+      "score": 3,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 0,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "cost": 3630,
+      "people": 117,
+      "back": 1020,
+      "feasible": 1,
+      "score": 5,
+      "best": true
+    },
+    {
+      "scenario": 1,
+      "state": 0,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "cost": 3630,
+      "people": 117,
+      "back": 1020,
+      "feasible": 1,
+      "score": 5,
+      "best": true
+    },
+    {
+      "scenario": 1,
+      "state": 0,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "cost": 4650,
+      "people": 132,
+      "back": 0,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 1,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "cost": 1335,
+      "people": 66,
+      "back": 3315,
+      "feasible": 1,
+      "score": 0,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 1,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "cost": 2355,
+      "people": 81,
+      "back": 2295,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 1,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "cost": 2355,
+      "people": 81,
+      "back": 2295,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 1,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "cost": 3375,
+      "people": 96,
+      "back": 1275,
+      "feasible": 1,
+      "score": 4,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 1,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "cost": 2610,
+      "people": 96,
+      "back": 2040,
+      "feasible": 1,
+      "score": 3,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 1,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "cost": 3630,
+      "people": 111,
+      "back": 1020,
+      "feasible": 1,
+      "score": 5,
+      "best": true
+    },
+    {
+      "scenario": 1,
+      "state": 1,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "cost": 3630,
+      "people": 111,
+      "back": 1020,
+      "feasible": 1,
+      "score": 5,
+      "best": true
+    },
+    {
+      "scenario": 1,
+      "state": 1,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "cost": 4650,
+      "people": 126,
+      "back": 0,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 2,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "cost": 1420,
+      "people": 72,
+      "back": 3315,
+      "feasible": 1,
+      "score": 0,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 2,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "cost": 2440,
+      "people": 87,
+      "back": 2295,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 2,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "cost": 2440,
+      "people": 87,
+      "back": 2295,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 2,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "cost": 3460,
+      "people": 102,
+      "back": 1275,
+      "feasible": 1,
+      "score": 4,
+      "best": true
+    },
+    {
+      "scenario": 1,
+      "state": 2,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "cost": 2695,
+      "people": 102,
+      "back": 2040,
+      "feasible": 1,
+      "score": 3,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 2,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "cost": 3715,
+      "people": 117,
+      "back": 1020,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 2,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "cost": 3715,
+      "people": 117,
+      "back": 1020,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 2,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "cost": 4735,
+      "people": 132,
+      "back": 0,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 3,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "cost": 1335,
+      "people": 72,
+      "back": 3315,
+      "feasible": 1,
+      "score": 0,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 3,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "cost": 2355,
+      "people": 87,
+      "back": 2295,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 3,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "cost": 2355,
+      "people": 87,
+      "back": 2295,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 3,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "cost": 3375,
+      "people": 102,
+      "back": 1275,
+      "feasible": 1,
+      "score": 4,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 3,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "cost": 2610,
+      "people": 102,
+      "back": 2040,
+      "feasible": 1,
+      "score": 3,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "state": 3,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "cost": 3630,
+      "people": 117,
+      "back": 1020,
+      "feasible": 1,
+      "score": 5,
+      "best": true
+    },
+    {
+      "scenario": 1,
+      "state": 3,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "cost": 3630,
+      "people": 117,
+      "back": 1020,
+      "feasible": 1,
+      "score": 5,
+      "best": true
+    },
+    {
+      "scenario": 1,
+      "state": 3,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "cost": 4650,
+      "people": 132,
+      "back": 0,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 0,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "cost": 1335,
+      "people": 72,
+      "back": 3825,
+      "feasible": 1,
+      "score": 0,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 0,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "cost": 2610,
+      "people": 102,
+      "back": 2550,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 0,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "cost": 2610,
+      "people": 102,
+      "back": 2550,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 0,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "cost": 3885,
+      "people": 132,
+      "back": 1275,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 0,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "cost": 2610,
+      "people": 102,
+      "back": 2550,
+      "feasible": 1,
+      "score": 3,
+      "best": true
+    },
+    {
+      "scenario": 2,
+      "state": 0,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "cost": 3885,
+      "people": 132,
+      "back": 1275,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 0,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "cost": 3885,
+      "people": 132,
+      "back": 1275,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 0,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "cost": 5160,
+      "people": 162,
+      "back": 0,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 1,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "cost": 1335,
+      "people": 66,
+      "back": 3825,
+      "feasible": 1,
+      "score": 0,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 1,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "cost": 2610,
+      "people": 96,
+      "back": 2550,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 1,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "cost": 2610,
+      "people": 96,
+      "back": 2550,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 1,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "cost": 3885,
+      "people": 126,
+      "back": 1275,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 1,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "cost": 2610,
+      "people": 96,
+      "back": 2550,
+      "feasible": 1,
+      "score": 3,
+      "best": true
+    },
+    {
+      "scenario": 2,
+      "state": 1,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "cost": 3885,
+      "people": 126,
+      "back": 1275,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 1,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "cost": 3885,
+      "people": 126,
+      "back": 1275,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 1,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "cost": 5160,
+      "people": 156,
+      "back": 0,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 2,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "cost": 1420,
+      "people": 72,
+      "back": 3825,
+      "feasible": 1,
+      "score": 0,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 2,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "cost": 2695,
+      "people": 102,
+      "back": 2550,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 2,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "cost": 2695,
+      "people": 102,
+      "back": 2550,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 2,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "cost": 3970,
+      "people": 132,
+      "back": 1275,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 2,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "cost": 2695,
+      "people": 102,
+      "back": 2550,
+      "feasible": 1,
+      "score": 3,
+      "best": true
+    },
+    {
+      "scenario": 2,
+      "state": 2,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "cost": 3970,
+      "people": 132,
+      "back": 1275,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 2,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "cost": 3970,
+      "people": 132,
+      "back": 1275,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 2,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "cost": 5245,
+      "people": 162,
+      "back": 0,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 3,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "cost": 1335,
+      "people": 72,
+      "back": 3825,
+      "feasible": 1,
+      "score": 0,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 3,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "cost": 2610,
+      "people": 102,
+      "back": 2550,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 3,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "cost": 2610,
+      "people": 102,
+      "back": 2550,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 3,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "cost": 3885,
+      "people": 132,
+      "back": 1275,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 3,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "cost": 2610,
+      "people": 102,
+      "back": 2550,
+      "feasible": 1,
+      "score": 3,
+      "best": true
+    },
+    {
+      "scenario": 2,
+      "state": 3,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "cost": 3885,
+      "people": 132,
+      "back": 1275,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 3,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "cost": 3885,
+      "people": 132,
+      "back": 1275,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "state": 3,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "cost": 5160,
+      "people": 162,
+      "back": 0,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    }
+  ],
+  "robust": [
+    {
+      "scenario": 0,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "cost": 1420,
+      "people": 72,
+      "back": 3060,
+      "full_cost": 4480,
+      "full_people": 117,
+      "feasible": 1,
+      "score": 0,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "cost": 2440,
+      "people": 87,
+      "back": 2040,
+      "full_cost": 4480,
+      "full_people": 117,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "cost": 2440,
+      "people": 87,
+      "back": 2040,
+      "full_cost": 4480,
+      "full_people": 117,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "cost": 3460,
+      "people": 102,
+      "back": 1020,
+      "full_cost": 4480,
+      "full_people": 117,
+      "feasible": 1,
+      "score": 4,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "cost": 2440,
+      "people": 87,
+      "back": 2040,
+      "full_cost": 4480,
+      "full_people": 117,
+      "feasible": 1,
+      "score": 3,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "cost": 3460,
+      "people": 102,
+      "back": 1020,
+      "full_cost": 4480,
+      "full_people": 117,
+      "feasible": 1,
+      "score": 5,
+      "best": true
+    },
+    {
+      "scenario": 0,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "cost": 3460,
+      "people": 102,
+      "back": 1020,
+      "full_cost": 4480,
+      "full_people": 117,
+      "feasible": 1,
+      "score": 5,
+      "best": true
+    },
+    {
+      "scenario": 0,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "cost": 4480,
+      "people": 117,
+      "back": 0,
+      "full_cost": 4480,
+      "full_people": 117,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "cost": 1420,
+      "people": 72,
+      "back": 3315,
+      "full_cost": 4735,
+      "full_people": 132,
+      "feasible": 1,
+      "score": 0,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "cost": 2440,
+      "people": 87,
+      "back": 2295,
+      "full_cost": 4735,
+      "full_people": 132,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "cost": 2440,
+      "people": 87,
+      "back": 2295,
+      "full_cost": 4735,
+      "full_people": 132,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "cost": 3460,
+      "people": 102,
+      "back": 1275,
+      "full_cost": 4735,
+      "full_people": 132,
+      "feasible": 1,
+      "score": 4,
+      "best": true
+    },
+    {
+      "scenario": 1,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "cost": 2695,
+      "people": 102,
+      "back": 2040,
+      "full_cost": 4735,
+      "full_people": 132,
+      "feasible": 1,
+      "score": 3,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "cost": 3715,
+      "people": 117,
+      "back": 1020,
+      "full_cost": 4735,
+      "full_people": 132,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "cost": 3715,
+      "people": 117,
+      "back": 1020,
+      "full_cost": 4735,
+      "full_people": 132,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "cost": 4735,
+      "people": 132,
+      "back": 0,
+      "full_cost": 4735,
+      "full_people": 132,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "cost": 1420,
+      "people": 72,
+      "back": 3825,
+      "full_cost": 5245,
+      "full_people": 162,
+      "feasible": 1,
+      "score": 0,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "cost": 2695,
+      "people": 102,
+      "back": 2550,
+      "full_cost": 5245,
+      "full_people": 162,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "cost": 2695,
+      "people": 102,
+      "back": 2550,
+      "full_cost": 5245,
+      "full_people": 162,
+      "feasible": 1,
+      "score": 2,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "cost": 3970,
+      "people": 132,
+      "back": 1275,
+      "full_cost": 5245,
+      "full_people": 162,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "cost": 2695,
+      "people": 102,
+      "back": 2550,
+      "full_cost": 5245,
+      "full_people": 162,
+      "feasible": 1,
+      "score": 3,
+      "best": true
+    },
+    {
+      "scenario": 2,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "cost": 3970,
+      "people": 132,
+      "back": 1275,
+      "full_cost": 5245,
+      "full_people": 162,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "cost": 3970,
+      "people": 132,
+      "back": 1275,
+      "full_cost": 5245,
+      "full_people": 162,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "cost": 5245,
+      "people": 162,
+      "back": 0,
+      "full_cost": 5245,
+      "full_people": 162,
+      "feasible": 0,
+      "score": -1,
+      "best": false
+    }
+  ],
+  "rearrange": [
+    {
+      "scenario": 0,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "L": 1420,
+      "U": 2270,
+      "people": 72,
+      "back": 3060,
+      "feasible": 0,
+      "priority": -1,
+      "delta": 0,
+      "abs": 1000000000000,
+      "first_allowance": 0,
+      "second_allowance": 0,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "L": 2440,
+      "U": 3290,
+      "people": 87,
+      "back": 2040,
+      "feasible": 0,
+      "priority": -1,
+      "delta": 0,
+      "abs": 1000000000000,
+      "first_allowance": 0,
+      "second_allowance": 0,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "L": 2440,
+      "U": 3290,
+      "people": 87,
+      "back": 2040,
+      "feasible": 0,
+      "priority": -1,
+      "delta": 0,
+      "abs": 1000000000000,
+      "first_allowance": 0,
+      "second_allowance": 0,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "L": 3460,
+      "U": 4310,
+      "people": 102,
+      "back": 1020,
+      "feasible": 1,
+      "priority": 0,
+      "delta": 0,
+      "abs": 0,
+      "first_allowance": 3650,
+      "second_allowance": 1680,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "L": 2440,
+      "U": 3290,
+      "people": 87,
+      "back": 2040,
+      "feasible": 0,
+      "priority": -1,
+      "delta": 0,
+      "abs": 1000000000000,
+      "first_allowance": 0,
+      "second_allowance": 0,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 0,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "L": 3460,
+      "U": 4310,
+      "people": 102,
+      "back": 1020,
+      "feasible": 1,
+      "priority": 1,
+      "delta": 0,
+      "abs": 0,
+      "first_allowance": 3650,
+      "second_allowance": 1680,
+      "eligible_abs": 0,
+      "best": true
+    },
+    {
+      "scenario": 0,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "L": 3460,
+      "U": 4310,
+      "people": 102,
+      "back": 1020,
+      "feasible": 1,
+      "priority": 1,
+      "delta": 0,
+      "abs": 0,
+      "first_allowance": 3650,
+      "second_allowance": 1680,
+      "eligible_abs": 0,
+      "best": true
+    },
+    {
+      "scenario": 0,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "L": 4480,
+      "U": 5330,
+      "people": 117,
+      "back": 0,
+      "feasible": 0,
+      "priority": -1,
+      "delta": 0,
+      "abs": 1000000000000,
+      "first_allowance": 0,
+      "second_allowance": 0,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "L": 1420,
+      "U": 2015,
+      "people": 72,
+      "back": 3315,
+      "feasible": 0,
+      "priority": -1,
+      "delta": 0,
+      "abs": 1000000000000,
+      "first_allowance": 0,
+      "second_allowance": 0,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "L": 2440,
+      "U": 3035,
+      "people": 87,
+      "back": 2295,
+      "feasible": 0,
+      "priority": -1,
+      "delta": 0,
+      "abs": 1000000000000,
+      "first_allowance": 0,
+      "second_allowance": 0,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "L": 2440,
+      "U": 3035,
+      "people": 87,
+      "back": 2295,
+      "feasible": 0,
+      "priority": -1,
+      "delta": 0,
+      "abs": 1000000000000,
+      "first_allowance": 0,
+      "second_allowance": 0,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "L": 3460,
+      "U": 4055,
+      "people": 102,
+      "back": 1275,
+      "feasible": 1,
+      "priority": 0,
+      "delta": 0,
+      "abs": 0,
+      "first_allowance": 3650,
+      "second_allowance": 1680,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "L": 2695,
+      "U": 3290,
+      "people": 102,
+      "back": 2040,
+      "feasible": 0,
+      "priority": -1,
+      "delta": 0,
+      "abs": 1000000000000,
+      "first_allowance": 0,
+      "second_allowance": 0,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 1,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "L": 3715,
+      "U": 4310,
+      "people": 117,
+      "back": 1020,
+      "feasible": 1,
+      "priority": 1,
+      "delta": 65,
+      "abs": 65,
+      "first_allowance": 3715,
+      "second_allowance": 1615,
+      "eligible_abs": 65,
+      "best": true
+    },
+    {
+      "scenario": 1,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "L": 3715,
+      "U": 4310,
+      "people": 117,
+      "back": 1020,
+      "feasible": 1,
+      "priority": 1,
+      "delta": 65,
+      "abs": 65,
+      "first_allowance": 3715,
+      "second_allowance": 1615,
+      "eligible_abs": 65,
+      "best": true
+    },
+    {
+      "scenario": 1,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "L": 4735,
+      "U": 5330,
+      "people": 132,
+      "back": 0,
+      "feasible": 0,
+      "priority": -1,
+      "delta": 0,
+      "abs": 1000000000000,
+      "first_allowance": 0,
+      "second_allowance": 0,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "mask": 0,
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "count": 0,
+      "L": 1420,
+      "U": 1505,
+      "people": 72,
+      "back": 3825,
+      "feasible": 0,
+      "priority": -1,
+      "delta": 0,
+      "abs": 1000000000000,
+      "first_allowance": 0,
+      "second_allowance": 0,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "mask": 1,
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "count": 1,
+      "L": 2695,
+      "U": 2780,
+      "people": 102,
+      "back": 2550,
+      "feasible": 1,
+      "priority": 0,
+      "delta": -870,
+      "abs": 870,
+      "first_allowance": 2780,
+      "second_allowance": 2550,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "mask": 2,
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "count": 1,
+      "L": 2695,
+      "U": 2780,
+      "people": 102,
+      "back": 2550,
+      "feasible": 1,
+      "priority": 0,
+      "delta": -870,
+      "abs": 870,
+      "first_allowance": 2780,
+      "second_allowance": 2550,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "mask": 3,
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "count": 2,
+      "L": 3970,
+      "U": 4055,
+      "people": 132,
+      "back": 1275,
+      "feasible": 0,
+      "priority": -1,
+      "delta": 0,
+      "abs": 1000000000000,
+      "first_allowance": 0,
+      "second_allowance": 0,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "mask": 4,
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "count": 1,
+      "L": 2695,
+      "U": 2780,
+      "people": 102,
+      "back": 2550,
+      "feasible": 1,
+      "priority": 1,
+      "delta": -870,
+      "abs": 870,
+      "first_allowance": 2780,
+      "second_allowance": 2550,
+      "eligible_abs": 870,
+      "best": true
+    },
+    {
+      "scenario": 2,
+      "mask": 5,
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "count": 2,
+      "L": 3970,
+      "U": 4055,
+      "people": 132,
+      "back": 1275,
+      "feasible": 0,
+      "priority": -1,
+      "delta": 0,
+      "abs": 1000000000000,
+      "first_allowance": 0,
+      "second_allowance": 0,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "mask": 6,
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "count": 2,
+      "L": 3970,
+      "U": 4055,
+      "people": 132,
+      "back": 1275,
+      "feasible": 0,
+      "priority": -1,
+      "delta": 0,
+      "abs": 1000000000000,
+      "first_allowance": 0,
+      "second_allowance": 0,
+      "eligible_abs": 1000000000000,
+      "best": false
+    },
+    {
+      "scenario": 2,
+      "mask": 7,
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "count": 3,
+      "L": 5245,
+      "U": 5330,
+      "people": 162,
+      "back": 0,
+      "feasible": 0,
+      "priority": -1,
+      "delta": 0,
+      "abs": 1000000000000,
+      "first_allowance": 0,
+      "second_allowance": 0,
+      "eligible_abs": 1000000000000,
+      "best": false
+    }
+  ],
+  "summary": [
+    {
+      "scenario": 0,
+      "count": 2,
+      "first_masks": [
+        5,
+        6
+      ],
+      "second_masks": [
+        5,
+        6
+      ],
+      "delta": 0,
+      "first_allowance": 3650,
+      "second_allowance": 1680,
+      "full_cost": 4480,
+      "full_people": 117,
+      "extra_people": 0
+    },
+    {
+      "scenario": 1,
+      "count": 2,
+      "first_masks": [
+        3
+      ],
+      "second_masks": [
+        5,
+        6
+      ],
+      "delta": 65,
+      "first_allowance": 3715,
+      "second_allowance": 1615,
+      "full_cost": 4735,
+      "full_people": 132,
+      "extra_people": 0
+    },
+    {
+      "scenario": 2,
+      "count": 1,
+      "first_masks": [
+        4
+      ],
+      "second_masks": [
+        4
+      ],
+      "delta": -870,
+      "first_allowance": 2780,
+      "second_allowance": 2550,
+      "full_cost": 5245,
+      "full_people": 162,
+      "extra_people": 12
+    }
+  ]
+}

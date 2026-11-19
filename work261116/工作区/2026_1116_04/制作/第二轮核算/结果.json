@@ -1,0 +1,1139 @@
+{
+  "spaces": [
+    {
+      "units": 1,
+      "area_budget": [
+        132,
+        44,
+        36
+      ],
+      "max": 20,
+      "witnesses": [
+        {
+          "rooms": [
+            2,
+            6,
+            6,
+            6
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 124,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            3,
+            5,
+            6,
+            6
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            3,
+            6,
+            5,
+            6
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            3,
+            6,
+            6,
+            5
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            4,
+            4,
+            6,
+            6
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            4,
+            5,
+            5,
+            6
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            4,
+            5,
+            6,
+            5
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            4,
+            6,
+            4,
+            6
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            4,
+            6,
+            5,
+            5
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            4,
+            6,
+            6,
+            4
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            5,
+            3,
+            6,
+            6
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            5,
+            4,
+            5,
+            6
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            5,
+            4,
+            6,
+            5
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            5,
+            5,
+            4,
+            6
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            5,
+            5,
+            6,
+            4
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            5,
+            6,
+            3,
+            6
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            5,
+            6,
+            4,
+            5
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            5,
+            6,
+            5,
+            4
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            5,
+            6,
+            6,
+            3
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            6,
+            2,
+            6,
+            6
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 124,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            6,
+            3,
+            5,
+            6
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            6,
+            3,
+            6,
+            5
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            6,
+            4,
+            4,
+            6
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            6,
+            4,
+            5,
+            5
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            6,
+            4,
+            6,
+            4
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            6,
+            5,
+            3,
+            6
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            6,
+            5,
+            4,
+            5
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            6,
+            5,
+            5,
+            4
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            6,
+            5,
+            6,
+            3
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            6,
+            6,
+            2,
+            6
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 124,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            6,
+            6,
+            3,
+            5
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            6,
+            6,
+            4,
+            4
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            6,
+            6,
+            5,
+            3
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 120,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        },
+        {
+          "rooms": [
+            6,
+            6,
+            6,
+            2
+          ],
+          "units": [
+            20
+          ],
+          "beds": 20,
+          "room_area": 124,
+          "living": 40,
+          "seats": [
+            8
+          ],
+          "dining": 32
+        }
+      ]
+    },
+    {
+      "units": 2,
+      "area_budget": [
+        132,
+        44,
+        36
+      ],
+      "max": 22,
+      "witnesses": [
+        {
+          "rooms": [
+            4,
+            6,
+            6,
+            6
+          ],
+          "units": [
+            10,
+            12
+          ],
+          "beds": 22,
+          "room_area": 132,
+          "living": 44,
+          "seats": [
+            4,
+            5
+          ],
+          "dining": 36
+        },
+        {
+          "rooms": [
+            5,
+            5,
+            6,
+            6
+          ],
+          "units": [
+            10,
+            12
+          ],
+          "beds": 22,
+          "room_area": 132,
+          "living": 44,
+          "seats": [
+            4,
+            5
+          ],
+          "dining": 36
+        },
+        {
+          "rooms": [
+            6,
+            4,
+            6,
+            6
+          ],
+          "units": [
+            10,
+            12
+          ],
+          "beds": 22,
+          "room_area": 132,
+          "living": 44,
+          "seats": [
+            4,
+            5
+          ],
+          "dining": 36
+        },
+        {
+          "rooms": [
+            6,
+            6,
+            4,
+            6
+          ],
+          "units": [
+            12,
+            10
+          ],
+          "beds": 22,
+          "room_area": 132,
+          "living": 44,
+          "seats": [
+            5,
+            4
+          ],
+          "dining": 36
+        },
+        {
+          "rooms": [
+            6,
+            6,
+            5,
+            5
+          ],
+          "units": [
+            12,
+            10
+          ],
+          "beds": 22,
+          "room_area": 132,
+          "living": 44,
+          "seats": [
+            5,
+            4
+          ],
+          "dining": 36
+        },
+        {
+          "rooms": [
+            6,
+            6,
+            6,
+            4
+          ],
+          "units": [
+            12,
+            10
+          ],
+          "beds": 22,
+          "room_area": 132,
+          "living": 44,
+          "seats": [
+            5,
+            4
+          ],
+          "dining": 36
+        }
+      ]
+    },
+    {
+      "units": 2,
+      "area_budget": [
+        138,
+        46,
+        40
+      ],
+      "max": 23,
+      "witnesses": [
+        {
+          "rooms": [
+            5,
+            6,
+            6,
+            6
+          ],
+          "units": [
+            11,
+            12
+          ],
+          "beds": 23,
+          "room_area": 138,
+          "living": 46,
+          "seats": [
+            5,
+            5
+          ],
+          "dining": 40
+        },
+        {
+          "rooms": [
+            6,
+            5,
+            6,
+            6
+          ],
+          "units": [
+            11,
+            12
+          ],
+          "beds": 23,
+          "room_area": 138,
+          "living": 46,
+          "seats": [
+            5,
+            5
+          ],
+          "dining": 40
+        },
+        {
+          "rooms": [
+            6,
+            6,
+            5,
+            6
+          ],
+          "units": [
+            12,
+            11
+          ],
+          "beds": 23,
+          "room_area": 138,
+          "living": 46,
+          "seats": [
+            5,
+            5
+          ],
+          "dining": 40
+        },
+        {
+          "rooms": [
+            6,
+            6,
+            6,
+            5
+          ],
+          "units": [
+            12,
+            11
+          ],
+          "beds": 23,
+          "room_area": 138,
+          "living": 46,
+          "seats": [
+            5,
+            5
+          ],
+          "dining": 40
+        }
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "budget": 49,
+      "modulecap": 20,
+      "best": [
+        20,
+        38
+      ],
+      "witnesses": [
+        {
+          "objective": [
+            20,
+            38
+          ],
+          "site": 5,
+          "addstaff": [
+            13,
+            10,
+            14,
+            9,
+            3,
+            0
+          ],
+          "cap": [
+            0,
+            4,
+            3,
+            3,
+            21,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "budget": 49,
+      "modulecap": 22,
+      "best": [
+        21,
+        38
+      ],
+      "witnesses": [
+        {
+          "objective": [
+            21,
+            38
+          ],
+          "site": 5,
+          "addstaff": [
+            13,
+            10,
+            14,
+            9,
+            3,
+            0
+          ],
+          "cap": [
+            0,
+            4,
+            3,
+            3,
+            21,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "budget": 50,
+      "modulecap": 22,
+      "best": [
+        22,
+        42
+      ],
+      "witnesses": [
+        {
+          "objective": [
+            22,
+            42
+          ],
+          "site": 5,
+          "addstaff": [
+            13,
+            10,
+            14,
+            9,
+            4,
+            0
+          ],
+          "cap": [
+            0,
+            4,
+            3,
+            3,
+            26,
+            7
+          ]
+        },
+        {
+          "objective": [
+            22,
+            42
+          ],
+          "site": 4,
+          "addstaff": [
+            13,
+            10,
+            14,
+            13,
+            0,
+            0
+          ],
+          "cap": [
+            0,
+            4,
+            3,
+            23,
+            6,
+            7
+          ]
+        },
+        {
+          "objective": [
+            22,
+            42
+          ],
+          "site": 3,
+          "addstaff": [
+            13,
+            10,
+            18,
+            9,
+            0,
+            0
+          ],
+          "cap": [
+            0,
+            4,
+            23,
+            3,
+            6,
+            7
+          ]
+        },
+        {
+          "objective": [
+            22,
+            42
+          ],
+          "site": 2,
+          "addstaff": [
+            13,
+            14,
+            14,
+            9,
+            0,
+            0
+          ],
+          "cap": [
+            0,
+            24,
+            3,
+            3,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "budget": 50,
+      "modulecap": 23,
+      "best": [
+        23,
+        43
+      ],
+      "witnesses": [
+        {
+          "objective": [
+            23,
+            43
+          ],
+          "site": 5,
+          "addstaff": [
+            13,
+            10,
+            14,
+            9,
+            4,
+            0
+          ],
+          "cap": [
+            0,
+            4,
+            3,
+            3,
+            26,
+            7
+          ]
+        },
+        {
+          "objective": [
+            23,
+            43
+          ],
+          "site": 4,
+          "addstaff": [
+            13,
+            10,
+            14,
+            13,
+            0,
+            0
+          ],
+          "cap": [
+            0,
+            4,
+            3,
+            23,
+            6,
+            7
+          ]
+        },
+        {
+          "objective": [
+            23,
+            43
+          ],
+          "site": 3,
+          "addstaff": [
+            13,
+            10,
+            18,
+            9,
+            0,
+            0
+          ],
+          "cap": [
+            0,
+            4,
+            23,
+            3,
+            6,
+            7
+          ]
+        },
+        {
+          "objective": [
+            23,
+            43
+          ],
+          "site": 2,
+          "addstaff": [
+            13,
+            14,
+            14,
+            9,
+            0,
+            0
+          ],
+          "cap": [
+            0,
+            24,
+            3,
+            3,
+            6,
+            7
+          ]
+        }
+      ]
+    }
+  ]
+}

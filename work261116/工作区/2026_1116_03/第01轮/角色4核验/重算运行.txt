@@ -1,0 +1,13 @@
+convert /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参输入/上限4000及100.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参重算/上限4000及100.xlsx using filter : Calc MS Excel 2007 XML
+Overwriting: /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参重算/上限4000及100.xlsx
+convert /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参输入/提高3315及60.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参重算/提高3315及60.xlsx using filter : Calc MS Excel 2007 XML
+Overwriting: /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参重算/提高3315及60.xlsx
+convert /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参输入/B大目湾改二级.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参重算/B大目湾改二级.xlsx using filter : Calc MS Excel 2007 XML
+Overwriting: /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参重算/B大目湾改二级.xlsx
+convert /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参输入/资金2200.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参重算/资金2200.xlsx using filter : Calc MS Excel 2007 XML
+Overwriting: /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参重算/资金2200.xlsx
+convert /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参输入/人数44.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参重算/人数44.xlsx using filter : Calc MS Excel 2007 XML
+Overwriting: /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参重算/人数44.xlsx
+convert /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参输入/默认.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参重算/默认.xlsx using filter : Calc MS Excel 2007 XML
+Overwriting: /root/Work/work261116/工作区/2026_1116_03/第01轮/角色4核验/改参重算/默认.xlsx
+Warning: failed to launch javaldx - java may not function correctly

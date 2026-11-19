@@ -1,0 +1,71 @@
+{
+  "question_id": "2026_1116_03",
+  "round": 2,
+  "reviewer": "Franklin /root/reviewer",
+  "frozen_at_utc": "2026-11-16T14:18:45.805216+00:00",
+  "status": "独立终核通过，允许主直接启动全新gpt-6-luna/high学生；尚未测试达标",
+  "criteria_count": 30,
+  "total_points": 100,
+  "public_pdf_pages": 252,
+  "files": [
+    {
+      "relative_path": "题目.md",
+      "sha256": "d180a824655ccaad0189cb3cc9f9c2a1574a63b190ca3c726bc6a886556c1144",
+      "bytes": 59966
+    },
+    {
+      "relative_path": "输入/题干.md",
+      "sha256": "3c50db7e236e941b2600b5a80194ccef1ab6c4deff23dc6a9a23ed518b26ad30",
+      "bytes": 8384
+    },
+    {
+      "relative_path": "输入/附件/城市消防站建设标准_建标152-2017.pdf",
+      "sha256": "ac7760d42e0c2a3d93ed4e841135f2e8cf12395ebb4cc128cbf95c749bbebea1",
+      "bytes": 4412714,
+      "pages": 77
+    },
+    {
+      "relative_path": "输入/附件/城市消防规划规范_GB51080-2015_公开转载.pdf",
+      "sha256": "760131680f17524d4db1b0f5a12eff19a57c2c96619fea804f913530a03ad12d",
+      "bytes": 1703212,
+      "pages": 37
+    },
+    {
+      "relative_path": "输入/附件/象山县消防专项规划_2021报批说明书.pdf",
+      "sha256": "ed964888d4d5d2cf7a71859833b6598149e26efdfafce4c852d4d0a0ae44856a",
+      "bytes": 5870800,
+      "pages": 138
+    },
+    {
+      "relative_path": "标准答案附件/象山县消防建设采购批次会审工作簿.xlsx",
+      "sha256": "65f111e8dcc97f9312abbddd8cc6b14af960472334ae7d9c5fd010b895aafabc",
+      "bytes": 53945
+    }
+  ],
+  "formula_count": 1574,
+  "sheets": 13,
+  "final_formula_changes_from_independent_test_snapshot": [
+    [
+      "两步结论",
+      "B4",
+      "=IF(MAX(稳健组合!M4:M11)<0,\"首批必办升级不可行\",INT(MAX(稳健组合!M4:M11)/2))"
+    ],
+    [
+      "两步结论",
+      "B5",
+      "=IF(MAX(稳健组合!M12:M19)<0,\"首批必办升级不可行\",INT(MAX(稳健组合!M12:M19)/2))"
+    ],
+    [
+      "两步结论",
+      "B6",
+      "=IF(MAX(稳健组合!M20:M27)<0,\"首批必办升级不可行\",INT(MAX(稳健组合!M20:M27)/2))"
+    ]
+  ],
+  "boundary_1000_actual_cached_file_checked": true,
+  "independent_parameter_tests": "角色2核验/独立联动副本/结果.json",
+  "scope_limitations": [
+    "环境service_tier=fast且工具没有速度参数，未声称标准速度已满足",
+    "系统缺实际宋体，预览为思源宋体替代，不冒称实际宋体渲染",
+    "第二轮实质修题；第一轮70分有效结果继续保留，不能用本轮替换历史"
+  ]
+}

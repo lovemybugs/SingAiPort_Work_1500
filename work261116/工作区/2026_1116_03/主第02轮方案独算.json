@@ -1,0 +1,976 @@
+{
+  "A": {
+    "states": [
+      {
+        "retained_old": [
+          7,
+          4
+        ],
+        "old_purchases": [
+          0,
+          1
+        ],
+        "oldcost": 1335,
+        "oldpeople": 72,
+        "totalcost": 4395,
+        "totalpeople": 117,
+        "combinations": [
+          {
+            "selection": [
+              0,
+              0,
+              0
+            ],
+            "phase1_cost": 1335,
+            "phase1_people": 72,
+            "feasible": true,
+            "phase2_cost": 3060
+          },
+          {
+            "selection": [
+              0,
+              0,
+              1
+            ],
+            "phase1_cost": 2355,
+            "phase1_people": 87,
+            "feasible": true,
+            "phase2_cost": 2040
+          },
+          {
+            "selection": [
+              0,
+              1,
+              0
+            ],
+            "phase1_cost": 2355,
+            "phase1_people": 87,
+            "feasible": true,
+            "phase2_cost": 2040
+          },
+          {
+            "selection": [
+              0,
+              1,
+              1
+            ],
+            "phase1_cost": 3375,
+            "phase1_people": 102,
+            "feasible": true,
+            "phase2_cost": 1020
+          },
+          {
+            "selection": [
+              1,
+              0,
+              0
+            ],
+            "phase1_cost": 2355,
+            "phase1_people": 87,
+            "feasible": true,
+            "phase2_cost": 2040
+          },
+          {
+            "selection": [
+              1,
+              0,
+              1
+            ],
+            "phase1_cost": 3375,
+            "phase1_people": 102,
+            "feasible": true,
+            "phase2_cost": 1020
+          },
+          {
+            "selection": [
+              1,
+              1,
+              0
+            ],
+            "phase1_cost": 3375,
+            "phase1_people": 102,
+            "feasible": true,
+            "phase2_cost": 1020
+          },
+          {
+            "selection": [
+              1,
+              1,
+              1
+            ],
+            "phase1_cost": 4395,
+            "phase1_people": 117,
+            "feasible": false,
+            "phase2_cost": 0
+          }
+        ]
+      },
+      {
+        "retained_old": [
+          6,
+          4
+        ],
+        "old_purchases": [
+          0,
+          1
+        ],
+        "oldcost": 1335,
+        "oldpeople": 66,
+        "totalcost": 4395,
+        "totalpeople": 111,
+        "combinations": [
+          {
+            "selection": [
+              0,
+              0,
+              0
+            ],
+            "phase1_cost": 1335,
+            "phase1_people": 66,
+            "feasible": true,
+            "phase2_cost": 3060
+          },
+          {
+            "selection": [
+              0,
+              0,
+              1
+            ],
+            "phase1_cost": 2355,
+            "phase1_people": 81,
+            "feasible": true,
+            "phase2_cost": 2040
+          },
+          {
+            "selection": [
+              0,
+              1,
+              0
+            ],
+            "phase1_cost": 2355,
+            "phase1_people": 81,
+            "feasible": true,
+            "phase2_cost": 2040
+          },
+          {
+            "selection": [
+              0,
+              1,
+              1
+            ],
+            "phase1_cost": 3375,
+            "phase1_people": 96,
+            "feasible": true,
+            "phase2_cost": 1020
+          },
+          {
+            "selection": [
+              1,
+              0,
+              0
+            ],
+            "phase1_cost": 2355,
+            "phase1_people": 81,
+            "feasible": true,
+            "phase2_cost": 2040
+          },
+          {
+            "selection": [
+              1,
+              0,
+              1
+            ],
+            "phase1_cost": 3375,
+            "phase1_people": 96,
+            "feasible": true,
+            "phase2_cost": 1020
+          },
+          {
+            "selection": [
+              1,
+              1,
+              0
+            ],
+            "phase1_cost": 3375,
+            "phase1_people": 96,
+            "feasible": true,
+            "phase2_cost": 1020
+          },
+          {
+            "selection": [
+              1,
+              1,
+              1
+            ],
+            "phase1_cost": 4395,
+            "phase1_people": 111,
+            "feasible": false,
+            "phase2_cost": 0
+          }
+        ]
+      },
+      {
+        "retained_old": [
+          7,
+          3
+        ],
+        "old_purchases": [
+          0,
+          2
+        ],
+        "oldcost": 1420,
+        "oldpeople": 72,
+        "totalcost": 4480,
+        "totalpeople": 117,
+        "combinations": [
+          {
+            "selection": [
+              0,
+              0,
+              0
+            ],
+            "phase1_cost": 1420,
+            "phase1_people": 72,
+            "feasible": true,
+            "phase2_cost": 3060
+          },
+          {
+            "selection": [
+              0,
+              0,
+              1
+            ],
+            "phase1_cost": 2440,
+            "phase1_people": 87,
+            "feasible": true,
+            "phase2_cost": 2040
+          },
+          {
+            "selection": [
+              0,
+              1,
+              0
+            ],
+            "phase1_cost": 2440,
+            "phase1_people": 87,
+            "feasible": true,
+            "phase2_cost": 2040
+          },
+          {
+            "selection": [
+              0,
+              1,
+              1
+            ],
+            "phase1_cost": 3460,
+            "phase1_people": 102,
+            "feasible": true,
+            "phase2_cost": 1020
+          },
+          {
+            "selection": [
+              1,
+              0,
+              0
+            ],
+            "phase1_cost": 2440,
+            "phase1_people": 87,
+            "feasible": true,
+            "phase2_cost": 2040
+          },
+          {
+            "selection": [
+              1,
+              0,
+              1
+            ],
+            "phase1_cost": 3460,
+            "phase1_people": 102,
+            "feasible": true,
+            "phase2_cost": 1020
+          },
+          {
+            "selection": [
+              1,
+              1,
+              0
+            ],
+            "phase1_cost": 3460,
+            "phase1_people": 102,
+            "feasible": true,
+            "phase2_cost": 1020
+          },
+          {
+            "selection": [
+              1,
+              1,
+              1
+            ],
+            "phase1_cost": 4480,
+            "phase1_people": 117,
+            "feasible": false,
+            "phase2_cost": 0
+          }
+        ]
+      }
+    ],
+    "robust_optima": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ]
+  },
+  "B": {
+    "states": [
+      {
+        "retained_old": [
+          7,
+          4
+        ],
+        "old_purchases": [
+          0,
+          1
+        ],
+        "oldcost": 1335,
+        "oldpeople": 72,
+        "totalcost": 4650,
+        "totalpeople": 132,
+        "combinations": [
+          {
+            "selection": [
+              0,
+              0,
+              0
+            ],
+            "phase1_cost": 1335,
+            "phase1_people": 72,
+            "feasible": true,
+            "phase2_cost": 3315
+          },
+          {
+            "selection": [
+              0,
+              0,
+              1
+            ],
+            "phase1_cost": 2355,
+            "phase1_people": 87,
+            "feasible": true,
+            "phase2_cost": 2295
+          },
+          {
+            "selection": [
+              0,
+              1,
+              0
+            ],
+            "phase1_cost": 2355,
+            "phase1_people": 87,
+            "feasible": true,
+            "phase2_cost": 2295
+          },
+          {
+            "selection": [
+              0,
+              1,
+              1
+            ],
+            "phase1_cost": 3375,
+            "phase1_people": 102,
+            "feasible": true,
+            "phase2_cost": 1275
+          },
+          {
+            "selection": [
+              1,
+              0,
+              0
+            ],
+            "phase1_cost": 2610,
+            "phase1_people": 102,
+            "feasible": true,
+            "phase2_cost": 2040
+          },
+          {
+            "selection": [
+              1,
+              0,
+              1
+            ],
+            "phase1_cost": 3630,
+            "phase1_people": 117,
+            "feasible": true,
+            "phase2_cost": 1020
+          },
+          {
+            "selection": [
+              1,
+              1,
+              0
+            ],
+            "phase1_cost": 3630,
+            "phase1_people": 117,
+            "feasible": true,
+            "phase2_cost": 1020
+          },
+          {
+            "selection": [
+              1,
+              1,
+              1
+            ],
+            "phase1_cost": 4650,
+            "phase1_people": 132,
+            "feasible": false,
+            "phase2_cost": 0
+          }
+        ]
+      },
+      {
+        "retained_old": [
+          6,
+          4
+        ],
+        "old_purchases": [
+          0,
+          1
+        ],
+        "oldcost": 1335,
+        "oldpeople": 66,
+        "totalcost": 4650,
+        "totalpeople": 126,
+        "combinations": [
+          {
+            "selection": [
+              0,
+              0,
+              0
+            ],
+            "phase1_cost": 1335,
+            "phase1_people": 66,
+            "feasible": true,
+            "phase2_cost": 3315
+          },
+          {
+            "selection": [
+              0,
+              0,
+              1
+            ],
+            "phase1_cost": 2355,
+            "phase1_people": 81,
+            "feasible": true,
+            "phase2_cost": 2295
+          },
+          {
+            "selection": [
+              0,
+              1,
+              0
+            ],
+            "phase1_cost": 2355,
+            "phase1_people": 81,
+            "feasible": true,
+            "phase2_cost": 2295
+          },
+          {
+            "selection": [
+              0,
+              1,
+              1
+            ],
+            "phase1_cost": 3375,
+            "phase1_people": 96,
+            "feasible": true,
+            "phase2_cost": 1275
+          },
+          {
+            "selection": [
+              1,
+              0,
+              0
+            ],
+            "phase1_cost": 2610,
+            "phase1_people": 96,
+            "feasible": true,
+            "phase2_cost": 2040
+          },
+          {
+            "selection": [
+              1,
+              0,
+              1
+            ],
+            "phase1_cost": 3630,
+            "phase1_people": 111,
+            "feasible": true,
+            "phase2_cost": 1020
+          },
+          {
+            "selection": [
+              1,
+              1,
+              0
+            ],
+            "phase1_cost": 3630,
+            "phase1_people": 111,
+            "feasible": true,
+            "phase2_cost": 1020
+          },
+          {
+            "selection": [
+              1,
+              1,
+              1
+            ],
+            "phase1_cost": 4650,
+            "phase1_people": 126,
+            "feasible": false,
+            "phase2_cost": 0
+          }
+        ]
+      },
+      {
+        "retained_old": [
+          7,
+          3
+        ],
+        "old_purchases": [
+          0,
+          2
+        ],
+        "oldcost": 1420,
+        "oldpeople": 72,
+        "totalcost": 4735,
+        "totalpeople": 132,
+        "combinations": [
+          {
+            "selection": [
+              0,
+              0,
+              0
+            ],
+            "phase1_cost": 1420,
+            "phase1_people": 72,
+            "feasible": true,
+            "phase2_cost": 3315
+          },
+          {
+            "selection": [
+              0,
+              0,
+              1
+            ],
+            "phase1_cost": 2440,
+            "phase1_people": 87,
+            "feasible": true,
+            "phase2_cost": 2295
+          },
+          {
+            "selection": [
+              0,
+              1,
+              0
+            ],
+            "phase1_cost": 2440,
+            "phase1_people": 87,
+            "feasible": true,
+            "phase2_cost": 2295
+          },
+          {
+            "selection": [
+              0,
+              1,
+              1
+            ],
+            "phase1_cost": 3460,
+            "phase1_people": 102,
+            "feasible": true,
+            "phase2_cost": 1275
+          },
+          {
+            "selection": [
+              1,
+              0,
+              0
+            ],
+            "phase1_cost": 2695,
+            "phase1_people": 102,
+            "feasible": true,
+            "phase2_cost": 2040
+          },
+          {
+            "selection": [
+              1,
+              0,
+              1
+            ],
+            "phase1_cost": 3715,
+            "phase1_people": 117,
+            "feasible": false,
+            "phase2_cost": 1020
+          },
+          {
+            "selection": [
+              1,
+              1,
+              0
+            ],
+            "phase1_cost": 3715,
+            "phase1_people": 117,
+            "feasible": false,
+            "phase2_cost": 1020
+          },
+          {
+            "selection": [
+              1,
+              1,
+              1
+            ],
+            "phase1_cost": 4735,
+            "phase1_people": 132,
+            "feasible": false,
+            "phase2_cost": 0
+          }
+        ]
+      }
+    ],
+    "robust_optima": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  "C": {
+    "states": [
+      {
+        "retained_old": [
+          7,
+          4
+        ],
+        "old_purchases": [
+          0,
+          1
+        ],
+        "oldcost": 1335,
+        "oldpeople": 72,
+        "totalcost": 5160,
+        "totalpeople": 162,
+        "combinations": [
+          {
+            "selection": [
+              0,
+              0,
+              0
+            ],
+            "phase1_cost": 1335,
+            "phase1_people": 72,
+            "feasible": true,
+            "phase2_cost": 3825
+          },
+          {
+            "selection": [
+              0,
+              0,
+              1
+            ],
+            "phase1_cost": 2610,
+            "phase1_people": 102,
+            "feasible": true,
+            "phase2_cost": 2550
+          },
+          {
+            "selection": [
+              0,
+              1,
+              0
+            ],
+            "phase1_cost": 2610,
+            "phase1_people": 102,
+            "feasible": true,
+            "phase2_cost": 2550
+          },
+          {
+            "selection": [
+              0,
+              1,
+              1
+            ],
+            "phase1_cost": 3885,
+            "phase1_people": 132,
+            "feasible": false,
+            "phase2_cost": 1275
+          },
+          {
+            "selection": [
+              1,
+              0,
+              0
+            ],
+            "phase1_cost": 2610,
+            "phase1_people": 102,
+            "feasible": true,
+            "phase2_cost": 2550
+          },
+          {
+            "selection": [
+              1,
+              0,
+              1
+            ],
+            "phase1_cost": 3885,
+            "phase1_people": 132,
+            "feasible": false,
+            "phase2_cost": 1275
+          },
+          {
+            "selection": [
+              1,
+              1,
+              0
+            ],
+            "phase1_cost": 3885,
+            "phase1_people": 132,
+            "feasible": false,
+            "phase2_cost": 1275
+          },
+          {
+            "selection": [
+              1,
+              1,
+              1
+            ],
+            "phase1_cost": 5160,
+            "phase1_people": 162,
+            "feasible": false,
+            "phase2_cost": 0
+          }
+        ]
+      },
+      {
+        "retained_old": [
+          6,
+          4
+        ],
+        "old_purchases": [
+          0,
+          1
+        ],
+        "oldcost": 1335,
+        "oldpeople": 66,
+        "totalcost": 5160,
+        "totalpeople": 156,
+        "combinations": [
+          {
+            "selection": [
+              0,
+              0,
+              0
+            ],
+            "phase1_cost": 1335,
+            "phase1_people": 66,
+            "feasible": true,
+            "phase2_cost": 3825
+          },
+          {
+            "selection": [
+              0,
+              0,
+              1
+            ],
+            "phase1_cost": 2610,
+            "phase1_people": 96,
+            "feasible": true,
+            "phase2_cost": 2550
+          },
+          {
+            "selection": [
+              0,
+              1,
+              0
+            ],
+            "phase1_cost": 2610,
+            "phase1_people": 96,
+            "feasible": true,
+            "phase2_cost": 2550
+          },
+          {
+            "selection": [
+              0,
+              1,
+              1
+            ],
+            "phase1_cost": 3885,
+            "phase1_people": 126,
+            "feasible": false,
+            "phase2_cost": 1275
+          },
+          {
+            "selection": [
+              1,
+              0,
+              0
+            ],
+            "phase1_cost": 2610,
+            "phase1_people": 96,
+            "feasible": true,
+            "phase2_cost": 2550
+          },
+          {
+            "selection": [
+              1,
+              0,
+              1
+            ],
+            "phase1_cost": 3885,
+            "phase1_people": 126,
+            "feasible": false,
+            "phase2_cost": 1275
+          },
+          {
+            "selection": [
+              1,
+              1,
+              0
+            ],
+            "phase1_cost": 3885,
+            "phase1_people": 126,
+            "feasible": false,
+            "phase2_cost": 1275
+          },
+          {
+            "selection": [
+              1,
+              1,
+              1
+            ],
+            "phase1_cost": 5160,
+            "phase1_people": 156,
+            "feasible": false,
+            "phase2_cost": 0
+          }
+        ]
+      },
+      {
+        "retained_old": [
+          7,
+          3
+        ],
+        "old_purchases": [
+          0,
+          2
+        ],
+        "oldcost": 1420,
+        "oldpeople": 72,
+        "totalcost": 5245,
+        "totalpeople": 162,
+        "combinations": [
+          {
+            "selection": [
+              0,
+              0,
+              0
+            ],
+            "phase1_cost": 1420,
+            "phase1_people": 72,
+            "feasible": true,
+            "phase2_cost": 3825
+          },
+          {
+            "selection": [
+              0,
+              0,
+              1
+            ],
+            "phase1_cost": 2695,
+            "phase1_people": 102,
+            "feasible": true,
+            "phase2_cost": 2550
+          },
+          {
+            "selection": [
+              0,
+              1,
+              0
+            ],
+            "phase1_cost": 2695,
+            "phase1_people": 102,
+            "feasible": true,
+            "phase2_cost": 2550
+          },
+          {
+            "selection": [
+              0,
+              1,
+              1
+            ],
+            "phase1_cost": 3970,
+            "phase1_people": 132,
+            "feasible": false,
+            "phase2_cost": 1275
+          },
+          {
+            "selection": [
+              1,
+              0,
+              0
+            ],
+            "phase1_cost": 2695,
+            "phase1_people": 102,
+            "feasible": true,
+            "phase2_cost": 2550
+          },
+          {
+            "selection": [
+              1,
+              0,
+              1
+            ],
+            "phase1_cost": 3970,
+            "phase1_people": 132,
+            "feasible": false,
+            "phase2_cost": 1275
+          },
+          {
+            "selection": [
+              1,
+              1,
+              0
+            ],
+            "phase1_cost": 3970,
+            "phase1_people": 132,
+            "feasible": false,
+            "phase2_cost": 1275
+          },
+          {
+            "selection": [
+              1,
+              1,
+              1
+            ],
+            "phase1_cost": 5245,
+            "phase1_people": 162,
+            "feasible": false,
+            "phase2_cost": 0
+          }
+        ]
+      }
+    ],
+    "robust_optima": [
+      [
+        1,
+        0,
+        0
+      ]
+    ]
+  }
+}

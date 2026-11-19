@@ -1,0 +1,20 @@
+2.0.9 生活单元 residential unit
+主要为一定数量非护理型床位而设的生活空间组团，
+室、卫生间、重洗、洗浴、厨房等基本空间， “mh
+AE SPREAD ELE, MUTA            一
+2.0.10 单元起居厅 living room in care unit      \\7
+tats een
+2.0.11 通行净宽 clear width           1
+ZENG, ARAB SNR ERR ARAN RS. Ht
+置扶手时，按扶手中心线计算。
+
+2.0.12 开启净宽“clear openil RS
+门扇开启后， DER   内侧边缘之间的水平净
+距离。          ss
+2.0.13 轮椅回转空间    air turning <
+为方便乘轮椅    VAST Ti iT BE EAA
+2.0.14 RGD  ii   emergency medical
+可通至    的建筑出人口 ON 的连续、无阻碍
+
+LD                 ES )
+

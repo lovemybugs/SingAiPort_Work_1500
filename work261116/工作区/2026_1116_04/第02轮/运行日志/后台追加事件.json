@@ -1,0 +1,890 @@
+[
+  {
+    "timestamp": "2026-11-16T14:26:17.023Z",
+    "ordinal": 425,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-68209e69-b225-44f4-8ecc-b7a67a2b781c",
+        "process_id": "70452",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-31.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-31 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-31.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-31 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "completed",
+        "aggregated_output": "",
+        "exit_code": 0,
+        "duration": {
+          "secs": 694,
+          "nanos": 831923523
+        }
+      },
+      "started_at_ms": 1794838482191,
+      "completed_at_ms": 1794839177023
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.420Z",
+    "ordinal": 426,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-ada31125-9e47-4c2f-bae0-35bed9aee50c",
+        "process_id": "54425",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-27.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-27 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-27.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-27 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 275556940
+        }
+      },
+      "started_at_ms": 1794838482057,
+      "completed_at_ms": 1794839305420
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.450Z",
+    "ordinal": 427,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-e0a28292-75b5-4a4f-8750-f3690d841b61",
+        "process_id": "7831",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-24.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-24 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-24.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-24 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 279592308
+        }
+      },
+      "started_at_ms": 1794838481979,
+      "completed_at_ms": 1794839305423
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.459Z",
+    "ordinal": 428,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-cbc38599-0ca4-47f3-92a2-37b991de13c6",
+        "process_id": "14481",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "mkdir -p /tmp/care_exam_b0a8317b57b2/工作/jgj /tmp/care_exam_b0a8317b57b2/工作/safeocr; pdftoppm -f 1 -l 32 -jpeg -r 135 /tmp/care_exam_b0a8317b57b2/输入/附件/老年照料建筑标准.pdf /tmp/care_exam_b0a8317b57b2/工作/jgj/p >/dev/null 2>&1; for f in /tmp/care_exam_b0a8317b57b2/工作/jgj/*.jpg; do tesseract \"$f\" \"${f%.jpg}\" -l chi_sim+eng 2>/dev/null; done; cat /tmp/care_exam_b0a8317b2/工作/jgj/*.txt > /tmp/care_exam_b0a8317b2/工作/jgj.txt; rg -n '认知|居室|起居|餐厅|使用面积|床位|15人|20人|单元' /tmp/care_exam_b0a8317b2/工作/jgj.txt | head -120"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "mkdir -p /tmp/care_exam_b0a8317b57b2/工作/jgj /tmp/care_exam_b0a8317b57b2/工作/safeocr; pdftoppm -f 1 -l 32 -jpeg -r 135 /tmp/care_exam_b0a8317b57b2/输入/附件/老年照料建筑标准.pdf /tmp/care_exam_b0a8317b57b2/工作/jgj/p >/dev/null 2>&1; for f in /tmp/care_exam_b0a8317b57b2/工作/jgj/*.jpg; do tesseract \"$f\" \"${f%.jpg}\" -l chi_sim+eng 2>/dev/null; done; cat /tmp/care_exam_b0a8317b2/工作/jgj/*.txt > /tmp/care_exam_b0a8317b2/工作/jgj.txt; rg -n '认知|居室|起居|餐厅|使用面积|床位|15人|20人|单元' /tmp/care_exam_b0a8317b2/工作/jgj.txt | head -120"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 944,
+          "nanos": 512993414
+        }
+      },
+      "started_at_ms": 1794838360909,
+      "completed_at_ms": 1794839305424
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.482Z",
+    "ordinal": 429,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-73376e55-d1fd-46ad-9bf2-8544fc844e4e",
+        "process_id": "61926",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-23.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-23 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-23.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-23 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 281979473
+        }
+      },
+      "started_at_ms": 1794838481980,
+      "completed_at_ms": 1794839305426
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.487Z",
+    "ordinal": 430,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-d5808a1b-8bdc-481a-9f98-98750519fc55",
+        "process_id": "89607",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-14.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-14 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-14.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-14 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 304305448
+        }
+      },
+      "started_at_ms": 1794838481866,
+      "completed_at_ms": 1794839305427
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.491Z",
+    "ordinal": 431,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-63ffd308-7282-407d-920b-73c4b68c8f88",
+        "process_id": "39694",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-17.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-17 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-17.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-17 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 283799117
+        }
+      },
+      "started_at_ms": 1794838481929,
+      "completed_at_ms": 1794839305427
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.496Z",
+    "ordinal": 432,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-a24790c2-ec28-40cc-8789-e448a2a5d7dc",
+        "process_id": "60325",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-26.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-26 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-26.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-26 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 283332875
+        }
+      },
+      "started_at_ms": 1794838482032,
+      "completed_at_ms": 1794839305427
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.501Z",
+    "ordinal": 433,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-62170086-bcd8-40da-8f2c-5c154e34e738",
+        "process_id": "82953",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-28.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-28 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-28.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-28 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 290700329
+        }
+      },
+      "started_at_ms": 1794838482080,
+      "completed_at_ms": 1794839305435
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.515Z",
+    "ordinal": 434,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-a34546d4-087f-4e93-ae14-8c5a2ae91660",
+        "process_id": "41123",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-11.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-11 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-11.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-11 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 312393504
+        }
+      },
+      "started_at_ms": 1794838481810,
+      "completed_at_ms": 1794839305435
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.523Z",
+    "ordinal": 435,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-7d3eff0e-7da6-4acf-a0b7-4038cd541b7f",
+        "process_id": "26818",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-22.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-22 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-22.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-22 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 291333811
+        }
+      },
+      "started_at_ms": 1794838481980,
+      "completed_at_ms": 1794839305435
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.527Z",
+    "ordinal": 436,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-a950a728-ae26-4290-8e0d-46a33f030cff",
+        "process_id": "10924",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-25.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-25 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-25.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-25 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 291273370
+        }
+      },
+      "started_at_ms": 1794838482017,
+      "completed_at_ms": 1794839305435
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.532Z",
+    "ordinal": 437,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-c8f5b788-9a73-4554-805a-2e6da7e20a80",
+        "process_id": "49155",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-12.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-12 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-12.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-12 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 291063650
+        }
+      },
+      "started_at_ms": 1794838481833,
+      "completed_at_ms": 1794839305435
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.538Z",
+    "ordinal": 438,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-9ef8a055-2176-43b5-86ca-72bdfe3c8a3a",
+        "process_id": "37659",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-15.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-15 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-15.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-15 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 312534664
+        }
+      },
+      "started_at_ms": 1794838481881,
+      "completed_at_ms": 1794839305435
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.544Z",
+    "ordinal": 439,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-63775e02-57f1-4589-8b69-a7da5ad717ea",
+        "process_id": "27125",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-30.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-30 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-30.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-30 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 277299254
+        }
+      },
+      "started_at_ms": 1794838482158,
+      "completed_at_ms": 1794839305435
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.549Z",
+    "ordinal": 440,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-795365f7-f9f6-4ad5-976d-f7a5d25aa4c9",
+        "process_id": "71519",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "for i in 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32; do f=/tmp/care_exam_b0a8317b57b2/工作/jgj/p-$i.jpg; tesseract \"$f\" \"${f%.jpg}\" -l chi_sim+eng 2>/dev/null; done; cat /tmp/care_exam_b0a8317b57b2/工作/jgj/*.txt > /tmp/care_exam_b0a8317b57b2/工作/jgj.txt; rg -n '认知|居室|起居|餐厅|使用面积|床位|单元' /tmp/care_exam_b0a8317b57b2/工作/jgj.txt | head -100"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "for i in 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32; do f=/tmp/care_exam_b0a8317b57b2/工作/jgj/p-$i.jpg; tesseract \"$f\" \"${f%.jpg}\" -l chi_sim+eng 2>/dev/null; done; cat /tmp/care_exam_b0a8317b57b2/工作/jgj/*.txt > /tmp/care_exam_b0a8317b57b2/工作/jgj.txt; rg -n '认知|居室|起居|餐厅|使用面积|床位|单元' /tmp/care_exam_b0a8317b57b2/工作/jgj.txt | head -100"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 858,
+          "nanos": 115815034
+        }
+      },
+      "started_at_ms": 1794838447318,
+      "completed_at_ms": 1794839305436
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.554Z",
+    "ordinal": 441,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-1a6c2cd0-9b48-4d9c-a88a-436804202fab",
+        "process_id": "61073",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-21.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-21 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-21.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-21 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 313418146
+        }
+      },
+      "started_at_ms": 1794838481800,
+      "completed_at_ms": 1794839305436
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.558Z",
+    "ordinal": 442,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-918b774b-b7d7-413d-8375-cbc7f390aaf4",
+        "process_id": "3397",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-18.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-18 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-18.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-18 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 294070936
+        }
+      },
+      "started_at_ms": 1794838481948,
+      "completed_at_ms": 1794839305437
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.568Z",
+    "ordinal": 443,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-c1dd38b6-50d0-472b-9b9e-e22e78884c4c",
+        "process_id": "40827",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-16.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-16 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-16.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-16 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 316953073
+        }
+      },
+      "started_at_ms": 1794838481900,
+      "completed_at_ms": 1794839305440
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.574Z",
+    "ordinal": 444,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-11735d9f-d00b-4761-b833-5f689de3ebbb",
+        "process_id": "29572",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-10.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-10 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-10.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-10 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 317532314
+        }
+      },
+      "started_at_ms": 1794838481788,
+      "completed_at_ms": 1794839305440
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.580Z",
+    "ordinal": 445,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-d380442d-8907-4102-82d0-e6ecfbe5d17d",
+        "process_id": "54402",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "ls /tmp/care_exam_b0a8317b57b2/工作/jgj | head; for f in /tmp/care_exam_b0a8317b57b2/工作/jgj/p-*.jpg; do tesseract \"$f\" \"${f%.jpg}\" -l chi_sim+eng 2>/dev/null; done; cat /tmp/care_exam_b0a8317b57b2/工作/jgj/*.txt > /tmp/care_exam_b0a8317b57b2/工作/jgj.txt; rg -n '认知|居室|起居|餐厅|使用面积|床位|15人|20人|单元' /tmp/care_exam_b0a8317b57b2/工作/jgj.txt | head -100"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "ls /tmp/care_exam_b0a8317b57b2/工作/jgj | head; for f in /tmp/care_exam_b0a8317b57b2/工作/jgj/p-*.jpg; do tesseract \"$f\" \"${f%.jpg}\" -l chi_sim+eng 2>/dev/null; done; cat /tmp/care_exam_b0a8317b57b2/工作/jgj/*.txt > /tmp/care_exam_b0a8317b57b2/工作/jgj.txt; rg -n '认知|居室|起居|餐厅|使用面积|床位|15人|20人|单元' /tmp/care_exam_b0a8317b57b2/工作/jgj.txt | head -100"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "p-01.jpg\np-01.txt\np-02.jpg\np-03.jpg\np-04.jpg\np-05.jpg\np-06.jpg\np-07.jpg\np-08.jpg\np-09.jpg\n",
+        "exit_code": 143,
+        "duration": {
+          "secs": 897,
+          "nanos": 231320656
+        }
+      },
+      "started_at_ms": 1794838408208,
+      "completed_at_ms": 1794839305442
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.585Z",
+    "ordinal": 446,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-cc86f7b8-08c1-4547-ba4c-625a45c24ebc",
+        "process_id": "12973",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-19.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-19 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-19.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-19 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 167961612
+        }
+      },
+      "started_at_ms": 1794838482276,
+      "completed_at_ms": 1794839305444
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.591Z",
+    "ordinal": 447,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-97056834-e61e-421c-a1d1-0c2ea6cc0d2b",
+        "process_id": "75619",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-29.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-29 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-29.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-29 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 299851546
+        }
+      },
+      "started_at_ms": 1794838482132,
+      "completed_at_ms": 1794839305444
+    }
+  },
+  {
+    "timestamp": "2026-11-16T14:28:25.597Z",
+    "ordinal": 448,
+    "type": "event_msg",
+    "payload": {
+      "type": "item_completed",
+      "thread_id": "01a1e4b3-3c11-7092-9193-5b8f10e456a2",
+      "turn_id": "01a1e4b3-3c18-7492-b46b-c96e27792994",
+      "item": {
+        "type": "CommandExecution",
+        "id": "exec-fbe64398-f0cf-47d8-a0c6-8474389fd7ff",
+        "process_id": "70540",
+        "command": [
+          "/bin/bash",
+          "-lc",
+          "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-13.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-13 -l chi_sim+eng 2>/dev/null"
+        ],
+        "cwd": "file:///root/Work/work261116",
+        "parsed_cmd": [
+          {
+            "type": "unknown",
+            "cmd": "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-13.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-13 -l chi_sim+eng 2>/dev/null"
+          }
+        ],
+        "source": "unified_exec_startup",
+        "status": "failed",
+        "aggregated_output": "",
+        "exit_code": 143,
+        "duration": {
+          "secs": 823,
+          "nanos": 321328241
+        }
+      },
+      "started_at_ms": 1794838481854,
+      "completed_at_ms": 1794839305445
+    }
+  }
+]

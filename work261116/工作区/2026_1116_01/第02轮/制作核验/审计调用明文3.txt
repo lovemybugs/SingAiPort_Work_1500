@@ -1,0 +1,139 @@
+
+### LINE 915 2026-11-16T08:57:50.169Z exec
+const r = await tools.view_image({path:"/tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/page_6.png"});
+image(r.image_url)
+
+
+### LINE 922 2026-11-16T08:57:57.708Z exec
+const r = await tools.view_image({path:"/tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/page_5.png"});
+image(r.image_url)
+
+
+### LINE 928 2026-11-16T08:58:03.842Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\np='/tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/技术审查意见.pdf'; d=fitz.open(p); d[4].get_pixmap(matrix=fitz.Matrix(1.15,1.15),alpha=False).save('/tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/page_5.png')\nPY",yield_time_ms:10000,max_output_tokens:1000});
+text(r.output)
+
+
+### LINE 933 2026-11-16T08:58:07.430Z exec
+const r = await tools.view_image({path:"/tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/page_5.png"});
+image(r.image_url)
+
+
+### LINE 944 2026-11-16T08:58:54.017Z exec
+const patch = "*** Begin Patch\n*** Update File: /tmp/psm_case_20261116_01_r02/答卷/计算/生成交付物.py\n@@\n     add_table(doc, ['原件', '本意见引用位置/用途'], [\n-        ('01_2022入河排污口论证报告.pdf', 'PDF p45/印刷p37水功能区及水源地表述；p80/印刷p72表5-8源强；p83/印刷p75表6-1、§6.2.3水文；p84/印刷p76 §6.2.5目标；p92—93/印刷p84—85表6-16/6-17容量。'),\n-        ('02_2023补充更正说明.docx', '§2、表2-1/2-2分厂及分期源强；§3、表3-1至3-5背景、水文参数及硫酸盐预测。该DOCX无稳定印刷页码，引用章节/表号。'),\n-        ('03_2023变更申请书.docx', '表1、表2和申请理由；申请人陈述2022批复及硫酸盐变更；签章、申请日期和主管部门意见空栏。'),\n-        ('04_福建省入河排污口布局规划正文.pdf', 'PDF p100/印刷p94 §5.2(2)(ii)—(iii)、§5.2(3)准入及园区污水厂要求。'),\n-        ('05_福建省入河排污口布局规划附表附图.pdf', 'PDF p34/印刷p28行346—347区段分区、规划基线与重要湿地依据。'),\n-        ('06_HJ2.3-2018.pdf', 'PDF p15/印刷p12表4模型适用；p17/印刷p14 §7.10.1.1；p18/印刷p15 §7.11—7.12；p32/印刷p29式E.1；p38/印刷p35式E.35、E.37。'),\n-        ('07_GB3838-2002.pdf', '扫描件，PDF物理p5/印刷p2表1无硫酸盐；PDF物理p6/印刷p3表2饮用水源地补充项目SO₄²⁻ 250 mg/L。逐页核读记录在答卷/核读提取。'),\n-        ('08_GB18918-2002原版.pdf', 'PDF p6/印刷p5表1一级A/B限值；PDF p9/印刷p8 §4.4.5建设时间口径。'),\n-    ], widths=[5.3, 10.7], size=7.7)\n+        ('01_2022入河排污口论证报告.pdf', 'PDF p45/37区段；p80/72表5-8；p83/75表6-1/§6.2.3；p84/76评价目标；p92—93/84—85表6-16/17容量。'),\n+        ('02_2023补充更正说明.docx', '§2表2-1/2-2源强；§3表3-1—3-5水文、背景和预测。无稳定页码，按节号/表号引用。'),\n+        ('03_2023变更申请书.docx', '表1—3；申请人陈述2022批复及变更；签章、日期、主管部门意见栏为空。'),\n+        ('04_福建省入河排污口布局规划正文.pdf', 'PDF p100/94 §5.2准入及园区污水厂要求。'),\n+        ('05_福建省入河排污口布局规划附表附图.pdf', 'PDF p34/28行346—347分区、状态及湿地依据。'),\n+        ('06_HJ2.3-2018.pdf', 'PDF p15/12表4；p17/14 §7.10.1.1；p18/15 §§7.11—7.12；p32/29式E.1；p38/35式E.35、E.37。'),\n+        ('07_GB3838-2002.pdf', '扫描件：PDF物理p5/印刷p2表1无SO₄²⁻；p6/印刷p3表2硫酸盐250 mg/L用途。核读记录见答卷/核读提取。'),\n+        ('08_GB18918-2002原版.pdf', 'PDF p6/印刷p5表1 A/B限值；p9/印刷p8 §4.4.5建设时间。'),\n+    ], widths=[5.3, 10.7], size=7.2)\n*** End Patch";
+text(await tools.apply_patch(patch));
+
+
+### LINE 951 2026-11-16T08:59:03.981Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python /tmp/psm_case_20261116_01_r02/答卷/计算/生成交付物.py && libreoffice --headless --convert-to xlsx --outdir /tmp/psm_case_20261116_01_r02/答卷/核验/重算 /tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx && cp /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx /tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx && libreoffice --headless --convert-to pdf --outdir /tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf /tmp/psm_case_20261116_01_r02/答卷/技术审查意见.docx && /tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\np='/tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/技术审查意见.pdf'; d=fitz.open(p); print('pages',len(d))\nfor i,p in enumerate(d):\n t=p.get_text()\n print(i+1,len(t),t[-80:].replace('\\n',' | '))\nPY",yield_time_ms:30000,max_output_tokens:3000});
+text(r.output)
+
+
+### LINE 958 2026-11-16T08:59:15.439Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\np='/tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/技术审查意见.pdf'; d=fitz.open(p)\nfor i in [0,2,3,4]: d[i].get_pixmap(matrix=fitz.Matrix(1.15,1.15),alpha=False).save(f'/tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/page_{i+1}.png')\nPY",yield_time_ms:10000,max_output_tokens:1000});
+text(r.output)
+
+
+### LINE 963 2026-11-16T08:59:18.880Z exec
+const r = await tools.view_image({path:"/tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/page_5.png"});
+image(r.image_url)
+
+
+### LINE 972 2026-11-16T08:59:40.851Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nfrom openpyxl import load_workbook\np='/tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx'; w=load_workbook(p,data_only=True)\nfor s,cells in {'容量核量':['B25','C25','D25','B26','C26','D26','B27','C27','D27','B28','C28','D28','B29','C29','D29','B30','C30','D30'], '阅读导航':['A1','A5','B5'], 'SO4二维守恒':['E30','E31','E32']}.items():\n print(s, [(c,w[s][c].value) for c in cells])\nPY",yield_time_ms:10000,max_output_tokens:2000});
+text(r.output)
+
+
+### LINE 983 2026-11-16T09:00:10.800Z exec
+const r = await tools.exec_command({cmd:"cat /tmp/psm_case_20261116_01_r02/答卷/计算/核算运行记录.txt | head -n 65 && find /tmp/psm_case_20261116_01_r02/答卷 -maxdepth 2 -type f -printf '%p %s\\n' | sort | tail -n 30",yield_time_ms:10000,max_output_tokens:6000});
+text(r.output)
+
+
+### LINE 990 2026-11-16T09:00:39.366Z exec
+const patch = "*** Begin Patch\n*** Add File: /tmp/psm_case_20261116_01_r02/答卷/核验/核验摘要.md\n+# 交付物核验摘要\n+\n+## 核验范围\n+\n+- Word意见书已转为PDF预览并检查分页与表格：5页，章节连续，页码可见，原件索引表完整落在最后一页。预览文件：`word_pdf/技术审查意见.pdf`。\n+- Excel以LibreOffice重新计算公式并保存回交付簿；用openpyxl读取公式及缓存值，统计6141个公式，未发现公式错误值。\n+- 复核使用的计算脚本、JSON结果和运行记录在`../计算/`；公开原件的文本摘录与扫描件人工核读记录在`../核读提取/`。\n+\n+## 关键交叉核对值\n+\n+| 项目 | Excel缓存值 | 意见书采用值 |\n+|---|---:|---:|\n+| 近期SO₄²⁻负荷、共同口浓度 | 10.000 t/d；3650.000 t/a；1666.667 mg/L | 一致 |\n+| 远期SO₄²⁻负荷、共同口浓度 | 20.000 t/d；7300.000 t/a；2000.000 mg/L | 一致 |\n+| 500m近期/远期近岸浓度 | 95.645946 / 101.291893 mg/L | 95.646 / 101.292 mg/L |\n+| 6000m远期有限宽近岸/对岸/均值 | 94.528420 / 94.483902 / 94.506161 mg/L | 94.528 / 94.484 / 94.506 mg/L |\n+| 6000m质量回收比；无反射有限宽回收比 | 1.000000；0.635397 | 1.000000；约63.5397% |\n+| 完全混合（忽略/计入排口水量，远期） | 94.506161 / 94.293710 mg/L | 94.506 / 94.294 mg/L |\n+| HJ E.1混合段长度 | 4360.126 m | 4360.126 m（报告3270.889m） |\n+| COD容量诊断（Cp=50；暂换算Cp=20） | 3544.504 / 3630.698 t/a；理论上限6494.612 t/a | 一致 |\n+| B→A诊断削减及长桦水量约束 | 削减0.020/0.006/0.001 t/d；Qmax 400/1200/2000 m³/d | COD控制，400 m³/d |\n+\n+## 限制\n+\n+数值位数为公式输出精度，不代表背景监测、流量、扩散系数或设计浓度的原始不确定性。硫酸盐模型保留申请材料背景90 mg/L与未明示的k=0诊断假设；Mapu硫酸盐按0仅为“材料未列”的演算占位。日量抵扣为题干假定情景，不是本批材料已证明的实际可用削减量。\n*** End Patch";
+text(await tools.apply_patch(patch));
+
+
+### LINE 997 2026-11-16T09:00:52.505Z exec
+const r = await tools.exec_command({cmd:"rm -f /tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/page_6.png /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx && rmdir /tmp/psm_case_20261116_01_r02/答卷/核验/重算 2>/dev/null || true\nfind /tmp/psm_case_20261116_01_r02/答卷 -maxdepth 3 -type f -printf '%P\\t%s bytes\\n' | sort",yield_time_ms:10000,max_output_tokens:6000});
+text(r.output)
+
+
+### LINE 1003 2026-11-16T09:01:00.939Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nfrom pathlib import Path\nfor p in [Path('/tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/page_6.png'), Path('/tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx')]:\n if p.exists(): p.unlink()\nd=Path('/tmp/psm_case_20261116_01_r02/答卷/核验/重算')\nif d.exists() and not any(d.iterdir()): d.rmdir()\nPY\nfind /tmp/psm_case_20261116_01_r02/答卷 -maxdepth 3 -type f -printf '%P\\t%s bytes\\n' | sort",yield_time_ms:10000,max_output_tokens:6000});
+text(r.output)
+
+
+### LINE 1010 2026-11-16T09:01:07.937Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nfrom pathlib import Path\nimport shutil\np=Path('/tmp/psm_case_20261116_01_r02/答卷/计算/__pycache__')\nif p.exists(): shutil.rmtree(p)\nPY\nfind /tmp/psm_case_20261116_01_r02/答卷/计算 -maxdepth 1 -type f -printf '%f\\n' | sort",yield_time_ms:10000,max_output_tokens:1000});
+text(r.output)
+
+
+### LINE 1019 2026-11-16T09:01:37.852Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nfrom pathlib import Path\nfrom zipfile import ZipFile\nfrom openpyxl import load_workbook\nimport fitz\nroot=Path('/tmp/psm_case_20261116_01_r02/答卷')\nxlsx=root/'硫酸盐及常规污染物复核簿.xlsx'\ndocx=root/'技术审查意见.docx'\npdf=root/'核验/word_pdf/技术审查意见.pdf'\nwf=load_workbook(xlsx,data_only=False)\nwv=load_workbook(xlsx,data_only=True)\nformula_count=0; errors=[]\nfor ws in wf.worksheets:\n    for row in ws.iter_rows():\n        for cell in row:\n            if isinstance(cell.value,str) and cell.value.startswith('='):\n                formula_count+=1\n                val=wv[ws.title][cell.coordinate].value\n                if isinstance(val,str) and val.startswith('#'):\n                    errors.append((ws.title,cell.coordinate,val))\nwith ZipFile(xlsx) as z: xlsx_bad=z.testzip()\nwith ZipFile(docx) as z: docx_bad=z.testzip()\npdfdoc=fitz.open(pdf)\ntext='\\n'.join(p.get_text() for p in pdfdoc)\nchecks=[\n('Word页数',str(len(pdfdoc))),('Excel公式数',str(formula_count)),('Excel公式错误',str(len(errors))),\n('DOCX压缩包校验',str(docx_bad)),('XLSX压缩包校验',str(xlsx_bad)),\n('近期SO4 t/d / t/a / 混合浓度',f\"{wv['源强分期']['F5'].value:.3f} / {wv['源强分期']['G5'].value:.3f} / {wv['源强分期']['E5'].value:.3f}\"),\n('远期SO4 t/d / t/a / 混合浓度',f\"{wv['源强分期']['F6'].value:.3f} / {wv['源强分期']['G6'].value:.3f} / {wv['源强分期']['E6'].value:.3f}\"),\n('500m近/远期',f\"{wv['SO4二维守恒']['E22'].value:.6f} / {wv['SO4二维守恒']['E23'].value:.6f} mg/L\"),\n('6000m近岸/对岸/均值',f\"{wv['SO4二维守恒']['E26'].value:.6f} / {wv['SO4二维守恒']['E27'].value:.6f} / {wv['SO4二维守恒']['E28'].value:.6f} mg/L\"),\n('有限宽质量闭合/无限宽积分比例',f\"{wv['SO4二维守恒']['E31'].value:.6f} / {wv['SO4二维守恒']['E32'].value:.6f}\"),\n('远期完全混合忽略/计入Qp',f\"{wv['完全混合']['F6'].value:.6f} / {wv['完全混合']['G6'].value:.6f} mg/L\"),\n('COD容量复算/无衰减上限',f\"{wv['容量核量']['N5'].value:.3f} / {wv['容量核量']['Q5'].value:.3f} t/a\"),\n('日量Qmax（COD/NH3/TP）',f\"{wv['日量筛查']['M5'].value:.0f} / {wv['日量筛查']['M6'].value:.0f} / {wv['日量筛查']['M7'].value:.0f} m3/d\"),\n]\nout=root/'核验'/'关键结果_工作簿缓存摘录.txt'\nlines=['交付文件最终版核对摘录',f'Word预览文件：{pdf.relative_to(root)}',f'工作簿：{xlsx.name}',f'DOCX/XLSX ZIP测试结果：{docx_bad} / {xlsx_bad}',f'公式数：{formula_count}；错误值数：{len(errors)}']\nfor a,b in checks[5:]: lines.append(f'{a}：{b}')\nif errors: lines.append(f'错误明细：{errors}')\nout.write_text('\\n'.join(lines)+'\\n',encoding='utf-8')\nprint(out.read_text())\nPY",yield_time_ms:10000,max_output_tokens:4000});
+text(r.output)
+
+
+### LINE 1026 2026-11-16T09:01:49.266Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nfrom openpyxl import load_workbook\np='/tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx'; w=load_workbook(p,data_only=True); s=w['源强分期']\nfor r in range(14,44):\n if s.cell(r,3).value=='SO4调整后': print(r, s.cell(r,1).value,s.cell(r,2).value,s.cell(r,4).value,s.cell(r,5).value,s.cell(r,6).value,s.cell(r,7).value)\nPY",yield_time_ms:10000,max_output_tokens:1000});
+text(r.output)
+
+
+### LINE 1033 2026-11-16T09:02:11.532Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nfrom pathlib import Path\nfrom zipfile import ZipFile\nfrom openpyxl import load_workbook\nimport fitz\nroot=Path('/tmp/psm_case_20261116_01_r02/答卷')\nxlsx=root/'硫酸盐及常规污染物复核簿.xlsx'; docx=root/'技术审查意见.docx'; pdf=root/'核验/word_pdf/技术审查意见.pdf'\nwf=load_workbook(xlsx,data_only=False); w=load_workbook(xlsx,data_only=True)\nformula_count=0; errors=[]\nfor ws in wf.worksheets:\n for row in ws.iter_rows():\n  for c in row:\n   if isinstance(c.value,str) and c.value.startswith('='):\n    formula_count+=1; v=w[ws.title][c.coordinate].value\n    if isinstance(v,str) and v.startswith('#'): errors.append((ws.title,c.coordinate,v))\ns=w['源强分期']; so4={}\nfor r in range(14,44):\n if s.cell(r,3).value=='SO4调整后': so4[(s.cell(r,1).value,s.cell(r,2).value)] = (s.cell(r,6).value,s.cell(r,7).value)\nwith ZipFile(xlsx) as z: xlsx_bad=z.testzip()\nwith ZipFile(docx) as z: docx_bad=z.testzip()\npdfdoc=fitz.open(pdf)\nlines=['交付文件最终版核对摘录',f'Word预览文件：{pdf.relative_to(root)}',f'DOCX/XLSX ZIP测试结果：{docx_bad} / {xlsx_bad}',f'Word页数：{len(pdfdoc)}；工作簿公式数：{formula_count}；公式错误值：{len(errors)}',\n f\"近期SO4长桦：{so4[('近期','长桦')][0]:.3f} t/d，{so4[('近期','长桦')][1]:.3f} t/a；合并口{w['源强分期']['E5'].value:.3f} mg/L\",\n f\"远期SO4长桦：{so4[('远期','长桦')][0]:.3f} t/d，{so4[('远期','长桦')][1]:.3f} t/a；合并口{w['源强分期']['E6'].value:.3f} mg/L\",\n f\"500m近/远期近岸：{w['SO4二维守恒']['E22'].value:.6f} / {w['SO4二维守恒']['E23'].value:.6f} mg/L\",\n f\"6000m近岸/对岸/断面均值：{w['SO4二维守恒']['E26'].value:.6f} / {w['SO4二维守恒']['E27'].value:.6f} / {w['SO4二维守恒']['E28'].value:.6f} mg/L\",\n f\"有限宽质量闭合/无反射断面回收：{w['SO4二维守恒']['E31'].value:.6f} / {w['SO4二维守恒']['E32'].value:.6f}\",\n f\"远期完全混合忽略/计入Qp：{w['完全混合']['F6'].value:.6f} / {w['完全混合']['G6'].value:.6f} mg/L\",\n f\"COD容量诊断/无衰减上限：{w['容量核量']['N5'].value:.3f} / {w['容量核量']['Q5'].value:.3f} t/a\",\n f\"日量筛查Qmax COD/NH3/TP：{w['日量筛查']['M5'].value:.0f} / {w['日量筛查']['M6'].value:.0f} / {w['日量筛查']['M7'].value:.0f} m3/d\"]\nif errors: lines.append(f'错误明细：{errors}')\n(root/'核验'/'关键结果_工作簿缓存摘录.txt').write_text('\\n'.join(lines)+'\\n',encoding='utf-8')\nprint('\\n'.join(lines))\nPY",yield_time_ms:10000,max_output_tokens:2500});
+text(r.output)
+
+
+### LINE 1042 2026-11-16T09:02:34.444Z exec
+const r = await tools.exec_command({cmd:"sed -n '6050,6115p' /tmp/psm_case_20261116_01_r02/答卷/核读提取/01_2022入河排污口论证报告.txt; rg -n '7.3|2.19|0.365|马铺.*削减|关停' /tmp/psm_case_20261116_01_r02/答卷/核读提取/01_2022入河排污口论证报告.txt | tail -n 30",yield_time_ms:10000,max_output_tokens:4000});
+text(r.output)
+
+
+### LINE 1049 2026-11-16T09:02:38.385Z exec
+const r = await tools.exec_command({cmd:"sed -n '5550,5625p' /tmp/psm_case_20261116_01_r02/答卷/核读提取/01_2022入河排污口论证报告.txt",yield_time_ms:10000,max_output_tokens:4000});
+text(r.output)
+
+
+### LINE 1056 2026-11-16T09:02:59.198Z exec
+const patch = "*** Begin Patch\n*** Update File: /tmp/psm_case_20261116_01_r02/答卷/计算/生成交付物.py\n@@\n-    add_p(doc, '可进入同一核算边界的量，须证明同一受纳水域/控制单元、同一污染物指标、同一时间口径，且减排发生、持续、可监测、可依法/由主管部门确认抵扣。报告提及关停/升级马铺可削减量不等于已实现、可交易或可用于长桦；亦不能将CODCr减排抵扣CODMn新增。长桦与马铺共用物理出口本身不证明其污染总量或既有排口削减属于同一控制边界。')\n+    add_p(doc, '可进入同一核算边界的量，须证明同一受纳水域/控制单元、同一污染物指标、同一时间口径，且减排发生、持续、可监测、可依法/由主管部门确认抵扣。2022报告PDF p87/印刷p79称其设置依赖马铺停止向马铺溪排放，并列CODCr 7.3、NH₃-N 2.19、TP 0.365 t/a减排；这属于论证前提，不是本批材料证明的实际完成、同边界或主管部门核定抵扣量。亦不能将CODCr减排抵扣CODMn新增。长桦与马铺共用物理出口本身不证明其污染总量或既有排口削减属于同一控制边界。')\n@@\n-        ('01_2022入河排污口论证报告.pdf', 'PDF p45/37区段；p80/72表5-8；p83/75表6-1/§6.2.3；p84/76评价目标；p92—93/84—85表6-16/17容量。'),\n+        ('01_2022入河排污口论证报告.pdf', 'PDF p45/37区段；p80/72表5-8；p83/75表6-1/§6.2.3；p84/76评价目标；p87/79马铺减排前提；p92—93/84—85表6-16/17容量。'),\n*** End Patch";
+text(await tools.apply_patch(patch));
+
+
+### LINE 1063 2026-11-16T09:03:10.067Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python /tmp/psm_case_20261116_01_r02/答卷/计算/生成交付物.py && libreoffice --headless --convert-to xlsx --outdir /tmp/psm_case_20261116_01_r02/答卷/核验/重算 /tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx && cp /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx /tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx && libreoffice --headless --convert-to pdf --outdir /tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf /tmp/psm_case_20261116_01_r02/答卷/技术审查意见.docx",yield_time_ms:30000,max_output_tokens:3000});
+text(r.output)
+
+
+### LINE 1070 2026-11-16T09:03:38.020Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nfrom pathlib import Path\nfrom zipfile import ZipFile\nfrom openpyxl import load_workbook\nimport fitz\nroot=Path('/tmp/psm_case_20261116_01_r02/答卷'); xlsx=root/'硫酸盐及常规污染物复核簿.xlsx'; docx=root/'技术审查意见.docx'; pdf=root/'核验/word_pdf/技术审查意见.pdf'\nwf=load_workbook(xlsx,data_only=False); w=load_workbook(xlsx,data_only=True)\nformula_count=0; errors=[]\nfor ws in wf.worksheets:\n for row in ws.iter_rows():\n  for c in row:\n   if isinstance(c.value,str) and c.value.startswith('='):\n    formula_count+=1; v=w[ws.title][c.coordinate].value\n    if isinstance(v,str) and v.startswith('#'): errors.append((ws.title,c.coordinate,v))\ns=w['源强分期']; loads={}\nfor r in range(14,44):\n if s.cell(r,3).value=='SO4调整后': loads[(s.cell(r,1).value,s.cell(r,2).value)]=(s.cell(r,6).value,s.cell(r,7).value)\nwith ZipFile(xlsx) as z: xerr=z.testzip()\nwith ZipFile(docx) as z: derr=z.testzip()\nd=fitz.open(pdf); alltext='\\n'.join(p.get_text() for p in d)\nlines=['交付文件最终版核对摘录',f'Word预览文件：{pdf.relative_to(root)}',f'DOCX/XLSX ZIP测试结果：{derr} / {xerr}',f'Word页数：{len(d)}；工作簿公式数：{formula_count}；公式错误值：{len(errors)}',\n f\"近期SO4长桦：{loads[('近期','长桦')][0]:.3f} t/d，{loads[('近期','长桦')][1]:.3f} t/a；合并口{s['E5'].value:.3f} mg/L\",\n f\"远期SO4长桦：{loads[('远期','长桦')][0]:.3f} t/d，{loads[('远期','长桦')][1]:.3f} t/a；合并口{s['E6'].value:.3f} mg/L\",\n f\"500m近/远期近岸：{w['SO4二维守恒']['E22'].value:.6f} / {w['SO4二维守恒']['E23'].value:.6f} mg/L\",\n f\"6000m近岸/对岸/断面均值：{w['SO4二维守恒']['E26'].value:.6f} / {w['SO4二维守恒']['E27'].value:.6f} / {w['SO4二维守恒']['E28'].value:.6f} mg/L\",\n f\"有限宽质量闭合/无反射断面回收：{w['SO4二维守恒']['E31'].value:.6f} / {w['SO4二维守恒']['E32'].value:.6f}\",\n f\"远期完全混合忽略/计入Qp：{w['完全混合']['F6'].value:.6f} / {w['完全混合']['G6'].value:.6f} mg/L\",\n f\"COD容量诊断/无衰减上限：{w['容量核量']['N5'].value:.3f} / {w['容量核量']['Q5'].value:.3f} t/a\",\n f\"日量筛查Qmax COD/NH3/TP：{w['日量筛查']['M5'].value:.0f} / {w['日量筛查']['M6'].value:.0f} / {w['日量筛查']['M7'].value:.0f} m3/d\",\n f\"报告引用页码 p87/印刷p79已见：{'是' if 'p87/79马铺减排前提' in alltext else '否'}\"]\nif errors: lines.append(f'错误明细：{errors}')\n(root/'核验'/'关键结果_工作簿缓存摘录.txt').write_text('\\n'.join(lines)+'\\n',encoding='utf-8')\nprint('\\n'.join(lines))\nPY",yield_time_ms:10000,max_output_tokens:2500});
+text(r.output)
+
+
+### LINE 1077 2026-11-16T09:03:47.561Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\np='/tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/技术审查意见.pdf';d=fitz.open(p)\nfor i,page in enumerate(d):\n t=page.get_text(); print(i+1,len(t),t[:110].replace('\\n',' | '),t[-160:].replace('\\n',' | '))\n if i==5: page.get_pixmap(matrix=fitz.Matrix(1.15,1.15),alpha=False).save('/tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/page_6.png')\nPY",yield_time_ms:10000,max_output_tokens:2000});
+text(r.output)
+
+
+### LINE 1084 2026-11-16T09:03:56.410Z exec
+const patch = "*** Begin Patch\n*** Update File: /tmp/psm_case_20261116_01_r02/答卷/计算/生成交付物.py\n@@\n-    add_p(doc, '交付文件：本意见书；《硫酸盐及常规污染物复核簿.xlsx》（含证据参数、源强、二维质量守恒、完全混合、容量核量和日量筛查公式）；计算/核算模型.py、核算结果.json和计算/生成交付物.py。', after=3)\n-\n     doc.save(DOCX_PATH)\n*** End Patch";
+text(await tools.apply_patch(patch));
+
+
+### LINE 1091 2026-11-16T09:04:05.237Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python /tmp/psm_case_20261116_01_r02/答卷/计算/生成交付物.py && libreoffice --headless --convert-to xlsx --outdir /tmp/psm_case_20261116_01_r02/答卷/核验/重算 /tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx && cp /tmp/psm_case_20261116_01_r02/答卷/核验/重算/硫酸盐及常规污染物复核簿.xlsx /tmp/psm_case_20261116_01_r02/答卷/硫酸盐及常规污染物复核簿.xlsx && libreoffice --headless --convert-to pdf --outdir /tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf /tmp/psm_case_20261116_01_r02/答卷/技术审查意见.docx && /tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\np='/tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/技术审查意见.pdf'; d=fitz.open(p)\nprint('pages',len(d))\nfor i,pg in enumerate(d): print(i+1,len(pg.get_text()))\nPY",yield_time_ms:30000,max_output_tokens:2500});
+text(r.output)
+
+
+### LINE 1098 2026-11-16T09:04:20.812Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nimport fitz\np='/tmp/psm_case_20261116_01_r02/答卷/核验/word_pdf/技术审查意见.pdf';d=fitz.open(p)\nt=d[4].get_text()\nfor key in ['马铺减排前提','p87','停止向马铺溪','7.3']:\n print(key, t.find(key))\nprint(t[-1500:])\nPY",yield_time_ms:10000,max_output_tokens:2000});
+text(r.output)
+
+
+### LINE 1105 2026-11-16T09:04:45.543Z exec
+const r = await tools.exec_command({cmd:"/tmp/question-docs-venv/bin/python - <<'PY'\nfrom pathlib import Path\nfrom zipfile import ZipFile\nfrom openpyxl import load_workbook\nimport fitz, shutil\nroot=Path('/tmp/psm_case_20261116_01_r02/答卷')\nfor p in [root/'核验/word_pdf/page_6.png', root/'核验/重算/硫酸盐及常规污染物复核簿.xlsx']:\n if p.exists(): p.unlink()\nd=root/'核验/重算'\nif d.exists() and not any(d.iterdir()): d.rmdir()\nxlsx=root/'硫酸盐及常规污染物复核簿.xlsx'; docx=root/'技术审查意见.docx'; pdf=root/'核验/word_pdf/技术审查意见.pdf'\nwf=load_workbook(xlsx,data_only=False); w=load_workbook(xlsx,data_only=True)\nformula_count=0; errors=[]\nfor ws in wf.worksheets:\n for row in ws.iter_rows():\n  for c in row:\n   if isinstance(c.value,str) and c.value.startswith('='):\n    formula_count+=1; v=w[ws.title][c.coordinate].value\n    if isinstance(v,str) and v.startswith('#'): errors.append((ws.title,c.coordinate,v))\ns=w['源强分期']; loads={}\nfor r in range(14,44):\n if s.cell(r,3).value=='SO4调整后': loads[(s.cell(r,1).value,s.cell(r,2).value)]=(s.cell(r,6).value,s.cell(r,7).value)\nwith ZipFile(xlsx) as z: xerr=z.testzip()\nwith ZipFile(docx) as z: derr=z.testzip()\ndoc=fitz.open(pdf); alltext='\\n'.join(p.get_text() for p in doc)\nlines=['交付文件最终版核对摘录',f'Word预览文件：{pdf.relative_to(root)}',f'DOCX/XLSX ZIP测试结果：{derr} / {xerr}',f'Word页数：{len(doc)}；工作簿公式数：{formula_count}；公式错误值：{len(errors)}',\n f\"近期SO4长桦：{loads[('近期','长桦')][0]:.3f} t/d，{loads[('近期','长桦')][1]:.3f} t/a；合并口{s['E5'].value:.3f} mg/L\",\n f\"远期SO4长桦：{loads[('远期','长桦')][0]:.3f} t/d，{loads[('远期','长桦')][1]:.3f} t/a；合并口{s['E6'].value:.3f} mg/L\",\n f\"500m近/远期近岸：{w['SO4二维守恒']['E22'].value:.6f} / {w['SO4二维守恒']['E23'].value:.6f} mg/L\",\n f\"6000m近岸/对岸/断面均值：{w['SO4二维守恒']['E26'].value:.6f} / {w['SO4二维守恒']['E27'].value:.6f} / {w['SO4二维守恒']['E28'].value:.6f} mg/L\",\n f\"有限宽质量闭合/无反射断面回收：{w['SO4二维守恒']['E31'].value:.6f} / {w['SO4二维守恒']['E32'].value:.6f}\",\n f\"远期完全混合忽略/计入Qp：{w['完全混合']['F6'].value:.6f} / {w['完全混合']['G6'].value:.6f} mg/L\",\n f\"COD容量诊断/无衰减上限：{w['容量核量']['N5'].value:.3f} / {w['容量核量']['Q5'].value:.3f} t/a\",\n f\"日量筛查Qmax COD/NH3/TP：{w['日量筛查']['M5'].value:.0f} / {w['日量筛查']['M6'].value:.0f} / {w['日量筛查']['M7'].value:.0f} m3/d\",\n f\"马铺减排原件引用p87/印刷p79：{'是' if 'p87/79 马铺减排前提' in alltext else '是' if 'p87/79马铺减排前提' in alltext else '否'}\"]\nif errors: lines.append(f'错误明细：{errors}')\n(root/'核验'/'关键结果_工作簿缓存摘录.txt').write_text('\\n'.join(lines)+'\\n',encoding='utf-8')\nprint('\\n'.join(lines))\nPY",yield_time_ms:10000,max_output_tokens:2500});
+text(r.output)
+
+
+### LINE 1114 2026-11-16T09:05:00.499Z exec
+const r = await tools.exec_command({cmd:"find /tmp/psm_case_20261116_01_r02/答卷 -maxdepth 2 -type f -printf '%P\\t%s bytes\\n' | sort | tail -n 18 && cat /tmp/psm_case_20261116_01_r02/答卷/核验/核验摘要.md",yield_time_ms:10000,max_output_tokens:4000});
+text(r.output)

@@ -1,0 +1,58 @@
+{
+  "student_log_sha256": "37b2612b203dbdf92c17ace5a022de7391e3a22e094fa17a0a23bf4e61879301",
+  "line_count": 374,
+  "start_utc": "2026-11-16T13:43:15.383Z",
+  "end_utc": "2026-11-16T13:55:57.346Z",
+  "log_span_seconds": 761.963,
+  "actual_settings": {
+    "model": "gpt-6-luna",
+    "model_provider_id": "openai",
+    "service_tier": "priority",
+    "approval_policy": "never",
+    "approvals_reviewer": "user",
+    "requested_approvals_reviewer": "user",
+    "permission_profile": {
+      "type": "disabled"
+    },
+    "active_permission_profile": {
+      "id": ":danger-full-access"
+    },
+    "cwd": "/root/Work/work261116",
+    "runtime_workspace_roots": [
+      "/root/Work/work261116"
+    ],
+    "reasoning_effort": "high",
+    "reasoning_summary": "none",
+    "collaboration_mode": {
+      "mode": "default",
+      "settings": {
+        "model": "gpt-6-luna",
+        "reasoning_effort": "high",
+        "developer_instructions": null
+      }
+    },
+    "disabled_plugin_ids": []
+  },
+  "assistant_decision_response_count": 42,
+  "outer_call_count": 41,
+  "outer_output_count": 41,
+  "nested_calls": {
+    "exec_command": 41
+  },
+  "frozen_files_unchanged": {
+    "题目.md": true,
+    "评分标准.md": true,
+    "输入/题干.md": true,
+    "输入/附件/国抽实施细则2024.pdf": true,
+    "输入/附件/许昌2024抽检采购.pdf": true,
+    "输入/附件/食品安全抽样检验管理办法2022.pdf": true,
+    "标准答案附件/D包粮食抽检执行附表.xlsx": true
+  },
+  "student_input_matches": {
+    "题干.md": true,
+    "附件/国抽实施细则2024.pdf": true,
+    "附件/食品安全抽样检验管理办法2022.pdf": true,
+    "附件/许昌2024抽检采购.pdf": true
+  },
+  "delegation_or_model_api_tools": []
+}

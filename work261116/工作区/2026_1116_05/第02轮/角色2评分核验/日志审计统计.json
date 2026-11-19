@@ -1,0 +1,87 @@
+{
+  "lines": 381,
+  "bytes": 1271835,
+  "log_sha256": "47416ba2fedb0d9832e810b7df321175fcfbcd3cba04e076ef24be2b68510c90",
+  "first": "2026-11-16T14:34:13.078Z",
+  "last": "2026-11-16T14:45:58.105Z",
+  "elapsed_seconds": 705.027,
+  "types": {
+    "session_meta": 1,
+    "event_msg": 165,
+    "response_item": 169,
+    "world_state": 1,
+    "turn_context": 1,
+    "inter_agent_communication_metadata": 1,
+    "token_usage_record": 43
+  },
+  "outer_calls": 42,
+  "tools": {
+    "exec": 42
+  },
+  "nested_tools": {
+    "exec_command": 42
+  },
+  "token_usage_records": 43,
+  "unique_response_ids": 43,
+  "contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "high"
+    }
+  ],
+  "settings": [
+    {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "high",
+      "service_tier": "priority"
+    }
+  ],
+  "frozen_checks": [
+    {
+      "path": "题目.md",
+      "unchanged": true
+    },
+    {
+      "path": "评分标准.md",
+      "unchanged": true
+    },
+    {
+      "path": "输入/题干.md",
+      "unchanged": true
+    },
+    {
+      "path": "输入/附件/国抽实施细则2024.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "输入/附件/许昌2024抽检采购.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "输入/附件/食品安全抽样检验管理办法2022.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "标准答案附件/D包粮食候选方案签发表.xlsx",
+      "unchanged": true
+    }
+  ],
+  "public_input_checks": [
+    {
+      "path": "题干.md",
+      "identical": true
+    },
+    {
+      "path": "附件/国抽实施细则2024.pdf",
+      "identical": true
+    },
+    {
+      "path": "附件/食品安全抽样检验管理办法2022.pdf",
+      "identical": true
+    },
+    {
+      "path": "附件/许昌2024抽检采购.pdf",
+      "identical": true
+    }
+  ]
+}

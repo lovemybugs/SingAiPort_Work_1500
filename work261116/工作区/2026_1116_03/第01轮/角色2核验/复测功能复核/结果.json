@@ -1,0 +1,430 @@
+[
+  {
+    "test": "B",
+    "changes": {
+      "B13": "一级"
+    },
+    "max_stations": 2,
+    "rows": [
+      {
+        "row": 20,
+        "subset": [
+          "不启动",
+          "不启动",
+          "不启动"
+        ],
+        "cost": 0,
+        "people": 0,
+        "feasible": "可行",
+        "optimal": "—"
+      },
+      {
+        "row": 21,
+        "subset": [
+          "启动",
+          "不启动",
+          "不启动"
+        ],
+        "cost": 1275,
+        "people": 30,
+        "feasible": "可行",
+        "optimal": "—"
+      },
+      {
+        "row": 22,
+        "subset": [
+          "不启动",
+          "启动",
+          "不启动"
+        ],
+        "cost": 1020,
+        "people": 15,
+        "feasible": "可行",
+        "optimal": "—"
+      },
+      {
+        "row": 23,
+        "subset": [
+          "不启动",
+          "不启动",
+          "启动"
+        ],
+        "cost": 1020,
+        "people": 15,
+        "feasible": "可行",
+        "optimal": "—"
+      },
+      {
+        "row": 24,
+        "subset": [
+          "启动",
+          "启动",
+          "不启动"
+        ],
+        "cost": 2295,
+        "people": 45,
+        "feasible": "可行",
+        "optimal": "优选（并列）"
+      },
+      {
+        "row": 25,
+        "subset": [
+          "启动",
+          "不启动",
+          "启动"
+        ],
+        "cost": 2295,
+        "people": 45,
+        "feasible": "可行",
+        "optimal": "优选（并列）"
+      },
+      {
+        "row": 26,
+        "subset": [
+          "不启动",
+          "启动",
+          "启动"
+        ],
+        "cost": 2040,
+        "people": 30,
+        "feasible": "可行",
+        "optimal": "—"
+      },
+      {
+        "row": 27,
+        "subset": [
+          "启动",
+          "启动",
+          "启动"
+        ],
+        "cost": 3315,
+        "people": 60,
+        "feasible": "不可行",
+        "optimal": "—"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "test": "C",
+    "changes": {
+      "B13": "一级",
+      "B14": "一级",
+      "B15": "一级"
+    },
+    "max_stations": 1,
+    "rows": [
+      {
+        "row": 20,
+        "subset": [
+          "不启动",
+          "不启动",
+          "不启动"
+        ],
+        "cost": 0,
+        "people": 0,
+        "feasible": "可行",
+        "optimal": "—"
+      },
+      {
+        "row": 21,
+        "subset": [
+          "启动",
+          "不启动",
+          "不启动"
+        ],
+        "cost": 1275,
+        "people": 30,
+        "feasible": "可行",
+        "optimal": "优选（并列）"
+      },
+      {
+        "row": 22,
+        "subset": [
+          "不启动",
+          "启动",
+          "不启动"
+        ],
+        "cost": 1275,
+        "people": 30,
+        "feasible": "可行",
+        "optimal": "—"
+      },
+      {
+        "row": 23,
+        "subset": [
+          "不启动",
+          "不启动",
+          "启动"
+        ],
+        "cost": 1275,
+        "people": 30,
+        "feasible": "可行",
+        "optimal": "—"
+      },
+      {
+        "row": 24,
+        "subset": [
+          "启动",
+          "启动",
+          "不启动"
+        ],
+        "cost": 2550,
+        "people": 60,
+        "feasible": "不可行",
+        "optimal": "—"
+      },
+      {
+        "row": 25,
+        "subset": [
+          "启动",
+          "不启动",
+          "启动"
+        ],
+        "cost": 2550,
+        "people": 60,
+        "feasible": "不可行",
+        "optimal": "—"
+      },
+      {
+        "row": 26,
+        "subset": [
+          "不启动",
+          "启动",
+          "启动"
+        ],
+        "cost": 2550,
+        "people": 60,
+        "feasible": "不可行",
+        "optimal": "—"
+      },
+      {
+        "row": 27,
+        "subset": [
+          "启动",
+          "启动",
+          "启动"
+        ],
+        "cost": 3825,
+        "people": 90,
+        "feasible": "不可行",
+        "optimal": "—"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "test": "B_资金2200",
+    "changes": {
+      "B13": "一级",
+      "B3": 2200
+    },
+    "max_stations": 2,
+    "rows": [
+      {
+        "row": 20,
+        "subset": [
+          "不启动",
+          "不启动",
+          "不启动"
+        ],
+        "cost": 0,
+        "people": 0,
+        "feasible": "可行",
+        "optimal": "—"
+      },
+      {
+        "row": 21,
+        "subset": [
+          "启动",
+          "不启动",
+          "不启动"
+        ],
+        "cost": 1275,
+        "people": 30,
+        "feasible": "可行",
+        "optimal": "—"
+      },
+      {
+        "row": 22,
+        "subset": [
+          "不启动",
+          "启动",
+          "不启动"
+        ],
+        "cost": 1020,
+        "people": 15,
+        "feasible": "可行",
+        "optimal": "—"
+      },
+      {
+        "row": 23,
+        "subset": [
+          "不启动",
+          "不启动",
+          "启动"
+        ],
+        "cost": 1020,
+        "people": 15,
+        "feasible": "可行",
+        "optimal": "—"
+      },
+      {
+        "row": 24,
+        "subset": [
+          "启动",
+          "启动",
+          "不启动"
+        ],
+        "cost": 2295,
+        "people": 45,
+        "feasible": "不可行",
+        "optimal": "—"
+      },
+      {
+        "row": 25,
+        "subset": [
+          "启动",
+          "不启动",
+          "启动"
+        ],
+        "cost": 2295,
+        "people": 45,
+        "feasible": "不可行",
+        "optimal": "—"
+      },
+      {
+        "row": 26,
+        "subset": [
+          "不启动",
+          "启动",
+          "启动"
+        ],
+        "cost": 2040,
+        "people": 30,
+        "feasible": "可行",
+        "optimal": "优选（并列）"
+      },
+      {
+        "row": 27,
+        "subset": [
+          "启动",
+          "启动",
+          "启动"
+        ],
+        "cost": 3315,
+        "people": 60,
+        "feasible": "不可行",
+        "optimal": "—"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "test": "B_同班44",
+    "changes": {
+      "B13": "一级",
+      "B4": 44
+    },
+    "max_stations": 2,
+    "rows": [
+      {
+        "row": 20,
+        "subset": [
+          "不启动",
+          "不启动",
+          "不启动"
+        ],
+        "cost": 0,
+        "people": 0,
+        "feasible": "可行",
+        "optimal": "—"
+      },
+      {
+        "row": 21,
+        "subset": [
+          "启动",
+          "不启动",
+          "不启动"
+        ],
+        "cost": 1275,
+        "people": 30,
+        "feasible": "可行",
+        "optimal": "—"
+      },
+      {
+        "row": 22,
+        "subset": [
+          "不启动",
+          "启动",
+          "不启动"
+        ],
+        "cost": 1020,
+        "people": 15,
+        "feasible": "可行",
+        "optimal": "—"
+      },
+      {
+        "row": 23,
+        "subset": [
+          "不启动",
+          "不启动",
+          "启动"
+        ],
+        "cost": 1020,
+        "people": 15,
+        "feasible": "可行",
+        "optimal": "—"
+      },
+      {
+        "row": 24,
+        "subset": [
+          "启动",
+          "启动",
+          "不启动"
+        ],
+        "cost": 2295,
+        "people": 45,
+        "feasible": "不可行",
+        "optimal": "—"
+      },
+      {
+        "row": 25,
+        "subset": [
+          "启动",
+          "不启动",
+          "启动"
+        ],
+        "cost": 2295,
+        "people": 45,
+        "feasible": "不可行",
+        "optimal": "—"
+      },
+      {
+        "row": 26,
+        "subset": [
+          "不启动",
+          "启动",
+          "启动"
+        ],
+        "cost": 2040,
+        "people": 30,
+        "feasible": "可行",
+        "optimal": "优选（并列）"
+      },
+      {
+        "row": 27,
+        "subset": [
+          "启动",
+          "启动",
+          "启动"
+        ],
+        "cost": 3315,
+        "people": 60,
+        "feasible": "不可行",
+        "optimal": "—"
+      }
+    ],
+    "errors": []
+  }
+]

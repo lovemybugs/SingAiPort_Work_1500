@@ -1,0 +1,3 @@
+convert /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/追加改参输入/B首批110人.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/追加改参重算/B首批110人.xlsx using filter : Calc MS Excel 2007 XML
+convert /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/追加改参输入/C4000及140人.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/追加改参重算/C4000及140人.xlsx using filter : Calc MS Excel 2007 XML
+Warning: failed to launch javaldx - java may not function correctly

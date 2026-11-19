@@ -1,0 +1,70 @@
+[
+  {
+    "文件": "01_2022入河排污口论证报告.pdf",
+    "SHA256": "4339dd9cd368cab077807bc161c898899739c9c31708dee7a4dca16cfbd251f2",
+    "来源": "https://www.fjsx.gov.cn/zwgk/hjbh/hjjg/zdpwdw/202202/P020220215591137423696.pdf",
+    "用途": "工程、源强、功能目标、旧口去向、限设区、常规容量和模型",
+    "字节": 8978997,
+    "页数": 124
+  },
+  {
+    "文件": "02_2023补充更正说明.docx",
+    "SHA256": "0bf06b27215ee69793efeded15ece30baaf4dd89f5c6cd91d6dd822628f9c2e1",
+    "来源": "https://www.fjsx.gov.cn/zwgk/hjbh/hjjg/zdpwdw/202306/P020230613381831762242.docx",
+    "用途": "2023 SO4源强、监测、水文、预测及申请范围",
+    "字节": 3326889,
+    "段落": 151,
+    "表格": 9,
+    "原件批注文件": []
+  },
+  {
+    "文件": "03_2023变更申请书.docx",
+    "SHA256": "8ee00a5741226d9eb4edc05055c4e163f99b7d2df22ecd02adea79813b06035f",
+    "来源": "https://www.fjsx.gov.cn/zwgk/hjbh/hjjg/zdpwdw/202306/P020230619349858224702.docx",
+    "用途": "申请控制上限及申请状态",
+    "字节": 249295,
+    "段落": 73,
+    "表格": 3,
+    "原件批注文件": []
+  },
+  {
+    "文件": "04_福建省入河排污口布局规划正文.pdf",
+    "SHA256": "7ecb496c89c16655c30affba14bb06199ddb0b0b481d95a0a6a9a15e3631fb1e",
+    "来源": "https://slt.fujian.gov.cn/xxgk/ghjh/zcqfzgh/201809/P020180903636627091050.zip",
+    "用途": "严格限制区前置门槛与削老增新条件",
+    "字节": 16409316,
+    "页数": 186
+  },
+  {
+    "文件": "05_福建省入河排污口布局规划附表附图.pdf",
+    "SHA256": "63bf1a3aa733c25bf922be0a3e3b39563beba4fd7ad3190eaf82bb77c18e8a47",
+    "来源": "https://slt.fujian.gov.cn/xxgk/ghjh/zcqfzgh/201809/P020180903636627091050.zip",
+    "用途": "序号346空间落位及严格限制类别",
+    "字节": 9764955,
+    "页数": 88
+  },
+  {
+    "文件": "06_HJ2.3-2018.pdf",
+    "SHA256": "acae0afdd264950e8c39d5c7fcc17ca842e9a8c6901f77b7389f570bc7ce97b9",
+    "来源": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/pjjsdz/201810/W020260605548635578058.pdf",
+    "用途": "混合段与E.35/E.37、模型条件",
+    "字节": 824420,
+    "页数": 53
+  },
+  {
+    "文件": "07_GB3838-2002.pdf",
+    "SHA256": "fdd26799ac2bb1d29b1d5bbba25b701dbc8a8ceb38767195b72074841dd28b98",
+    "来源": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/shjbh/shjzlbz/200206/W020061027509896672057.pdf",
+    "用途": "III/II目标及SO4专项参照性质",
+    "字节": 553100,
+    "页数": 12
+  },
+  {
+    "文件": "08_GB18918-2002原版.pdf",
+    "SHA256": "b74bc460536e4aa61dab8fca761b45a86069b26a02015dd3cc2f8d64be423e8e",
+    "来源": "https://english.mee.gov.cn/Resources/standards/water_environment/Discharge_standard/200710/W020061027518964575034.pdf",
+    "用途": "A/B限值、温度边界及TP建设时段",
+    "字节": 249303,
+    "页数": 12
+  }
+]

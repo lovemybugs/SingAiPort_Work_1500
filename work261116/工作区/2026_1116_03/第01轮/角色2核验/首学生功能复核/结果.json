@@ -1,0 +1,71 @@
+[
+  {
+    "test": "A",
+    "changes": {
+      "B5": 2
+    },
+    "values": {
+      "B10": 3060,
+      "D10": 45,
+      "F10": "是",
+      "H10": 0,
+      "J10": 0,
+      "B27": 3,
+      "B28": "全部；"
+    },
+    "errors": [],
+    "lo": "convert /root/Work/work261116/工作区/2026_1116_03/第01轮/角色2核验/首学生功能复核/A/改参副本.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第01轮/角色2核验/首学生功能复核/A/重算/改参副本.xlsx using filter : Calc MS Excel 2007 XML\n"
+  },
+  {
+    "test": "C",
+    "changes": {
+      "B6": 1,
+      "B7": 1
+    },
+    "values": {
+      "B10": 3825,
+      "D10": 90,
+      "F10": "否",
+      "H10": 675,
+      "J10": 35,
+      "B27": 1,
+      "B28": "仅大目湾；"
+    },
+    "errors": [],
+    "lo": "convert /root/Work/work261116/工作区/2026_1116_03/第01轮/角色2核验/首学生功能复核/C/改参副本.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第01轮/角色2核验/首学生功能复核/C/重算/改参副本.xlsx using filter : Calc MS Excel 2007 XML\n"
+  },
+  {
+    "test": "B_资金2200",
+    "changes": {
+      "D9": 2200
+    },
+    "values": {
+      "B10": 3315,
+      "D10": 60,
+      "F10": "否",
+      "H10": 1115,
+      "J10": 5,
+      "B27": 2,
+      "B28": "工业园+西周；"
+    },
+    "errors": [],
+    "lo": "convert /root/Work/work261116/工作区/2026_1116_03/第01轮/角色2核验/首学生功能复核/B_资金2200/改参副本.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第01轮/角色2核验/首学生功能复核/B_资金2200/重算/改参副本.xlsx using filter : Calc MS Excel 2007 XML\n"
+  },
+  {
+    "test": "B_同班44",
+    "changes": {
+      "F9": 44
+    },
+    "values": {
+      "B10": 3315,
+      "D10": 60,
+      "F10": "否",
+      "H10": 165,
+      "J10": 16,
+      "B27": 2,
+      "B28": "工业园+西周；"
+    },
+    "errors": [],
+    "lo": "convert /root/Work/work261116/工作区/2026_1116_03/第01轮/角色2核验/首学生功能复核/B_同班44/改参副本.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第01轮/角色2核验/首学生功能复核/B_同班44/重算/改参副本.xlsx using filter : Calc MS Excel 2007 XML\n"
+  }
+]

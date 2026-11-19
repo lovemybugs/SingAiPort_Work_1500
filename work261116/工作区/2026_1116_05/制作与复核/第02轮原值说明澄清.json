@@ -1,0 +1,14 @@
+{
+  "sha256": "ac04e3b13dd04615e270b1ebce6ec128f851b7a8d575dc5aea4c64a13f902c80",
+  "changed_parts": [
+    "xl/worksheets/sheet1.xml",
+    "xl/worksheets/sheet13.xml",
+    "xl/worksheets/sheet14.xml"
+  ],
+  "change": "仅原值说明表头及使用说明澄清；全部公式和缓存原样保留",
+  "changed_cells": [
+    "签发说明!B3",
+    "签发汇总!M1",
+    "单项变更校验!H1"
+  ]
+}

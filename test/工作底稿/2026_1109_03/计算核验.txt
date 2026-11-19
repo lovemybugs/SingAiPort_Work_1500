@@ -1,0 +1,3 @@
+{'self_execution': 91.09694862881422, 'third_execution': 99.32230823363828, 'third_budget_ratio': 90.26990725935401, 'funding_arrival': 90.88583306683724, 'olympic_perperson_2021': 5.3098, 'olympic_perperson_2022': 8.391304347826088, 'olympic_unit_growth': 58.03428279457019, 'olympic_spending_growth': 45.39154017100455, 'fitness_perday_2021': 8.705555555555556, 'fitness_perday_2022_self': 10.3774, 'fitness_unit_growth': 19.20433950223357}
+(Fraction(23, 30), -1196)
+[(46, 828, 1196)]

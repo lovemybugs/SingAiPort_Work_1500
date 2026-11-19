@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<!--#include file="include/head.html"-->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="keywords" content="Powered By ZhiHuiWang"/>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
+<meta name="description" content="Powered By ZhiHuiWang"/>
+<meta content="no-cache" http-equiv="Pragma"/>
+<meta http-equiv="Expires" content="0"/>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>易智环</title>
+<link rel="icon" href="/static/modules/cmsfront/themes/favicon.ico" type="image/x-icon">
+<script src="/global.min.js?ctx=/"></script>
+<script src="/static/jquery/jquery-1.12.4.min.js"></script>
+<script src="/static/jquery/jquery-migrate-1.4.1.min.js"></script>
+<script src="/static/modules/cmsfront/themes/cn/js/jquery-3.3.1.min.js"></script>
+<script type="text/javascript" src="/static/modules/cmsfront/themes/cn/js/whir.js"></script>
+<link href="/static/modules/cmsfront/themes/cn/css/css_whir.css" rel="stylesheet" type="text/css" />
+<link href="/static/modules/cmsfront/themes/cn/css/style.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="/static/modules/cmsfront/themes/cn/css/animate.css">
+<script type="text/javascript" src="/static/modules/cmsfront/themes/cn/js/jquery.flipster.js"></script>
+<link rel="stylesheet" href="/static/modules/cmsfront/themes/cn/js/jquery.flipster.css">
+<script type="text/javascript" src="/static/modules/cmsfront/themes/cn/js/vue.js"></script>
+<link rel="stylesheet" type="text/css" href="/static/modules/cmsfront/themes/cn/css/style1.css">
+<script src="/static/modules/cmsfront/themes/cn/js/slick/slick.js"></script>
+<link rel="stylesheet" href="/static/modules/cmsfront/themes/cn/js/slick/slick.css">
+
+<!--[if lt IE 9]>
+<script type="text/javascript" src="/static/modules/cmsfront/themes/cn/js/respond.js"></script>
+<script type="text/javascript" src="/static/modules/cmsfront/themes/cn/js/html5shiv.v3.72.min.js"></script>
+<![endif]-->
+
+    <!--禁用F12调试-->
+    <script type="text/javascript">
+        document.onkeydown = document.onkeyup = document.onkeypress = function (event) {
+            var e = event || window.event || arguments.callee.caller.arguments[0];
+            if (e && e.keyCode == 123) {
+                e.returnValue = false;
+                return (false);
+            }
+        }
+
+        // 防止鼠标右键浏览器‘检查’操作
+        setInterval(function () {
+            var d = new Date();
+            debugger;
+            if (new Date() - d > 10) {
+                window.location = "about:blank";
+            }
+        }, 100);
+
+        // 禁止右键
+        document.oncontextmenu = function () { return false; };
+    </script>
+
+<!--分页搜索-->
+<script type="text/javascript">
+    function pageNoChange(id){
+        var url = $("#"+id).attr("data-url");
+        if (url==null || url==""){
+            return false;
+        }
+        var value = $("#"+id).val();
+        if (value==null || value==""){
+            return false;
+        }
+        window.location.href=url+"pageNo="+value;
+    }
+</script>
+
+<script>
+    var _hmt = _hmt || [];
+    (function() {
+        var hm = document.createElement("script");
+        hm.src = "https://hm.baidu.com/hm.js?1f88bd04dc9147bba0079aee5bd42283";
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(hm, s);
+    })();
+</script></head>
+
+<body>
+<!--#include file="include/top.html"-->
+<div class="top">
+  <div class="auto-1720">
+    <div class="logo"><a href="/"><img src="/static/modules/cmsfront/themes/cn/uploadfiles/image/logo.png" alt="" /></a></div>
+    <ul class="ul clearfix">
+      <li class="">
+          <a href="/">首页</a>
+
+
+      </li>
+
+      <li class="">
+
+          <a href="/list-1001">关于我们</a>
+
+      </li>
+
+      <li class="">
+
+          <a href="/list-1002">资讯动态</a>
+
+      </li>
+
+      <li class="">
+
+          <a href="/list-1003">解决方案</a>
+
+      </li>
+
+      <li class="">
+
+          <a href="/list-1004">项目案例</a>
+
+      </li>
+
+      <li class="">
+
+          <a href="/list-1005">知识讲堂</a>
+
+          <div class="sub">
+            <dl>
+              <dd><a href="/list-1005001" class="">环保课堂</a></dd>
+              <dd><a href="/list-1005002" class="">政策法规</a></dd>
+            </dl>
+          </div>
+      </li>
+
+      <li class="">
+
+          <a href="/list-1006">在线咨询</a>
+
+          <div class="sub">
+            <dl>
+              <dd><a href="/list-1006001" class="">常见问题</a></dd>
+              <dd><a href="/list-1006002" class="">在线留言</a></dd>
+            </dl>
+          </div>
+      </li>
+
+      <li class="">
+
+          <a href="/list-1007">公示公告</a>
+
+          <div class="sub">
+            <dl>
+              <dd><a href="/list-1007001" class="">平台公告</a></dd>
+              <dd><a href="/list-1007002" class="">环保公示</a></dd>
+            </dl>
+          </div>
+      </li>
+
+</ul>
+<div class="top-right">
+  <div class="open-menu inner"><i></i></div>
+  <a href="/register" id="topRegister" target="_blank" class="register inner">注册</a>
+  <a href="/login" id="topLogin" target="_blank" class="login inner">登录</a>
+  <a href="/enterprise/index" id="topPerson" class="center inner hide">个人中心</a>
+  <div class="top-search inner">
+    <div class="open-search"></div>
+    <div class="search">
+      <input type="text" placeholder="请输入关键词" value="">
+      <div class="btn"></div>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+<div class="kefu">
+  <a target="_blank" rel="nofollow"></a>
+  <div class="kf-qr"><img src="/static/modules/cmsfront/themes/cn/uploadfiles/image/qrcode.png" alt=""></div>
+</div>
+
+<script>
+    // main.top();
+    $('.top li').hover(
+        function() {
+            $(this).find('.sub').stop().slideDown()
+        },
+        function() {
+            $(this).find('.sub').stop().slideUp()
+        }
+    )
+
+    $('.open-menu').click(function() {
+        $(this).toggleClass('active')
+        if($(this).hasClass('active')) {
+            $('.top ul').addClass('show')
+        } else {
+            $('.top ul').removeClass('show')
+        }
+    })
+    $('.index-solution').remove()
+
+    if (/(iPhone|iPad|iPod|iOS|Android)/i.test(navigator.userAgent)) {
+        // 移动端
+        var url = 'https://work.weixin.qq.com/kfid/kfc1e40ab677790a516'
+        $('.kefu a').attr('href', url)
+    } else {
+        // pc端
+        $('.kefu').hover(
+            function() {
+                $('.kefu .kf-qr').fadeIn()
+            },
+            function() {
+                $('.kefu .kf-qr').fadeOut()
+            }
+        )
+    }
+
+    $('.open-search').click(function() {
+        $(this).parent().toggleClass('active')
+        $(this).parent().find('.search').fadeToggle()
+    })
+
+    $('.top-search .btn').click(function() {
+        window.location.href = '/search?keyword=' + $('.top-search input').val()
+    })
+
+    if($(window).width() < 1024) {
+        $('.top li').each(function() {
+            if($(this).find('.sub').length > 0) {
+                $(this).children('a').removeAttr('href')
+            }
+        })
+    }
+
+    checkUserLogin();
+    function checkUserLogin(){
+        $.ajax({
+            type: 'POST',
+            url: "/check_user_login",
+            dataType: 'json',
+            async: false,
+            success: function(res){
+                if (res.code==200){
+                  $("#topRegister").addClass("hide");
+                  $("#topLogin").addClass("hide");
+                  $("#topPerson").removeClass("hide");
+                }else if (res.code==202){
+                    $("#topRegister").removeClass("hide");
+                    $("#topLogin").removeClass("hide");
+                    $("#topPerson").addClass("hide");
+                }else{
+                    layer.msg(res.msg,{icon:0});
+                }
+            }
+        });
+    }
+</script>
+       <!--#include file="include/banner.html"-->
+<div class="banner">
+        <div class="pic pc">
+            <img src="https://rx1.obs.cidc-rp-2000.joint.cmecloud.cn/userfiles/fileupload/202202/1494597465419468800.jpg" alt="">
+            <!--HTML--><div class="content"><div class="auto-1400"><div class="inner"><div class="tit1">知识讲堂</div><div class="tit2">Knowledge lecture hall</div></div></div></div>
+        </div>
+        <div class="pic wap"><img src="https://rx1.obs.cidc-rp-2000.joint.cmecloud.cn/userfiles/fileupload/202202/1494597511728779264.jpg" alt=""></div>
+</div><!--#include file="include/menu.html"-->
+<div class="menu">
+    <div class="auto-1400">
+        <div class="location">
+            <a href="/">首页</a>
+                    · <a href="/list-2000">知识讲堂</a>
+            · <a href="/list-2000002">知识广场</a>
+        </div>
+    </div>
+</div>
+<div class="policy-detail">
+	<div class="auto-1400">
+		<div class="title">固定式内燃机大气污染物排放标准</div>
+		<div class="date">2013-12-26</div>
+		<ul class="ul label clearfix">
+			<li><span>文件分类</span>环境标准/地方标准</li>
+			<li><span>起草单位</span>北京市环境保护科学研究院 国电环境保护研究院</li>
+			<li><span>文件编号</span>DB11/1056-2013</li>
+			<li><span>适用区域</span>北京市</li>
+			<li><span>发布日期</span>2013-12-26</li>
+			<li><span>是否有效</span>有效</li>
+			<li><span>实施日期</span>2014-01-01</li>
+			<li><span>适用行业</span>全部行业</li>
+			<li><span>发布部门</span>北京市质量技术监督局 北京市环境保护局</li>
+		</ul>
+		<div class="content">
+			<!--HTML--><p>本标准为全文强制。<br/>
+本标准按照GB/T 1.1-2009 给出的规则起草。<br/>
+本标准由北京市环境保护局提出并归口。<br/>
+本标准由北京市人民政府于2013 年12月26 日批准。<br/>
+本标准由北京市环境保护局组织实施。<br/>
+本标准起草单位：北京市环境保护科学研究院、国电环境保护研究院。<br/>
+本标准主要起草人：闫静、王军玲、朱法华、宋光武、罗志云、尤一安、钟连红、刘智、薛亦峰、段晶晶。<br/>
+</p>
+		</div>
+		<div class="func clearfix">
+			<div class="collect">0</div>
+			<div class="like">0</div>
+			<div class="view">426·浏览</div>
+		</div>
+		<div class="file">
+			<div class="subtit">附件</div>
+			<ul class="ul file-list">
+					<li class="clearfix">
+						<div class="tit dot">1020201_2013-12-26_固定式内燃机大气污染物排放标准_DB11+1056-2013.pdf</div>
+						<div class="btn-box">
+							<a href="javascript:void(0);" onclick="previewFile('1592090685265027073')" rel="nofollow" class="open"></a>
+							<a href="javascript:void(0);" onclick="downLoadFile('1592090685265027073')" class="download"></a>
+						</div>
+					</li>
+
+				<!--<li class="clearfix">-->
+					<!--<div class="tit dot">2021年大宗固体废弃物综合利用示范基地名单</div>-->
+					<!--<div class="btn-box">-->
+						<!--<a href="./uploadfiles/video/test.pdf" target="_blank" rel="nofollow" class="open"></a>-->
+						<!--<a href="./uploadfiles/video/test.pdf" target="_blank" download class="download"></a>-->
+					<!--</div>-->
+				<!--</li>-->
+				<!--<li class="clearfix">-->
+					<!--<div class="tit dot">2021年大宗固体废弃物综合利用骨干企业名单</div>-->
+					<!--<div class="btn-box">-->
+						<!--<a href="./uploadfiles/video/test.pdf" target="_blank" rel="nofollow" class="open"></a>-->
+						<!--<a href="./uploadfiles/video/test.pdf" target="_blank" download class="download"></a>-->
+					<!--</div>-->
+				<!--</li>-->
+			</ul>
+		</div>
+		<!--<div class="nav-box clearfix">-->
+			<!--<div class="prev"><a href="#" class="dot">上一条：浙江仁欣环科院有限责任公司 2019年度全体员工礼仪培训大会</a></div>-->
+			<!--<div class="next"><a href="#" class="dot">下一条：浙江仁欣环科院有限责任公司设立企业慈善基金</a></div>-->
+		<!--</div>-->
+		<a class="back" href="/list-2000002">返回列表</a>
+	</div>
+</div>
+
+<!--#include file="include/bottom.html"-->
+<div class="bottom">
+    <div class="auto-1400">
+        <div class="bottom-top">
+            <div class="logo"><a href="/"><img src="/static/modules/cmsfront/themes/cn/uploadfiles/image/logo.png" alt="" /></a></div>
+<!--            <div class="text">助你快速解决<br>环保行业的各种问题</div>-->
+            <div class="text">让环保管理更简单</div>
+            <ul class="ul ul1 clearfix">
+                        <li><a href="/list-1001">关于我们</a></li>
+                        <li><a href="/list-1002">资讯动态</a></li>
+                        <li><a href="/list-1003">解决方案</a></li>
+                        <li><a href="/list-1004">项目案例</a></li>
+                        <li><a href="/list-1005">知识讲堂</a></li>
+                        <li><a href="/list-1006">在线咨询</a></li>
+                        <li><a href="/list-1007">公示公告</a></li>
+                <!--<li><a href="#">关于我们</a></li>-->
+                <!--<li><a href="./news.shtml">资讯动态</a></li>-->
+                <!--<li><a href="./solution.shtml">解决方案</a></li>-->
+                <!--<li><a href="./case.shtml">项目案例</a></li>-->
+                <!--<li><a href="./course.shtml">知识讲堂</a></li>-->
+                <!--<li><a href="./question.shtml">在线咨询</a></li>-->
+                <!--<li><a href="#">公告公示</a></li>-->
+            </ul>
+
+            <div class="right wap">
+                    <!--HTML--><p style="margin-top: 10px;"><span style="font-size: 20px;">免费服务热线</span></p><p style="margin-top: 10px;"><span style="font-size: 20px;">0574-55000367</span></p>
+            </div>
+            <div class="qr-box">
+                    <dd>
+                        <div class="qrcode"><img src="https://rx1.obs.cidc-rp-2000.joint.cmecloud.cn/userfiles/fileupload/202210/1578946785702326272.jpg" alt="" /></div>
+                        <div class="txt">易智环小程序</div>
+                    </dd>
+                    <dd>
+                        <div class="qrcode"><img src="https://rx1.obs.cidc-rp-2000.joint.cmecloud.cn/userfiles/fileupload/202210/1578555889659883520.jpg" alt="" /></div>
+                        <div class="txt">官方微信公众号</div>
+                    </dd>
+
+            </div>
+        </div>
+        <div class="bottom-bottom clearfix">
+            <div class="left">
+                <ul class="ul ul2">
+                    <li><a href="/list-1009003">友情链接</a></li> · <li><a href="/list-1009004">网站地图</a></li> · <li><a href="/list-1009005">法律声明</a></li>
+                </ul>
+                <div class="copyright">
+                    <!--HTML--><p>Copyright © 2023 浙江仁欣环科院有限责任公司 &nbsp; All Rights Reserved. <img src="https://rx1.obs.cidc-rp-2000.joint.cmecloud.cn/userfiles/system/images/20250324/备案图标_$1742807310528026158.png" width="20" height="20" border="0" vspace="0" title="" alt="" style="width: 20px; height: 20px;"/>&nbsp;<a href="https://beian.mps.gov.cn/#/query/webSearch?code=33020302001820" rel="noreferrer" target="_blank">浙公网安备33020302001820号</a> &nbsp;<a href="//beian.miit.gov.cn/" rel="nofollow" target="_blank">浙ICP备18055521号-4</a> Designed By <a href="https://www.wanhu.com.cn/" rel="nofollow" target="_blank">Wanhu</a></p>
+                    <!--Copyright © 2022 浙江仁欣环科院有限责任公司   All Rights Reserved. <a href="//beian.miit.gov.cn/" rel="nofollow" target="_blank">浙ICP备18055521号</a>. Designed By <a href="https://www.wanhu.com.cn/" rel="nofollow" target="_blank">Wanhu</a>-->
+                </div>
+            </div>
+            <div class="right pc">
+                    <!--HTML--><p style="margin-top: 10px;"><span style="font-size: 20px;">免费服务热线</span></p><p style="margin-top: 10px;"><span style="font-size: 20px;">0574-55000367</span></p>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    jQuery.each(jQuery("img"), function(i, n){
+        jQuery(n).on("error",function(){
+             n.src = '/static/modules/cmsfront/themes/cn/uploadfiles/nopic.jpg';
+        });
+        n.src = n.src;
+    });
+    $('.category li').click(function() {
+        $('.category li').removeClass('aon')
+        $(this).addClass('aon')
+    })
+</script>
+<script>
+    function previewFile(id) {
+        $.ajax({
+            type: 'POST',
+            url: "/ajax/file/preview_url",
+            data: {id:id},
+            success: function(res){
+                if (res.code==200){
+                    window.open(res.data,"_blank");
+                }else{
+                    layer.msg(res.msg,{icon:0});
+                }
+            }
+        });
+    }
+
+    function downLoadFile(id) {
+        // 创建form，发请求
+        var temp = document.createElement("form");
+        temp.action = '/ajax/file/download?id='+id;
+        temp.method = "post";
+        temp.style.display = "none";
+        document.body.appendChild(temp);
+        temp.submit();
+        //下载完成就删掉form标签
+        document.body.removeChild(temp);
+    }
+</script>
+</body>
+
+</html>

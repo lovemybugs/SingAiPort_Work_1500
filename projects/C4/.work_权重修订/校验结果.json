@@ -1,0 +1,12 @@
+{
+  "destination": "/workspace/C4/题目收集/2026_1024_03",
+  "criteria": 33,
+  "total": 100,
+  "old_score": 57,
+  "retrospective_score": 46,
+  "source_sha256": "ea43322668e4b8f636461f5d7e2b40da1b9e6691e6428bd6b3d9ab057d851930",
+  "new_sha256": "2a8c7d15ee587c67a95f452053ec806db8d47878428330760714b7f44c7a4cec",
+  "all_other_fields_identical": true,
+  "passing_conditions_identical": true,
+  "attachments_identical": true
+}

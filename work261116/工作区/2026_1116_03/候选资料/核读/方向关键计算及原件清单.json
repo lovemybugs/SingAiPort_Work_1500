@@ -1,0 +1,174 @@
+{
+  "original_materials": [
+    {
+      "path": "/root/Work/work261116/工作区/2026_1116_03/候选资料/原件/象山消防规划.pdf",
+      "pages": 138,
+      "bytes": 5870800,
+      "sha256": "ed964888d4d5d2cf7a71859833b6598149e26efdfafce4c852d4d0a0ae44856a"
+    },
+    {
+      "path": "/root/Work/work261116/工作区/2026_1116_03/候选资料/角色2检索/城市消防站建设标准.pdf",
+      "pages": 77,
+      "bytes": 4412714,
+      "sha256": "ac7760d42e0c2a3d93ed4e841135f2e8cf12395ebb4cc128cbf95c749bbebea1"
+    },
+    {
+      "path": "/root/Work/work261116/工作区/2026_1116_03/候选资料/角色2检索/城市消防规划规范_公开转载.pdf",
+      "pages": 37,
+      "bytes": 1703212,
+      "sha256": "760131680f17524d4db1b0f5a12eff19a57c2c96619fea804f913530a03ad12d"
+    }
+  ],
+  "independent_count": 3,
+  "deduplicated_pages": 252,
+  "investment_sum": 10260,
+  "scenarios": {
+    "A": {
+      "grades": [
+        2,
+        2,
+        2
+      ],
+      "cars": [
+        2,
+        2,
+        2
+      ],
+      "people": [
+        15,
+        15,
+        15
+      ],
+      "cost": [
+        1020,
+        1020,
+        1020
+      ],
+      "full": [
+        6,
+        45,
+        3060
+      ],
+      "additional": [
+        0,
+        0
+      ],
+      "optimal": [
+        {
+          "selected": [
+            "大目湾",
+            "工业园",
+            "西周"
+          ],
+          "cost": 3060,
+          "people": 45,
+          "objective": [
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    "B": {
+      "grades": [
+        1,
+        2,
+        2
+      ],
+      "cars": [
+        5,
+        2,
+        2
+      ],
+      "people": [
+        30,
+        15,
+        15
+      ],
+      "cost": [
+        1275,
+        1020,
+        1020
+      ],
+      "full": [
+        9,
+        60,
+        3315
+      ],
+      "additional": [
+        165,
+        5
+      ],
+      "optimal": [
+        {
+          "selected": [
+            "大目湾",
+            "西周"
+          ],
+          "cost": 2295,
+          "people": 45,
+          "objective": [
+            2,
+            1
+          ]
+        },
+        {
+          "selected": [
+            "大目湾",
+            "工业园"
+          ],
+          "cost": 2295,
+          "people": 45,
+          "objective": [
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    "C": {
+      "grades": [
+        1,
+        1,
+        1
+      ],
+      "cars": [
+        5,
+        5,
+        5
+      ],
+      "people": [
+        30,
+        30,
+        30
+      ],
+      "cost": [
+        1275,
+        1275,
+        1275
+      ],
+      "full": [
+        15,
+        90,
+        3825
+      ],
+      "additional": [
+        675,
+        35
+      ],
+      "optimal": [
+        {
+          "selected": [
+            "大目湾"
+          ],
+          "cost": 1275,
+          "people": 30,
+          "objective": [
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  }
+}

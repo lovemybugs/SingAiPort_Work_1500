@@ -1,0 +1,26 @@
+{
+  "Q_geometry": 51.369801,
+  "Lm": 4360.126088889701,
+  "500_recent": 95.6459573134688,
+  "500_future": 101.2919146269376,
+  "6000_unbounded_near": 93.25969497476434,
+  "6000_unbounded_opposite": 92.16116534473699,
+  "unbounded_mass_fraction": 0.6353957921635117,
+  "cosine_near": 94.52843711239674,
+  "cosine_opposite": 94.48391944700315,
+  "cosine_mean": 94.50617827936459,
+  "fully_mixed_ignore_Qp_recent": 92.25308041153866,
+  "fully_mixed_ignore_Qp_future": 94.50616082307731,
+  "fully_mixed_with_Qp_recent": 92.12853661082973,
+  "fully_mixed_with_Qp_future": 94.29370951324172,
+  "credits_kg_d": [
+    20.0,
+    6.0,
+    1.0
+  ],
+  "volume_caps_m3d": [
+    400,
+    1200,
+    2000
+  ]
+}

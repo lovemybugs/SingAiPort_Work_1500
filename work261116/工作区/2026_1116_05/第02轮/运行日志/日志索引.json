@@ -1,0 +1,53 @@
+{
+  "source": "/root/.codex/sessions/2026/11/16/rollout-2026-11-16T22-34-13-01a1e4c7-aacc-7722-aada-a1c506ebf574.jsonl",
+  "copied_to": "/root/Work/work261116/工作区/2026_1116_05/第02轮/运行日志/学生完整原始日志.jsonl",
+  "session_id": "01a1e4c7-aacc-7722-aada-a1c506ebf574",
+  "parent_id": "01a1e48b-3be6-7923-b426-bf2ed35135f6",
+  "agent_path": "/root/maker/student_round02",
+  "sha256": "47416ba2fedb0d9832e810b7df321175fcfbcd3cba04e076ef24be2b68510c90",
+  "first_timestamp": "2026-11-16T14:34:13.078Z",
+  "last_timestamp": "2026-11-16T14:45:58.105Z",
+  "line_count": 381,
+  "turn_contexts": [
+    {
+      "timestamp": "2026-11-16T14:34:14.342Z",
+      "ordinal": 9,
+      "type": "turn_context",
+      "payload": {
+        "turn_id": "01a1e4c7-aad0-7e30-bbe7-a34a0b9a44f8",
+        "root_turn_id": "01a1e47c-7adb-7181-988d-74faac21cf72",
+        "disabled_plugin_ids": [],
+        "cwd": "/root/Work/work261116",
+        "approval_policy": "never",
+        "approvals_reviewer": "user",
+        "permission_profile": {
+          "type": "disabled"
+        },
+        "active_permission_profile": {
+          "id": ":danger-full-access"
+        },
+        "model": "gpt-6-luna",
+        "comp_hash": "3000",
+        "collaboration_mode": {
+          "mode": "default",
+          "settings": {
+            "model": "gpt-6-luna",
+            "reasoning_effort": "high",
+            "developer_instructions": null
+          }
+        },
+        "multi_agent_version": "v2",
+        "realtime_active": false,
+        "cyber_access_program": "standard",
+        "effort": "high",
+        "summary": "none",
+        "sandbox_policy": {
+          "type": "danger-full-access"
+        }
+      }
+    }
+  ],
+  "response_item_count": 169,
+  "outer_call_count": 42,
+  "audit_status": "原样完整留存，访问与代理行为有效性由角色2逐条审核；未将工具次数当决策轮数。"
+}

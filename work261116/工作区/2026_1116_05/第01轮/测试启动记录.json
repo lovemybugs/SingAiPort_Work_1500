@@ -1,0 +1,24 @@
+{
+  "start_request_local": "2026-11-16T21:43:04.557895+08:00",
+  "parent_id": "01a1e48b-3be6-7923-b426-bf2ed35135f6",
+  "planned_agent": "/root/maker/student_round01",
+  "requested_model": "gpt-6-luna",
+  "requested_effort": "high",
+  "fork_turns": "none",
+  "isolation": "共享环境，独立目录与明示访问范围，不构成工具级或物理隔离；须全日志审计",
+  "speed": "工具无入口；环境fast与标准速度要求不符；实际session配置待日志核验",
+  "student_session_id": "01a1e499-0296-7131-a048-a46836d3741c",
+  "student_source_log": "/root/.codex/sessions/2026/11/16/rollout-2026-11-16T21-43-15-01a1e499-0296-7131-a048-a46836d3741c.jsonl",
+  "actual_first_turn_context": {
+    "model": "gpt-6-luna",
+    "effort": "high",
+    "service_tier": "日志此字段未提供；环境fast已知"
+  },
+  "actual_thread_settings": {
+    "model": "gpt-6-luna",
+    "effort": "high",
+    "service_tier": "priority",
+    "source": "学生原始JSONL第11行event_msg.thread_settings_applied",
+    "standard_speed": "priority与标准速度映射未核实；另保留根config fast不符合要求事实"
+  }
+}

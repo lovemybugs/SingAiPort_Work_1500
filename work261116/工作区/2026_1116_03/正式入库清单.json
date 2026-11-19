@@ -1,0 +1,55 @@
+{
+  "saved_at_utc": "2026-11-16T14:39:20.376884+00:00",
+  "selected_round": 1,
+  "selected_score": 70,
+  "round2_score": 79,
+  "invalid_trial_score_excluded": 64,
+  "default_below_60_gate_met": false,
+  "saved_by_explicit_user_override": true,
+  "title": "象山县近期消防站建设任务书修订与分期启动安排",
+  "formal_directory": "/root/Work/work261116/题目收集/2026_1116_03",
+  "criteria": 27,
+  "points": 100,
+  "pdf_pages": {
+    "城市消防站建设标准_建标152-2017.pdf": 77,
+    "城市消防规划规范_GB51080-2015_公开转载.pdf": 37,
+    "象山县消防专项规划_2021报批说明书.pdf": 138
+  },
+  "formula_count": 341,
+  "frozen_md_sha256": "7d8de4513f8018d5469d0e3587c70920a8a53e5e31e2f59efadb86798fdcd6f1",
+  "candidate_md_sha256": "796bf14973d0efa0aa987b7342417b6a13d84b74e3480948f8bbd7078c969e6f",
+  "formal_md_sha256": "081d83f7a6d3e5ee991e2c099f6301c1254c2c5719148fd601c16e091b2080ca",
+  "path_change_only_between_candidate_and_formal": true,
+  "files": [
+    {
+      "path": "出题记录.md",
+      "bytes": 7156,
+      "sha256": "f34788a4818c8a82ff9936582ac87329d936a44f17d0cd59f71e2d757d022275"
+    },
+    {
+      "path": "标准答案附件/象山县近期消防建设会审工作簿.xlsx",
+      "bytes": 29395,
+      "sha256": "be82aba7fb39675d990893aa1596b8e5bfcf2e3238c784f3675cd308257a2fd3"
+    },
+    {
+      "path": "附件/城市消防站建设标准_建标152-2017.pdf",
+      "bytes": 4412714,
+      "sha256": "ac7760d42e0c2a3d93ed4e841135f2e8cf12395ebb4cc128cbf95c749bbebea1"
+    },
+    {
+      "path": "附件/城市消防规划规范_GB51080-2015_公开转载.pdf",
+      "bytes": 1703212,
+      "sha256": "760131680f17524d4db1b0f5a12eff19a57c2c96619fea804f913530a03ad12d"
+    },
+    {
+      "path": "附件/象山县消防专项规划_2021报批说明书.pdf",
+      "bytes": 5870800,
+      "sha256": "ed964888d4d5d2cf7a71859833b6598149e26efdfafce4c852d4d0a0ae44856a"
+    },
+    {
+      "path": "题目.md",
+      "bytes": 39813,
+      "sha256": "081d83f7a6d3e5ee991e2c099f6301c1254c2c5719148fd601c16e091b2080ca"
+    }
+  ]
+}

@@ -1,0 +1,679 @@
+{
+  "A": {
+    "states": [
+      {
+        "state": "基线",
+        "base_cost": 1335,
+        "base_people": 72,
+        "buys": [
+          0,
+          1
+        ],
+        "full_cost": 4395,
+        "full_people": 117,
+        "optimal": [
+          {
+            "mask": [
+              1,
+              0,
+              1
+            ],
+            "cost": 3375,
+            "people": 102
+          },
+          {
+            "mask": [
+              1,
+              1,
+              0
+            ],
+            "cost": 3375,
+            "people": 102
+          }
+        ]
+      },
+      {
+        "state": "差落大队",
+        "base_cost": 1335,
+        "base_people": 66,
+        "buys": [
+          0,
+          1
+        ],
+        "full_cost": 4395,
+        "full_people": 111,
+        "optimal": [
+          {
+            "mask": [
+              1,
+              0,
+              1
+            ],
+            "cost": 3375,
+            "people": 96
+          },
+          {
+            "mask": [
+              1,
+              1,
+              0
+            ],
+            "cost": 3375,
+            "people": 96
+          }
+        ]
+      },
+      {
+        "state": "差落石浦",
+        "base_cost": 1420,
+        "base_people": 72,
+        "buys": [
+          0,
+          2
+        ],
+        "full_cost": 4480,
+        "full_people": 117,
+        "optimal": [
+          {
+            "mask": [
+              1,
+              0,
+              1
+            ],
+            "cost": 3460,
+            "people": 102
+          },
+          {
+            "mask": [
+              1,
+              1,
+              0
+            ],
+            "cost": 3460,
+            "people": 102
+          }
+        ]
+      },
+      {
+        "state": "差落产业园",
+        "base_cost": 1335,
+        "base_people": 72,
+        "buys": [
+          0,
+          1
+        ],
+        "full_cost": 4395,
+        "full_people": 117,
+        "optimal": [
+          {
+            "mask": [
+              1,
+              0,
+              1
+            ],
+            "cost": 3375,
+            "people": 102
+          },
+          {
+            "mask": [
+              1,
+              1,
+              0
+            ],
+            "cost": 3375,
+            "people": 102
+          }
+        ]
+      }
+    ],
+    "robust": [
+      {
+        "mask": [
+          1,
+          0,
+          1
+        ],
+        "max_cost": 3460,
+        "max_people": 102,
+        "phase2_cost": 1020
+      },
+      {
+        "mask": [
+          1,
+          1,
+          0
+        ],
+        "max_cost": 3460,
+        "max_people": 102,
+        "phase2_cost": 1020
+      }
+    ]
+  },
+  "B": {
+    "states": [
+      {
+        "state": "基线",
+        "base_cost": 1335,
+        "base_people": 72,
+        "buys": [
+          0,
+          1
+        ],
+        "full_cost": 4650,
+        "full_people": 132,
+        "optimal": [
+          {
+            "mask": [
+              1,
+              0,
+              1
+            ],
+            "cost": 3630,
+            "people": 117
+          },
+          {
+            "mask": [
+              1,
+              1,
+              0
+            ],
+            "cost": 3630,
+            "people": 117
+          }
+        ]
+      },
+      {
+        "state": "差落大队",
+        "base_cost": 1335,
+        "base_people": 66,
+        "buys": [
+          0,
+          1
+        ],
+        "full_cost": 4650,
+        "full_people": 126,
+        "optimal": [
+          {
+            "mask": [
+              1,
+              0,
+              1
+            ],
+            "cost": 3630,
+            "people": 111
+          },
+          {
+            "mask": [
+              1,
+              1,
+              0
+            ],
+            "cost": 3630,
+            "people": 111
+          }
+        ]
+      },
+      {
+        "state": "差落石浦",
+        "base_cost": 1420,
+        "base_people": 72,
+        "buys": [
+          0,
+          2
+        ],
+        "full_cost": 4735,
+        "full_people": 132,
+        "optimal": [
+          {
+            "mask": [
+              0,
+              1,
+              1
+            ],
+            "cost": 3460,
+            "people": 102
+          }
+        ]
+      },
+      {
+        "state": "差落产业园",
+        "base_cost": 1335,
+        "base_people": 72,
+        "buys": [
+          0,
+          1
+        ],
+        "full_cost": 4650,
+        "full_people": 132,
+        "optimal": [
+          {
+            "mask": [
+              1,
+              0,
+              1
+            ],
+            "cost": 3630,
+            "people": 117
+          },
+          {
+            "mask": [
+              1,
+              1,
+              0
+            ],
+            "cost": 3630,
+            "people": 117
+          }
+        ]
+      }
+    ],
+    "robust": [
+      {
+        "mask": [
+          0,
+          1,
+          1
+        ],
+        "max_cost": 3460,
+        "max_people": 102,
+        "phase2_cost": 1275
+      }
+    ]
+  },
+  "C": {
+    "states": [
+      {
+        "state": "基线",
+        "base_cost": 1335,
+        "base_people": 72,
+        "buys": [
+          0,
+          1
+        ],
+        "full_cost": 5160,
+        "full_people": 162,
+        "optimal": [
+          {
+            "mask": [
+              1,
+              0,
+              0
+            ],
+            "cost": 2610,
+            "people": 102
+          }
+        ]
+      },
+      {
+        "state": "差落大队",
+        "base_cost": 1335,
+        "base_people": 66,
+        "buys": [
+          0,
+          1
+        ],
+        "full_cost": 5160,
+        "full_people": 156,
+        "optimal": [
+          {
+            "mask": [
+              1,
+              0,
+              0
+            ],
+            "cost": 2610,
+            "people": 96
+          }
+        ]
+      },
+      {
+        "state": "差落石浦",
+        "base_cost": 1420,
+        "base_people": 72,
+        "buys": [
+          0,
+          2
+        ],
+        "full_cost": 5245,
+        "full_people": 162,
+        "optimal": [
+          {
+            "mask": [
+              1,
+              0,
+              0
+            ],
+            "cost": 2695,
+            "people": 102
+          }
+        ]
+      },
+      {
+        "state": "差落产业园",
+        "base_cost": 1335,
+        "base_people": 72,
+        "buys": [
+          0,
+          1
+        ],
+        "full_cost": 5160,
+        "full_people": 162,
+        "optimal": [
+          {
+            "mask": [
+              1,
+              0,
+              0
+            ],
+            "cost": 2610,
+            "people": 102
+          }
+        ]
+      }
+    ],
+    "robust": [
+      {
+        "mask": [
+          1,
+          0,
+          0
+        ],
+        "max_cost": 2695,
+        "max_people": 102,
+        "phase2_cost": 2550
+      }
+    ]
+  },
+  "第二层批次额度调整": {
+    "A": {
+      "fixed_new_station_count": 2,
+      "all_feasible_same_count_options": [
+        {
+          "mask": [
+            0,
+            1,
+            1
+          ],
+          "first_cost_ceiling": 3460,
+          "first_people_ceiling": 102,
+          "second_cost": 1020,
+          "adjustment_interval_into_first": [
+            -190,
+            660
+          ],
+          "minimum_abs_adjustment": 0,
+          "new_batch_limits": [
+            3650,
+            1680
+          ]
+        },
+        {
+          "mask": [
+            1,
+            0,
+            1
+          ],
+          "first_cost_ceiling": 3460,
+          "first_people_ceiling": 102,
+          "second_cost": 1020,
+          "adjustment_interval_into_first": [
+            -190,
+            660
+          ],
+          "minimum_abs_adjustment": 0,
+          "new_batch_limits": [
+            3650,
+            1680
+          ]
+        },
+        {
+          "mask": [
+            1,
+            1,
+            0
+          ],
+          "first_cost_ceiling": 3460,
+          "first_people_ceiling": 102,
+          "second_cost": 1020,
+          "adjustment_interval_into_first": [
+            -190,
+            660
+          ],
+          "minimum_abs_adjustment": 0,
+          "new_batch_limits": [
+            3650,
+            1680
+          ]
+        }
+      ],
+      "best": [
+        {
+          "mask": [
+            1,
+            0,
+            1
+          ],
+          "first_cost_ceiling": 3460,
+          "first_people_ceiling": 102,
+          "second_cost": 1020,
+          "adjustment_interval_into_first": [
+            -190,
+            660
+          ],
+          "minimum_abs_adjustment": 0,
+          "new_batch_limits": [
+            3650,
+            1680
+          ]
+        },
+        {
+          "mask": [
+            1,
+            1,
+            0
+          ],
+          "first_cost_ceiling": 3460,
+          "first_people_ceiling": 102,
+          "second_cost": 1020,
+          "adjustment_interval_into_first": [
+            -190,
+            660
+          ],
+          "minimum_abs_adjustment": 0,
+          "new_batch_limits": [
+            3650,
+            1680
+          ]
+        }
+      ],
+      "full_staff_additional": 0
+    },
+    "B": {
+      "fixed_new_station_count": 2,
+      "all_feasible_same_count_options": [
+        {
+          "mask": [
+            0,
+            1,
+            1
+          ],
+          "first_cost_ceiling": 3460,
+          "first_people_ceiling": 102,
+          "second_cost": 1275,
+          "adjustment_interval_into_first": [
+            -190,
+            405
+          ],
+          "minimum_abs_adjustment": 0,
+          "new_batch_limits": [
+            3650,
+            1680
+          ]
+        },
+        {
+          "mask": [
+            1,
+            0,
+            1
+          ],
+          "first_cost_ceiling": 3715,
+          "first_people_ceiling": 117,
+          "second_cost": 1020,
+          "adjustment_interval_into_first": [
+            65,
+            660
+          ],
+          "minimum_abs_adjustment": 65,
+          "new_batch_limits": [
+            3715,
+            1615
+          ]
+        },
+        {
+          "mask": [
+            1,
+            1,
+            0
+          ],
+          "first_cost_ceiling": 3715,
+          "first_people_ceiling": 117,
+          "second_cost": 1020,
+          "adjustment_interval_into_first": [
+            65,
+            660
+          ],
+          "minimum_abs_adjustment": 65,
+          "new_batch_limits": [
+            3715,
+            1615
+          ]
+        }
+      ],
+      "best": [
+        {
+          "mask": [
+            1,
+            0,
+            1
+          ],
+          "first_cost_ceiling": 3715,
+          "first_people_ceiling": 117,
+          "second_cost": 1020,
+          "adjustment_interval_into_first": [
+            65,
+            660
+          ],
+          "minimum_abs_adjustment": 65,
+          "new_batch_limits": [
+            3715,
+            1615
+          ]
+        },
+        {
+          "mask": [
+            1,
+            1,
+            0
+          ],
+          "first_cost_ceiling": 3715,
+          "first_people_ceiling": 117,
+          "second_cost": 1020,
+          "adjustment_interval_into_first": [
+            65,
+            660
+          ],
+          "minimum_abs_adjustment": 65,
+          "new_batch_limits": [
+            3715,
+            1615
+          ]
+        }
+      ],
+      "full_staff_additional": 0
+    },
+    "C": {
+      "fixed_new_station_count": 1,
+      "all_feasible_same_count_options": [
+        {
+          "mask": [
+            0,
+            0,
+            1
+          ],
+          "first_cost_ceiling": 2695,
+          "first_people_ceiling": 102,
+          "second_cost": 2550,
+          "adjustment_interval_into_first": [
+            -955,
+            -870
+          ],
+          "minimum_abs_adjustment": -870,
+          "new_batch_limits": [
+            2780,
+            2550
+          ]
+        },
+        {
+          "mask": [
+            0,
+            1,
+            0
+          ],
+          "first_cost_ceiling": 2695,
+          "first_people_ceiling": 102,
+          "second_cost": 2550,
+          "adjustment_interval_into_first": [
+            -955,
+            -870
+          ],
+          "minimum_abs_adjustment": -870,
+          "new_batch_limits": [
+            2780,
+            2550
+          ]
+        },
+        {
+          "mask": [
+            1,
+            0,
+            0
+          ],
+          "first_cost_ceiling": 2695,
+          "first_people_ceiling": 102,
+          "second_cost": 2550,
+          "adjustment_interval_into_first": [
+            -955,
+            -870
+          ],
+          "minimum_abs_adjustment": -870,
+          "new_batch_limits": [
+            2780,
+            2550
+          ]
+        }
+      ],
+      "best": [
+        {
+          "mask": [
+            1,
+            0,
+            0
+          ],
+          "first_cost_ceiling": 2695,
+          "first_people_ceiling": 102,
+          "second_cost": 2550,
+          "adjustment_interval_into_first": [
+            -955,
+            -870
+          ],
+          "minimum_abs_adjustment": -870,
+          "new_batch_limits": [
+            2780,
+            2550
+          ]
+        }
+      ],
+      "full_staff_additional": 12
+    }
+  }
+}

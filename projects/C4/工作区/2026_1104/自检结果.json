@@ -1,0 +1,45 @@
+{
+  "pdfs": [
+    {
+      "file": "01_中山市2021年市级政府预算公开.pdf",
+      "bytes": 6559159,
+      "pages": 180,
+      "sha256": "74bf4a00e3fb070f608f86993299c0fc57d431bdefad7a55af3bf5f630ed23d2",
+      "all_pages_rendered": true
+    },
+    {
+      "file": "02_中山市交通运输局2021年本级部门决算.pdf",
+      "bytes": 972237,
+      "pages": 69,
+      "sha256": "1d8084cf03b2e306a012ce0454bf1a98e03baad0a9edac4c2abca651a28f76ef",
+      "all_pages_rendered": true
+    },
+    {
+      "file": "03_中山市2021年度公共交通发展补贴项目绩效重点评价报告.pdf",
+      "bytes": 5811607,
+      "pages": 108,
+      "sha256": "942ade62b414ab98067ea1415948600ee24d95cabc82036fe153daf66bf48ea4",
+      "all_pages_rendered": true
+    }
+  ],
+  "table_rows": 12,
+  "rubric_count": 22,
+  "score_sum": 100,
+  "integer_checks": [
+    {
+      "object": "集团",
+      "minimum": 118661079,
+      "increase": 6354016,
+      "binding": "班次",
+      "minimality_checked": true
+    },
+    {
+      "object": "合计",
+      "minimum": 123820944,
+      "increase": 5377204,
+      "binding": "里程",
+      "minimality_checked": true
+    }
+  ],
+  "cash_conservation": true
+}

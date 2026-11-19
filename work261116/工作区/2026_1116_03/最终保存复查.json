@@ -1,0 +1,17 @@
+{
+  "formal_all_hashes_match": true,
+  "relative_links_exist": true,
+  "pdf_count": 3,
+  "pdf_pages": 252,
+  "xlsx_openable": true,
+  "xlsx_sheets": 8,
+  "xlsx_no_cached_errors": true,
+  "index_own_entry_exactly_once": true,
+  "concurrent_04_preserved": true,
+  "selected_round": 1,
+  "valid_scores": [
+    70,
+    79
+  ],
+  "further_rounds_stopped": true
+}

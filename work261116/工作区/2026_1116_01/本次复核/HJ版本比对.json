@@ -1,0 +1,19 @@
+{
+  "original_sha256": "acae0afdd264950e8c39d5c7fcc17ca842e9a8c6901f77b7389f570bc7ce97b9",
+  "comparison_sha256": "30d7f146580d81e1013f53a282d8e3041c3eca01b53112e2611dfa51261ce584",
+  "comparison_url": "https://www.jxeia.com/data/upload/image/20200816/1597544446315980.pdf",
+  "pages": [
+    53,
+    53
+  ],
+  "text_diff_pages": [
+    19
+  ],
+  "identical_raster_pages": [
+    32,
+    33,
+    38,
+    40
+  ],
+  "difference": "仅PDF19 8.3.1.5旧“改善目标求”更正为“改善目标要求”；抽取顺序变化。不是修订版标准。"
+}

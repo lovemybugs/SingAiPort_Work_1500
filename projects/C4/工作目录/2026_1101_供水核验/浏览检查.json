@@ -1,0 +1,72 @@
+[
+  {
+    "scroll": 1280,
+    "client": 1280,
+    "paragraphs": 13,
+    "images": [],
+    "text": 401,
+    "file": "03_公开征求意见公告.html",
+    "width": 1280,
+    "offline": true
+  },
+  {
+    "scroll": 390,
+    "client": 390,
+    "paragraphs": 13,
+    "images": [],
+    "text": 401,
+    "file": "03_公开征求意见公告.html",
+    "width": 390,
+    "offline": true
+  },
+  {
+    "scroll": 1280,
+    "client": 1280,
+    "paragraphs": 75,
+    "images": [],
+    "text": 5190,
+    "file": "04_广东省城镇供水价格管理实施办法.html",
+    "width": 1280,
+    "offline": true
+  },
+  {
+    "scroll": 390,
+    "client": 390,
+    "paragraphs": 75,
+    "images": [],
+    "text": 5190,
+    "file": "04_广东省城镇供水价格管理实施办法.html",
+    "width": 390,
+    "offline": true
+  },
+  {
+    "scroll": 1280,
+    "client": 1280,
+    "paragraphs": 99,
+    "images": [
+      {
+        "src": "资源/固定资产分类折旧年限表.jpg",
+        "loaded": true
+      }
+    ],
+    "text": 6158,
+    "file": "05_广东省城镇供水定价成本监审办法.html",
+    "width": 1280,
+    "offline": true
+  },
+  {
+    "scroll": 390,
+    "client": 390,
+    "paragraphs": 99,
+    "images": [
+      {
+        "src": "资源/固定资产分类折旧年限表.jpg",
+        "loaded": true
+      }
+    ],
+    "text": 6158,
+    "file": "05_广东省城镇供水定价成本监审办法.html",
+    "width": 390,
+    "offline": true
+  }
+]

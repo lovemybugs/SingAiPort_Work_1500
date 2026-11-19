@@ -1,0 +1,117 @@
+{
+  "baseline_add": [
+    13,
+    10,
+    14,
+    9,
+    0,
+    0
+  ],
+  "baseline_total": 46,
+  "pure_max": 43,
+  "actual_max": 40,
+  "best_by_module": {
+    "1": 20,
+    "2": 40,
+    "3": 40,
+    "4": 40,
+    "5": 40,
+    "6": 29
+  },
+  "max_cognitive": 20,
+  "minimum_staff_for40": 50,
+  "examples": [
+    {
+      "module": 2,
+      "staff_added": [
+        13,
+        14,
+        14,
+        9,
+        0,
+        0
+      ],
+      "capacity": [
+        0,
+        24,
+        3,
+        3,
+        6,
+        7
+      ],
+      "cognitive": 20,
+      "ordinary": 20,
+      "total": 40,
+      "staff_total": 50
+    },
+    {
+      "module": 3,
+      "staff_added": [
+        13,
+        10,
+        18,
+        9,
+        0,
+        0
+      ],
+      "capacity": [
+        0,
+        4,
+        23,
+        3,
+        6,
+        7
+      ],
+      "cognitive": 20,
+      "ordinary": 20,
+      "total": 40,
+      "staff_total": 50
+    },
+    {
+      "module": 4,
+      "staff_added": [
+        13,
+        10,
+        14,
+        13,
+        0,
+        0
+      ],
+      "capacity": [
+        0,
+        4,
+        3,
+        23,
+        6,
+        7
+      ],
+      "cognitive": 20,
+      "ordinary": 20,
+      "total": 40,
+      "staff_total": 50
+    },
+    {
+      "module": 5,
+      "staff_added": [
+        13,
+        10,
+        14,
+        9,
+        3,
+        1
+      ],
+      "capacity": [
+        0,
+        4,
+        3,
+        3,
+        21,
+        9
+      ],
+      "cognitive": 20,
+      "ordinary": 20,
+      "total": 40,
+      "staff_total": 50
+    }
+  ]
+}

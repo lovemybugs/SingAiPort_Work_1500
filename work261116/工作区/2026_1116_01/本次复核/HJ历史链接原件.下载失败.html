@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1">
+<title>中華人民共和國生態環境部</title>
+<script type="text/javascript" src="https://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/images/jquery-3.7.1.min.js"></script>
+<script type="text/javascript" src="https://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/images/jquery-migrate-3.4.0.min.js"></script>
+<script type="text/javascript" src="https://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/images/MEPC_mobile_v2020.js"></script>
+
+<link class="stylefile" rel="stylesheet" type="text/css" href="https://www.mee.gov.cn/images/MEPC_base_pc_v2019.css" />
+<link class="stylefile" rel="stylesheet" type="text/css" href="https://www.mee.gov.cn/images/MEPC_hzx_pc_v2019.css" />
+
+<link class="mobileStyle" rel="stylesheet" type="text/css" href="https://www.mee.gov.cn/images/MEPC_base_mobile_v2019.css" />
+<link class="mobileStyle" rel="stylesheet" type="text/css" href="https://www.mee.gov.cn/images/MEPC_hzx_mobile_v2019.css" />
+
+<script class="stylefile" type="text/javascript" src="https://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/images/respond.src_v2019.js"></script>
+<script type="text/javascript" src="https://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/images/jquery.SuperSlide.2.1.1.js"></script>
+<script>
+    var isPC = IsPC(); //獲取是否為PC端
+    if (isPC) {//如果是PC端載入PC的js和css
+        $(".mobileStyle").remove();
+        dynamicLoadJs('//www.mee.gov.cn/images/MEPC_base_pc_v2019.js')
+        dynamicLoadJs('//www.mee.gov.cn/images/MEPC_hzx_pc_v2019.js')
+    } else {
+        //如果是移動端載入移動端的js和css
+        if(window.sessionStorage.getItem("isPc")=="true"){
+            var oMeta = document.createElement('meta');
+            oMeta.content = '';
+            oMeta.name = 'viewport';
+            document.getElementsByTagName('head')[0].appendChild(oMeta);
+            $(".mobileStyle").remove();
+            dynamicLoadJs('//www.mee.gov.cn/images/MEPC_base_pc_v2019.js')
+            dynamicLoadJs('//www.mee.gov.cn/images/MEPC_hzx_pc_v2019.js')
+            $(function(){
+                $(".AppBtn").css('display','block');
+                $(".style_App").css('display','block');
+            })
+        }else{
+        $(".stylefile").remove();
+        dynamicLoadJs('//www.mee.gov.cn/images/MEPC_base_mobile_v2019.js')
+        dynamicLoadJs('//www.mee.gov.cn/images/MEPC_hzx_mobile_v2019.js')
+        }
+        $(function(){
+            //切換pc移動
+            $(".style_pc").click(function(){
+                window.sessionStorage.setItem("isPc","true")
+                window.location.reload()
+            })
+
+            $(".PcBtn").click(function(){
+                window.sessionStorage.setItem("isPc","true")
+                window.location.reload()
+            })
+
+            $(".style_App").click(function(){
+                window.sessionStorage.setItem("isPc","false")
+                window.location.reload()
+            })
+
+            $(".AppBtn").click(function(){
+                window.sessionStorage.setItem("isPc","false")
+                window.location.reload()
+            })
+        })
+    }
+
+    function dynamicLoadCss(url) {//載入css方法
+        var head = document.getElementsByTagName('head')[0];
+        var link = document.createElement('link');
+        link.type = 'text/css';
+        link.rel = 'stylesheet';
+        link.href = url;
+        head.appendChild(link);
+    }
+
+    function dynamicLoadJs(url, callback) {//載入js方法
+        var head = document.getElementsByTagName('head')[0];
+        var script = document.createElement('script');
+        script.type = 'text/javascript';
+        script.src = url;
+        if (typeof(callback) == 'function') {
+            script.onload = script.onreadystatechange = function () {
+                if (!this.readyState || this.readyState === "loaded" || this.readyState === "complete") {
+                    callback();
+                    script.onload = script.onreadystatechange = null;
+                }
+            };
+        }
+        head.appendChild(script);
+    }
+</script>
+</head>
+<body>
+<div class="header">
+	<div class="headerC center">
+		<!--<a class="backHome" href="">返回首頁</a>-->
+		<a class="AppBtn" target="_parent">手機版</a>
+		<ul>
+<!--
+			<li class="languageBtn">
+				<a class="languageBtnA">中文<img class="languageBtnImg" src="https://www.mee.gov.cn/images/MEPC_base_v2019_03.png" /></a>
+				<div class="languageUl">
+					<a href="https://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/" target="_parent">中文</a>
+					<a href="http://english.mee.gov.cn/" target="_blank">英文</a>
+				</div>
+			</li>
+-->
+<!--
+			<li class="header_mailbox_li"><a href="https://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/weihu/" target="_blank"><img src="https://www.mee.gov.cn/images/MEPC_base_topImg_v2019_08.png" />郵箱</a></li>
+-->
+			<li class="header_mailbox_li"><a href="https://mail.mee.gov.cn/" target="_blank"><img src="https://www.mee.gov.cn/images/MEPC_base_topImg_v2019_08.png" />郵箱</a></li>
+
+<li>
+<script type="text/javascript">
+    var ftzw = "tps://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/";
+    var jtzw = "tps://www.mee.gov.cn";
+    var currUrl = document.URL;
+    var flag = currUrl.indexOf("big5");
+    if(flag<0)
+        document.write('<a href="ht'+ftzw+'" target="_parent" title="繁體版">繁</a>');
+    else
+        document.write('<a href="ht'+jtzw+'" target="_parent" title="簡體版">簡</a>');
+</script>
+</li>
+			<li><a href="http://english.mee.gov.cn/" target="_blank">EN</a></li>
+			<li class="headerWx headerEwmBox">
+				<a href="http://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/home/wbwx/" target="_blank"><img src="https://www.mee.gov.cn/images/MEPC_base_topImg_v2019_03.png" /></a>
+				<img class="header_ewmImg" src="https://www.mee.gov.cn/images/MEPC_base_top2_v2019_13.png" />
+			</li>
+			<li class="headerWb headerEwmBox">
+				<a href="http://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/home/wbwx/" target="_blank"><img src="https://www.mee.gov.cn/images/MEPC_base_topImg_v2019_05.png" /></a>
+				<img class="header_ewmImg" src="https://www.mee.gov.cn/images/MEPC_base_toutiao_v2019_03.png" />
+			</li>
+			<li class="headerCLILast"><a href="javascript:;" onclick="aria.start()" title="無障礙"><img src="https://www.mee.gov.cn/images/MEPC_base_topImg_v2019_06.png" /></a></li>
+		</ul>
+	</div>
+</div>
+<div class="header_logo">
+	<div class="logoSearchBox center">
+		<a class="logo" href="https://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/" target="_parent"><img src="https://www.mee.gov.cn/images/MEPC_base_v2019_07.png" /></a>
+		<div class="logoSearchR">
+<script>
+function checkForm(){
+$("#searchword").val($.trim($("#searchword").val()));
+	$("#searchword").val($("#searchword").val().replace(/請輸入關鍵詞/g, ''));
+	
+		$("#searchword").val($("#searchword").val().replace(/script/ig,''));
+		$("#searchword").val($("#searchword").val().replace(/iframe/ig,''));
+		$("#searchword").val($("#searchword").val().replace(/update/ig,''));
+		$("#searchword").val($("#searchword").val().replace(/alert/ig,''));	
+
+	if($("#searchword").val()==""){
+		alert("請輸入關鍵詞");
+		return false;
+	}
+}
+</script>
+
+			<div class="fl logoSearch">
+<form action="https://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/searchnew/@UTF-8" method="get" target="_blank" onsubmit="return checkForm();">
+				<div class="logoSearchL">
+					<div class="logoSearchLNei">
+						<input type="submit" class="searchSubmit1" value="" />
+						<input id="searchword" name="searchword" class="searchText1" type="text" placeholder="請輸入您要搜索的內容" autocomplete="off" />
+						<span class="clear" id="delete">&#215;</span>
+					</div>
+					<input type="submit" class="searchSubmit2" value="搜索" />
+					<a class="PcBtn">手機版</a>
+				</div>
+</form>
+<script>
+document.getElementById("searchword").addEventListener("keyup", function (){
+	if (this.value.length > 0) {
+		document.getElementById("delete").style.visibility = "visible";
+		document.getElementById("delete").onclick = function () {
+			document.getElementById("searchword").value = "";
+			document.getElementById("delete").style.visibility = "hidden";
+		}
+	} else {
+		document.getElementById("delete").style.visibility = "hidden";
+	}
+});
+</script>
+				<div class="searchWord">熱門搜索：
+
+<script>
+    var searchword = encodeURIComponent("環境影響評價");  
+    var currUrl = document.URL;
+    var flag = currUrl.indexOf("big5");
+    if(flag<0)
+        document.write("<a href='/searchnew/?searchword="+searchword+"' target='_blank'>環境影響評價</a>")
+    else
+        document.write("<a href='/searchnew/@UTF-8?searchword="+searchword+"' target='_blank'>環境影響評價</a>")
+</script>
+
+
+
+<script>
+    var searchword = encodeURIComponent("空氣品質");  
+    var currUrl = document.URL;
+    var flag = currUrl.indexOf("big5");
+    if(flag<0)
+        document.write("<a href='/searchnew/?searchword="+searchword+"' target='_blank'>空氣品質</a>")
+    else
+        document.write("<a href='/searchnew/@UTF-8?searchword="+searchword+"' target='_blank'>空氣品質</a>")
+</script>
+
+				</div>
+				<div class="fan_en">
+<!--
+<a href="/weihu/" target="_blank" class="fan_mail"><img src="https://www.mee.gov.cn/images/MEPC_base_topImg_v2019_08.png" />郵箱</a>
+-->
+<a href="https://mail.mee.gov.cn/" target="_blank" class="fan_mail"><img src="https://www.mee.gov.cn/images/MEPC_base_topImg_v2019_08.png" />郵箱</a>
+
+<script type="text/javascript">
+    var ftzw = "tp://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/";
+    var jtzw = "tps://www.mee.gov.cn";
+    var currUrl = document.URL;
+    var flag = currUrl.indexOf("big5");
+    if(flag<0)
+        document.write('<a href="ht'+ftzw+'" target="_parent" title="繁體版">繁</a>');
+    else
+        document.write('<a href="ht'+jtzw+'" target="_parent" title="簡體版">簡</a>');
+</script>
+<a href="http://english.mee.gov.cn/" target="_blank">EN</a>
+<a href="javascript:void(0)" class="wza_m" onclick="aria.oldFixedStart()" title="適老版"><img src="https://www.mee.gov.cn/images/MEPC_base_topImg_v2019_06.png" /></a>
+				</div>
+
+			</div>
+			<a class="fl aqjBtn" href="http://nnsa.mee.gov.cn/" target="_blank">
+				<img class="aqjBtnPc" src="https://www.mee.gov.cn/images/MEPC_base_v2019_17.jpg" />
+				<img class="aqjBtnYd" src="https://www.mee.gov.cn/images/MEPC_base_ydGjhaqj_v2019_03.png" />
+				<span>點擊進入</span>
+			</a>
+		</div>
+	</div>
+</div>
+<div class="innerBaseBanner mobile_none" style="height:100px;">
+	<img class="innerBaseBannerImg" src="https://www.mee.gov.cn/images/MEPC_base_innerBanner_v2019_02.jpg" />
+</div>
+<div class="innerBg">
+	<div class="innerCenter">
+			<div class="innerBzCenter">
+				<div class="stbzXq">
+					<div class="neiright_Box">
+						<div class="neiright_Content">
+							<div class="neiright_JPZ_GK_CP">
+								<div class="ll_gjjs_list_mian_right">
+									<script>
+										function countDown(){
+											var time = document.getElementById("Time");
+											if(time.innerHTML == 0){
+												window.location.href="http://big5.mee.gov.cn/gate/big5/www.mee.gov.cn";
+											}else{
+												time.innerHTML = time.innerHTML-1;
+											}
+										}
+										window.setInterval("countDown()",1000);
+									</script>
+									<div class="err404">
+										<p></p>
+										<h2>抱歉，您訪問的地址有錯或頁面不存在。</h2>
+										<span>如您是在地址欄輸入網址的，請確認其拼寫正確，並注意網址的大小寫字母區分。</span>
+										<span><b id="Time">10</b><b>秒後</b><a href="http://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/">返回生態環境部首頁</a></span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+	</div>
+</div>
+<div class="footer">
+	<div class="footerTopUl">
+		<div class="center">
+			<ul class="active">
+      
+        <li><a href="http://www.fmprc.gov.cn/web/" target="_blank">外交部</a></li>
+      
+        <li><a href="http://www.mod.gov.cn/" target="_blank">國防部</a></li>
+      
+        <li><a href="http://www.ndrc.gov.cn/" target="_blank">國家發展和改革委員會</a></li>
+      
+        <li><a href="http://www.moe.gov.cn/" target="_blank">教育部</a></li>
+      
+        <li><a href="https://big5.mee.gov.cn/gate/big5/www.most.gov.cn/index.html" target="_blank">科學技術部</a></li>
+      
+        <li><a href="http://www.miit.gov.cn/" target="_blank">工業和資訊化部</a></li>
+      
+        <li><a href="https://www.neac.gov.cn/" target="_blank">國家民族事務委員會</a></li>
+      
+        <li><a href="http://www.mps.gov.cn/" target="_blank">公安部</a></li>
+      
+        <li><a href="http://www.mca.gov.cn/" target="_blank">民政部</a></li>
+      
+        <li><a href="http://www.moj.gov.cn/" target="_blank">司法部</a></li>
+      
+        <li><a href="http://www.mof.gov.cn/index.htm" target="_blank">財政部</a></li>
+      
+        <li><a href="http://www.mohrss.gov.cn/" target="_blank">人力資源和社會保障部</a></li>
+      
+        <li><a href="http://www.mnr.gov.cn/" target="_blank">自然資源部</a></li>
+      
+        <li><a href="http://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/" target="_blank">生態環境部</a></li>
+      
+        <li><a href="http://www.mohurd.gov.cn/" target="_blank">住房和城鄉建設部</a></li>
+      
+        <li><a href="http://www.mot.gov.cn/" target="_blank">交通運輸部</a></li>
+      
+        <li><a href="http://www.mwr.gov.cn/" target="_blank">水利部</a></li>
+      
+        <li><a href="http://www.moa.gov.cn/" target="_blank">農業農村部</a></li>
+      
+        <li><a href="http://www.mofcom.gov.cn/" target="_blank">商務部</a></li>
+      
+        <li><a href="https://big5.mee.gov.cn/gate/big5/www.mct.gov.cn/" target="_blank">文化和旅遊部</a></li>
+      
+        <li><a href="http://www.nhc.gov.cn/" target="_blank">國家衛生健康委員會</a></li>
+      
+        <li><a href="http://www.mva.gov.cn/" target="_blank">退役軍人事務部</a></li>
+      
+        <li><a href="https://big5.mee.gov.cn/gate/big5/www.mem.gov.cn/index.shtml" target="_blank">應急管理部</a></li>
+      
+        <li><a href="http://www.pbc.gov.cn/" target="_blank">中國人民銀行</a></li>
+      
+        <li><a href="http://www.audit.gov.cn/" target="_blank">審計署</a></li>
+      
+        <li><a href="http://www.moe.gov.cn/jyb_sy/China_Language/" target="_blank">國家語言文字工作委員會</a></li>
+      
+        <li><a href="http://www.cnsa.gov.cn/" target="_blank">國家航太局</a></li>
+      
+        <li><a href="http://www.caea.gov.cn/" target="_blank">國家原子能機構</a></li>
+      
+        <li><a href="http://nnsa.mee.gov.cn/" target="_blank">國家核安全局</a></li>
+      
+        <li><a href="http://www.sasac.gov.cn/" target="_blank">國務院國有資產監督管理委員會</a></li>
+      
+        <li><a href="http://www.customs.gov.cn/" target="_blank">海關總署</a></li>
+      
+        <li><a href="http://www.chinatax.gov.cn/" target="_blank">國家稅務總局</a></li>
+      
+        <li><a href="http://www.samr.gov.cn/" target="_blank">國家市場監督管理總局</a></li>
+      
+        <li><a href="https://www.nfra.gov.cn/" target="_blank">國家金融監督管理總局</a></li>
+      
+        <li><a href="http://www.csrc.gov.cn/" target="_blank">中國證券監督管理委員會</a></li>
+      
+        <li><a href="http://www.nrta.gov.cn/" target="_blank">國家廣播電視總局</a></li>
+      
+        <li><a href="http://www.sport.gov.cn/" target="_blank">國家體育總局</a></li>
+      
+        <li><a href="https://www.gjxfj.gov.cn/" target="_blank">國家信訪局</a></li>
+      
+        <li><a href="http://www.stats.gov.cn/" target="_blank">國家統計局</a></li>
+      
+        <li><a href="http://www.cnipa.gov.cn/" target="_blank">國家智慧財產權局</a></li>
+      
+        <li><a href="http://www.cidca.gov.cn/" target="_blank">國家國際發展合作署</a></li>
+      
+        <li><a href="http://www.nhsa.gov.cn/" target="_blank">國家醫療保障局</a></li>
+      
+        <li><a href="http://www.counsellor.gov.cn/" target="_blank">國務院參事室</a></li>
+      
+        <li><a href="http://www.ggj.gov.cn/" target="_blank">國家機關事務管理局</a></li>
+      
+        <li><a href="http://www.cnca.gov.cn/" target="_blank">國家認證認可監督管理委員會</a></li>
+      
+        <li><a href="http://www.sac.gov.cn/" target="_blank">國家標準化管理委員會</a></li>
+      
+        <li><a href="http://www.ncac.gov.cn/" target="_blank">國家新聞出版署（國家版權局）</a></li>
+      
+        <li><a href="http://www.sara.gov.cn/" target="_blank">國家宗教事務局</a></li>
+      
+        <li><a href="https://www.gov.cn/guoqing/2018-06/22/content_5300522.htm" target="_blank">國務院研究室</a></li>
+      
+        <li><a href="http://www.gqb.gov.cn/" target="_blank">國務院僑務辦公室</a></li>
+      
+        <li><a href="https://www.hmo.gov.cn/" target="_blank">國務院港澳事務辦公室</a></li>
+      
+        <li><a href="http://www.gwytb.gov.cn/" target="_blank">國務院台灣事務辦公室</a></li>
+      
+        <li><a href="http://www.cac.gov.cn/" target="_blank">國家網際網路信息辦公室</a></li>
+      
+        <li><a href="http://www.scio.gov.cn/index.htm" target="_blank">國務院新聞辦公室</a></li>
+      
+        <li><a href="http://www.news.cn/xinhuashe/" target="_blank">新華通訊社</a></li>
+      
+        <li><a href="http://www.cas.cn/" target="_blank">中國科學院</a></li>
+      
+        <li><a href="http://www.cass.cn/" target="_blank">中國社會科學院</a></li>
+      
+        <li><a href="http://www.cae.cn/" target="_blank">中國工程院</a></li>
+      
+        <li><a href="http://www.drc.gov.cn/" target="_blank">國務院發展研究中心</a></li>
+      
+        <li><a href="http://www.cnr.cn/" target="_blank">中央廣播電視總臺</a></li>
+      
+        <li><a href="http://www.cma.gov.cn/" target="_blank">中國氣象局</a></li>
+      
+        <li><a href="http://www.ccps.gov.cn/" target="_blank">國家行政學院</a></li>
+      
+        <li><a href="http://www.lswz.gov.cn/" target="_blank">國家糧食和物資儲備局</a></li>
+      
+        <li><a href="http://www.nea.gov.cn/" target="_blank">國家能源局</a></li>
+      
+        <li><a href="http://www.sastind.gov.cn/" target="_blank">國家國防科技工業局</a></li>
+      
+        <li><a href="http://www.tobacco.gov.cn/" target="_blank">國家煙草專賣局</a></li>
+      
+        <li><a href="https://www.nia.gov.cn/" target="_blank">國家移民管理局</a></li>
+      
+        <li><a href="http://www.forestry.gov.cn/" target="_blank">國家林業和草原局</a></li>
+      
+        <li><a href="http://www.nra.gov.cn/" target="_blank">國家鐵路局</a></li>
+      
+        <li><a href="http://www.caac.gov.cn/" target="_blank">中國民用航空局</a></li>
+      
+        <li><a href="http://www.spb.gov.cn/" target="_blank">國家郵政局</a></li>
+      
+        <li><a href="http://www.ncha.gov.cn/" target="_blank">國家文物局</a></li>
+      
+        <li><a href="http://www.natcm.gov.cn/" target="_blank">國家中醫藥管理局</a></li>
+      
+        <li><a href="https://www.ndcpa.gov.cn/" target="_blank">國家疾病預防控制局</a></li>
+      
+        <li><a href="http://www.chinamine-safety.gov.cn/" target="_blank">國家礦山安全監察局</a></li>
+      
+        <li><a href="https://big5.mee.gov.cn/gate/big5/www.119.gov.cn/" target="_blank">國家消防救援局</a></li>
+      
+        <li><a href="http://www.safe.gov.cn/" target="_blank">國家外匯管理局</a></li>
+      
+        <li><a href="https://www.nmpa.gov.cn/" target="_blank">國家藥品監督管理局</a></li>
+      
+			</ul>
+			<ul>
+      
+        <li><a href="http://hbdc.mee.gov.cn/" target="_blank">華北督察局</a></li>
+      
+        <li><a href="http://hddc.mee.gov.cn/" target="_blank">華東督察局</a></li>
+      
+        <li><a href="http://hndc.mee.gov.cn/" target="_blank">華南督察局</a></li>
+      
+        <li><a href="http://xbdc.mee.gov.cn/" target="_blank">西北督察局</a></li>
+      
+        <li><a href="http://xndc.mee.gov.cn/" target="_blank">西南督察局</a></li>
+      
+        <li><a href="http://dbdc.mee.gov.cn/" target="_blank">東北督察局</a></li>
+      
+        <li><a href="http://nro.mee.gov.cn/" target="_blank">華北核與輻射安全監督站</a></li>
+      
+        <li><a href="http://ecro.mee.gov.cn/" target="_blank">華東核與輻射安全監督站</a></li>
+      
+        <li><a href="http://scro.mee.gov.cn/" target="_blank">華南核與輻射安全監督站</a></li>
+      
+        <li><a href="http://swnro.mee.gov.cn/" target="_blank">西南核與輻射安全監督站</a></li>
+      
+        <li><a href="http://nero.mee.gov.cn/" target="_blank">東北核與輻射安全監督站</a></li>
+      
+        <li><a href="http://nwro.mee.gov.cn/" target="_blank">西北核與輻射安全監督站</a></li>
+      
+        <li><a href="http://cjjg.mee.gov.cn/" target="_blank">長江流域生態環境監督管理局</a></li>
+      
+        <li><a href="http://huanghejg.mee.gov.cn/" target="_blank">黃河流域生態環境監督管理局</a></li>
+      
+        <li><a href="http://huaihejg.mee.gov.cn/" target="_blank">淮河流域生態環境監督管理局</a></li>
+      
+        <li><a href="http://hhbhjg.mee.gov.cn/" target="_blank">海河流域北海海域生態環境監督管理局</a></li>
+      
+        <li><a href="http://zjnhjg.mee.gov.cn/" target="_blank">珠江流域南海海域生態環境監督管理局</a></li>
+      
+        <li><a href="http://sljg.mee.gov.cn/" target="_blank">松遼流域生態環境監督管理局</a></li>
+      
+        <li><a href="http://thdhjg.mee.gov.cn/" target="_blank">太湖流域東海海域生態環境監督管理局</a></li>
+      
+        <li><a href="http://www.craes.cn/" target="_blank">中國環境科學研究院</a></li>
+      
+        <li><a href="https://www.cnemc.cn/" target="_blank">中國環境監測總站</a></li>
+      
+        <li><a href="http://www.edcmep.org.cn/" target="_blank">中日友好環境保護中心（環境發展中心）</a></li>
+      
+        <li><a href="http://www.prcee.org/" target="_blank">環境與經濟政策研究中心</a></li>
+      
+        <li><a href="http://www.cenews.com.cn/" target="_blank">中國環境報社</a></li>
+      
+        <li><a href="http://www.cesp.com.cn/" target="_blank">中國環境出版集團有限公司</a></li>
+      
+        <li><a href="http://www.chinansc.cn/" target="_blank">核與輻射安全中心</a></li>
+      
+        <li><a href="https://www.fecomee.org.cn/" target="_blank">對外合作與交流中心</a></li>
+      
+        <li><a href="http://www.nies.org/" target="_blank">南京環境科學研究所</a></li>
+      
+        <li><a href="http://www.scies.org/" target="_blank">華南環境科學研究所</a></li>
+      
+        <li><a href="http://www.caep.org.cn/" target="_blank">環境規劃院</a></li>
+      
+        <li><a href="http://www.china-eia.com/" target="_blank">環境工程評估中心</a></li>
+      
+        <li><a href="http://www.secmep.cn/" target="_blank">衛星環境應用中心</a></li>
+      
+        <li><a href="http://www.meescc.cn/" target="_blank">固體廢物與化學品管理技術中心</a></li>
+      
+        <li><a href="http://www.eicmee.cn/" target="_blank">資訊中心</a></li>
+      
+        <li><a href="http://www.ncsc.org.cn/" target="_blank">國家應對氣候變化戰略研究和國際合作中心</a></li>
+      
+        <li><a href="https://www.nmemc.org.cn/" target="_blank">國家海洋環境監測中心</a></li>
+      
+        <li><a href="http://www.tcare-mee.cn/" target="_blank">土壤與農業農村生態環境監管技術中心</a></li>
+      
+        <li><a href="http://www.chinaeol.net/" target="_blank">宣傳教育中心</a></li>
+      
+        <li><a href="http://www.chinacses.org/" target="_blank">中國環境科學學會</a></li>
+      
+        <li><a href="http://www.cepf.org.cn/" target="_blank">中華環境保護基金會</a></li>
+      
+        <li><a href="http://www.cecrpa.org.cn/" target="_blank">中國生態文明研究與促進會</a></li>
+      
+        <li><a href="http://www.chinansecpa.cn/" target="_blank">中國核安全與環境文化促進會</a></li>
+      
+			</ul>
+			<ul>
+      
+        <li><a href="http://sthjj.beijing.gov.cn/" target="_blank">北京市生態環境局</a></li>
+      
+        <li><a href="http://sthj.tj.gov.cn/" target="_blank">天津市生態環境局</a></li>
+      
+        <li><a href="http://hbepb.hebei.gov.cn/" target="_blank">河北省生態環境廳</a></li>
+      
+        <li><a href="http://sthjt.shanxi.gov.cn/" target="_blank">山西省生態環境廳</a></li>
+      
+        <li><a href="http://sthjt.nmg.gov.cn/" target="_blank">內蒙古自治區生態環境廳</a></li>
+      
+        <li><a href="http://sthj.ln.gov.cn/" target="_blank">遼寧省生態環境廳</a></li>
+      
+        <li><a href="http://sthjt.jl.gov.cn/" target="_blank">吉林省生態環境廳</a></li>
+      
+        <li><a href="http://sthj.hlj.gov.cn/" target="_blank">黑龍江省生態環境廳</a></li>
+      
+        <li><a href="http://sthj.sh.gov.cn/" target="_blank">上海市生態環境局</a></li>
+      
+        <li><a href="http://sthjt.jiangsu.gov.cn/" target="_blank">江蘇省生態環境廳</a></li>
+      
+        <li><a href="http://sthjt.zj.gov.cn/" target="_blank">浙江省生態環境廳</a></li>
+      
+        <li><a href="http://sthjt.ah.gov.cn/" target="_blank">安徽省生態環境廳</a></li>
+      
+        <li><a href="http://sthjt.fujian.gov.cn/" target="_blank">福建省生態環境廳</a></li>
+      
+        <li><a href="http://sthjt.jiangxi.gov.cn/" target="_blank">江西省生態環境廳</a></li>
+      
+        <li><a href="http://www.sdein.gov.cn/" target="_blank">山東省生態環境廳</a></li>
+      
+        <li><a href="http://sthjt.henan.gov.cn/" target="_blank">河南省生態環境廳</a></li>
+      
+        <li><a href="http://sthjt.hubei.gov.cn/" target="_blank">湖北省生態環境廳</a></li>
+      
+        <li><a href="http://sthjt.hunan.gov.cn/" target="_blank">湖南省生態環境廳</a></li>
+      
+        <li><a href="http://gdee.gd.gov.cn/" target="_blank">廣東省生態環境廳</a></li>
+      
+        <li><a href="http://sthjt.gxzf.gov.cn/" target="_blank">廣西壯族自治區生態環境廳</a></li>
+      
+        <li><a href="http://hnsthb.hainan.gov.cn/" target="_blank">海南省生態環境廳</a></li>
+      
+        <li><a href="http://sthjj.cq.gov.cn/" target="_blank">重慶市生態環境局</a></li>
+      
+        <li><a href="http://sthjt.sc.gov.cn/" target="_blank">四川省生態環境廳</a></li>
+      
+        <li><a href="http://sthj.guizhou.gov.cn/" target="_blank">貴州省生態環境廳</a></li>
+      
+        <li><a href="http://sthjt.yn.gov.cn/index.html" target="_blank">雲南省生態環境廳</a></li>
+      
+        <li><a href="http://ee.xizang.gov.cn/" target="_blank">西藏自治區生態環境廳</a></li>
+      
+        <li><a href="http://sthjt.shaanxi.gov.cn/" target="_blank">陜西省生態環境廳</a></li>
+      
+        <li><a href="http://sthj.gansu.gov.cn/" target="_blank">甘肅省生態環境廳</a></li>
+      
+        <li><a href="http://sthjt.qinghai.gov.cn/" target="_blank">青海省生態環境廳</a></li>
+      
+        <li><a href="https://sthjt.nx.gov.cn/" target="_blank">寧夏回族自治區生態環境廳</a></li>
+      
+        <li><a href="http://sthjt.xinjiang.gov.cn/" target="_blank">新疆維吾爾自治區生態環境廳</a></li>
+      
+        <li><a href="http://sthjj.xjbt.gov.cn/" target="_blank">新疆生產建設兵團生態環境局</a></li>
+      
+			</ul>
+			<ul>
+      
+        <li><a href="http://permit.mee.gov.cn/permitExt/defaults/default-index!getInformation.action" target="_blank">全國排污許可證管理資訊平臺</a></li>
+      
+        <li><a href="https://www.ceett.org.cn/" target="_blank">國家生態環境科技成果轉化綜合服務平臺</a></li>
+      
+			</ul>
+		</div>
+	</div>
+	<div class="center">
+		<div class="footer_web_linkBox">
+			<!--<a class="footer_web_linkLA" href="http://www.gov.cn/" target="_blank">中國政府網</a>-->
+			<ul class="footer_web_linkUl">
+				<li class="footer_web_linkLi"><a class="footer_web_linkLiA" href="http://www.gov.cn/"  target="_blank">中國政府網</a></li>
+				<li class="footer_web_linkLi footer_web_linkLi2">國務院部門<img src="https://www.mee.gov.cn/images/MEPC_base_footer_v2019_03.png" /></li>
+				<li class="footer_web_linkLi footer_web_linkLi2">部系統門戶網站群<img src="https://www.mee.gov.cn/images/MEPC_base_footer_v2019_03.png" /></li>
+				<li class="footer_web_linkLi footer_web_linkLi2">地方生態環境部門<img src="https://www.mee.gov.cn/images/MEPC_base_footer_v2019_03.png" /></li>
+				<li class="footer_web_linkLi footer_web_linkLi2">其他<img src="https://www.mee.gov.cn/images/MEPC_base_footer_v2019_03.png" /></li>
+			</ul>
+		</div>
+		<div class="footer_web_linkBBox">
+			<span>連結 ：</span>
+			<ul>
+				<li><a href="http://www.npc.gov.cn/"  target="_blank">全國人大</a></li>
+				<li><a href="http://www.cppcc.gov.cn/"  target="_blank">全國政協</a></li>
+				<li><a href="http://www.ccdi.gov.cn/"  target="_blank">國家監察委員會</a></li>
+				<li><a href="http://www.court.gov.cn/"  target="_blank">最高人民法院</a></li>
+				<li><a href="http://www.spp.gov.cn/"  target="_blank">最高人民檢察院</a></li>
+			</ul>
+		</div>
+		<div class="footer_BBox">
+			<a href="http://bszs.conac.cn/sitename?method=show&id=1ACC49F8764D14F7E053012819ACEFF4" target="_blank"><img class="footer_BLImg" src="https://www.mee.gov.cn/images/MEPC_base_footer_v2019_14.png" /></a>
+			<div class="footer_BZBox">
+				<ul>
+					<li><a href="https://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/home/wzsm/" target="_blank">網站聲明</a></li>
+					<li><a href="https://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/home/wzdt/" target="_blank">網站地圖</a></li>
+					<li><a href="https://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/home/lxwm/" target="_blank">聯繫我們</a></li>
+				</ul>
+				<p>
+					版權所有：中華人民共和國生態環境部<span>|</span>ICP備案編號: <a href="https://beian.miit.gov.cn/" target="_blank" style="color:#000">京ICP備05009132號</a>
+				</p>
+				<p>
+					網站標識碼：bm17000009<span>|</span><a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11040102700072" target="_blank" style="color:#000"><img src="https://www.mee.gov.cn/images/babs.png" /> 京公網安備 11040102700072號</a>
+				</p>
+			</div>
+			<div class="footer_BRBox">
+				<a><img src="https://www.mee.gov.cn/images/icon_13.png" width="60" height="60" />手機版</a>
+<a style="cursor: auto;"><img src="https://www.mee.gov.cn/images/2022slh.png" width="121" height="55" /></a>
+<script id="_jiucuo_" sitecode='bm17000009' src='https://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/images/jiucuo.js'></script>
+<!--
+<script id="_jiucuo_" sitecode='bm17000009' src='https://zfwzgl.www.gov.cn/exposure/jiucuo.js'></script>
+-->
+			</div>
+		<!--<a class="style_App" target="_parent">手機版</a>-->
+		</div>
+	</div>
+</div>
+<div class="footerMoble">
+	<p>版權所有：中華人民共和國生態環境部 </p>
+	<p>ICP備案編號: <a href="https://beian.miit.gov.cn/" target="_blank" style="color:#000">京ICP備05009132號</a></p>
+	<p>網站標識碼：bm17000009</p>
+	<p><a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11040102700072" target="_blank" style="color:#000"><img src="https://www.mee.gov.cn/images/babs.png" /> 京公網安備 11040102700072號</a></p>
+	<div class="style_pc">電腦版</div>
+	<p class="footerMobleP">
+		<a href="http://bszs.conac.cn/sitename?method=show&id=1ACC49F8764D14F7E053012819ACEFF4" target="_blank"><img class="footerMobleImg" src="https://www.mee.gov.cn/images/MEPC_base_footer_v2019_14.png" /></a>
+		<a href="https://zfwzgl.www.gov.cn/exposure/jiucuo.html?site_code=bm17000009" target="_blank">
+            <img class="footerMobleImg2" src="https://www.mee.gov.cn/images/MEPC_base_footer_v2019_11.png" />
+        </a>
+	</p>
+	<a class="goTopBtn"></a>
+</div>
+<!--
+<script type="text/javascript">document.write(unescape("%3Cspan id='_ideConac' %3E%3C/span%3E%3Cscript   src='https://dcs.conac.cn/js/33/000/0000/40672392/CA330000000406723920001.js' type='text/javascript'%3E%3C/script%3E"));</script>
+-->
+<script defer async type="text/javascript" src="https://big5.mee.gov.cn/gate/big5/gov.govwza.cn/dist/aria.js?appid=ca7cdadfe5c5be7aa82dd83cdf2639b6" charset="utf-8"></script>
+<div style="display:none">
+<script type="text/javascript">document.write(unescape("%3Cscript src='https://cl3.webterren.com/webdig.js?z=41' type='text/javascript'%3E%3C/script%3E"));</script>
+<script type="text/javascript">wd_paramtracker("_wdxid=000000000000000000000000000000000000000000")</script>
+</div>
+
+<!-- 統計20200825-->
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?0f50400dd25408cef4f1afb556ccb34f";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script>
+$(function () {
+    $("[href='####']").removeAttr("href");
+});
+</script>
+
+
+<link class="stylefile" rel="stylesheet" type="text/css" href="https://www.mee.gov.cn/images/MEPC_link_pc_v2023.css">
+<link class="mobileStyle" rel="stylesheet" type="text/css" href="https://www.mee.gov.cn/images/MEPC_link_mobile_v2023.css">
+<script type="text/javascript" src="https://big5.mee.gov.cn/gate/big5/www.mee.gov.cn/images/hrefclickdate.js"></script>
+<script>
+var isPC = IsPC();//獲取是否為PC端
+    if (isPC) {//如果是PC端載入PC的js和css
+        $(".mobileStyle").remove();
+    } else {//如果是移動端載入移動端的js和css
+        if(window.sessionStorage.getItem("isPc")=="true"){
+            var oMeta = document.createElement('meta');
+            oMeta.content = '';
+            oMeta.name = 'viewport';
+            document.getElementsByTagName('head')[0].appendChild(oMeta);
+            $(".mobileStyle").remove();
+        }else{
+            $(".stylefile").remove();
+        }
+    }
+</script>
+<div class="link-url-wrapper">
+	<div class="link-url-mask"></div>
+	<div class="link-url-inner">
+		<div class="link-p">溫馨提示</div>
+		<div class="content">
+			<h1>您訪問的連結即將離開生態環境部門戶網站，是否繼續？</h1>
+			<p class="link-preview" style="display: none"></p>
+			<!--<p id="ShowDiv">3秒後自動關閉...</p>-->
+			<div class="content-footer">
+				<span id="continue" class="link continue">繼續訪問</span>
+				<span class="link default cancel">取消</span>
+			</div>
+		</div>
+	</div>
+</div>
+</body>
+</html>

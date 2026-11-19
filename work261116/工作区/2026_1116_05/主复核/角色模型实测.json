@@ -1,0 +1,110 @@
+[
+  {
+    "会话": "01a1e48b-a9ca-7f90-91da-01abb66c5f26",
+    "角色": "/root/maker/answer_builder",
+    "实际上下文": [
+      {
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "service_tier": null
+      }
+    ],
+    "线程配置": [
+      {
+        "model": "gpt-6-astra",
+        "reasoning_effort": "high",
+        "service_tier": "priority"
+      }
+    ]
+  },
+  {
+    "会话": "01a1e499-0296-7131-a048-a46836d3741c",
+    "角色": "/root/maker/student_round01",
+    "实际上下文": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "high",
+        "service_tier": null
+      }
+    ],
+    "线程配置": [
+      {
+        "model": "gpt-6-luna",
+        "reasoning_effort": "high",
+        "service_tier": "priority"
+      }
+    ]
+  },
+  {
+    "会话": "01a1e47c-62e8-7e53-a184-55429de4233e",
+    "角色": "/root",
+    "实际上下文": [
+      {
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "service_tier": null
+      }
+    ],
+    "线程配置": [
+      {
+        "model": "gpt-6-astra",
+        "reasoning_effort": "high",
+        "service_tier": "priority"
+      }
+    ]
+  },
+  {
+    "会话": "01a1e47d-3849-7132-8f04-9db5544c8dba",
+    "角色": "/root/reviewer",
+    "实际上下文": [
+      {
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "service_tier": null
+      }
+    ],
+    "线程配置": [
+      {
+        "model": "gpt-6-astra",
+        "reasoning_effort": "high",
+        "service_tier": "priority"
+      }
+    ]
+  },
+  {
+    "会话": "01a1e48b-3be6-7923-b426-bf2ed35135f6",
+    "角色": "/root/maker",
+    "实际上下文": [
+      {
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "service_tier": null
+      }
+    ],
+    "线程配置": [
+      {
+        "model": "gpt-6-astra",
+        "reasoning_effort": "high",
+        "service_tier": "priority"
+      }
+    ]
+  },
+  {
+    "会话": "01a1e47d-149a-70f1-bf22-3a4c5287a1e0",
+    "角色": "/root/explorer",
+    "实际上下文": [
+      {
+        "model": "gpt-6-astra",
+        "effort": "high",
+        "service_tier": null
+      }
+    ],
+    "线程配置": [
+      {
+        "model": "gpt-6-astra",
+        "reasoning_effort": "high",
+        "service_tier": "priority"
+      }
+    ]
+  }
+]

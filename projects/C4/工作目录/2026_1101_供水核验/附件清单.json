@@ -1,0 +1,46 @@
+[
+  {
+    "file": "01_全域供水价格调整方案_征求意见稿.pdf",
+    "url": "https://www.kaiping.gov.cn/attachment/0/377/377858/3497293.pdf",
+    "bytes": 152789,
+    "pages": 5,
+    "sha256": "3ef8faf6aaae1219415803568b1b2dafb18ffe7f2bc350d2f11f78cd3a1096ed"
+  },
+  {
+    "file": "02_全域供水价格调整方案起草说明.pdf",
+    "url": "https://www.kaiping.gov.cn/attachment/0/377/377859/3497293.pdf",
+    "bytes": 389613,
+    "pages": 16,
+    "sha256": "cd1f4a083cce6b54835a109fec4298695edf93cbc85b1fab7573a2a51c8382ae"
+  },
+  {
+    "file": "03_公开征求意见公告.html",
+    "url": "https://www.kaiping.gov.cn/kpsfzhggj/tzgg/content/post_3497293.html",
+    "bytes": 3615,
+    "text_normalized_length": 377,
+    "body_exact_match": true,
+    "sha256": "cb1caf987d51082d9be6bb20f76b34eeace1e681cf5d4a2e744fc80a12b5c006"
+  },
+  {
+    "file": "04_广东省城镇供水价格管理实施办法.html",
+    "url": "https://www.gd.gov.cn/zwgk/gongbao/2022/21/content/post_3988879.html",
+    "bytes": 18239,
+    "text_normalized_length": 4912,
+    "body_exact_match": true,
+    "sha256": "afa74d1c02c38c6526f3f81729ad286a96d4811e79a9f5fa7635fe3e6776c03a"
+  },
+  {
+    "file": "资源/固定资产分类折旧年限表.jpg",
+    "url": "https://www.gd.gov.cn/img/0/875/875829/3988878.jpg",
+    "bytes": 29869,
+    "sha256": "c8841e35332fac84f6c3546b4279ca59a18c8f53916bd5ad04e9201f1a1b6609"
+  },
+  {
+    "file": "05_广东省城镇供水定价成本监审办法.html",
+    "url": "https://www.gd.gov.cn/zwgk/gongbao/2022/21/content/post_3988878.html",
+    "bytes": 21076,
+    "text_normalized_length": 5796,
+    "body_exact_match": true,
+    "sha256": "b617995482a2ee37ff5744337ac84eeb72c8938c7d578ab5e2b967001c928176"
+  }
+]

@@ -1,0 +1,8 @@
+convert /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/改参输入/首批100人.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/改参重算/首批100人.xlsx using filter : Calc MS Excel 2007 XML
+convert /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/改参输入/全启用162人.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/改参重算/全启用162人.xlsx using filter : Calc MS Excel 2007 XML
+convert /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/改参输入/B恢复优先.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/改参重算/B恢复优先.xlsx using filter : Calc MS Excel 2007 XML
+convert /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/改参输入/B大目湾改二级.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/改参重算/B大目湾改二级.xlsx using filter : Calc MS Excel 2007 XML
+convert /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/改参输入/总盘不足.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/改参重算/总盘不足.xlsx using filter : Calc MS Excel 2007 XML
+convert /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/改参输入/默认.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/改参重算/默认.xlsx using filter : Calc MS Excel 2007 XML
+convert /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/改参输入/C首批两站.xlsx as a Calc document -> /root/Work/work261116/工作区/2026_1116_03/第02轮/角色4核验/改参重算/C首批两站.xlsx using filter : Calc MS Excel 2007 XML
+Warning: failed to launch javaldx - java may not function correctly

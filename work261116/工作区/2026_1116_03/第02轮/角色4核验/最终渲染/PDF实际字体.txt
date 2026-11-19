@@ -1,0 +1,6 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+BAAAAA+NotoSerifCJKsc-Regular        Type 1            Builtin          yes yes yes    304  0
+CAAAAA+NotoSerifCJKsc-Bold           Type 1            Builtin          yes yes yes    319  0
+DAAAAA+NotoSerifCJKsc-Regular        Type 1            Builtin          yes yes yes    309  0
+EAAAAA+NotoSerifCJKsc-Regular        Type 1            Builtin          yes yes yes    314  0

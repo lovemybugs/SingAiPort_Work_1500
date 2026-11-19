@@ -1,0 +1,26 @@
+{
+  "round": "第01轮",
+  "started_utc": "2026-11-16 13:39:33 UTC",
+  "student_agent": "/root/maker/student_r01",
+  "requested_model": "gpt-6-luna",
+  "requested_reasoning": "high",
+  "fork_turns": "none",
+  "parent_thread_id": "01a1e48d-93d4-7731-89a2-62f263765032",
+  "input": "/tmp/public_service_student03_r01_01a1e48d/输入",
+  "output": "/tmp/public_service_student03_r01_01a1e48d/答卷",
+  "speed": "config service_tier=fast，与技能标准速度要求不符；工具无速度参数",
+  "isolation": "共享环境独立目录，非物理隔离；待完整日志审计",
+  "state": "已完成，待角色2评分及完整日志有效性核验",
+  "finished_observed_utc": "2026-11-16T13:46:31.990029+00:00",
+  "student_thread_id": "01a1e495-bd10-7873-9f97-4ec5069b08ff",
+  "copied_answer_files": [
+    {
+      "path": "象山县消防近期建设会审意见与资源测算.xlsx",
+      "sha256": "f0dbd2f74808986b8e93217c65e5585bdf0453d76b6f8198fdb11f49f5f004a6"
+    },
+    {
+      "path": "学生最终回复原文.md",
+      "sha256": "9891a3694b2f0a597585bb9c3f01a29cbf63306e1b0d76f6502436063a6551c3"
+    }
+  ]
+}

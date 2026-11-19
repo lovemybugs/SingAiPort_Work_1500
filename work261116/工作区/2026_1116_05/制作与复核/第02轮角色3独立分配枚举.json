@@ -1,0 +1,612 @@
+{
+  "原候选": {
+    "selected": 45,
+    "mass": 100.0,
+    "test": 53.6,
+    "reserve": 46.4,
+    "details": {
+      "小麦粉": {
+        "quota": 6,
+        "eligible": 6,
+        "selected": 6,
+        "mass": 18,
+        "reserve": 9.0,
+        "groups": {
+          "P01": 6
+        }
+      },
+      "大米": {
+        "quota": 6,
+        "eligible": 4,
+        "selected": 4,
+        "mass": 12,
+        "reserve": 6.0,
+        "groups": {
+          "P03": 4
+        }
+      },
+      "挂面": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 10,
+        "reserve": 5,
+        "groups": {
+          "P05": 5
+        }
+      },
+      "谷物加工品": {
+        "quota": 5,
+        "eligible": 10,
+        "selected": 5,
+        "mass": 16,
+        "reserve": 8.0,
+        "groups": {
+          "P02": 1,
+          "P04": 4
+        }
+      },
+      "玉米粉": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 15,
+        "reserve": 7.5,
+        "groups": {
+          "P06": 5
+        }
+      },
+      "米粉": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 5,
+        "reserve": 2.5,
+        "groups": {
+          "P07": 5
+        }
+      },
+      "其他碾磨": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 5,
+        "reserve": 2.5,
+        "groups": {
+          "P08": 5
+        }
+      },
+      "生湿面": {
+        "quota": 5,
+        "eligible": 3,
+        "selected": 3,
+        "mass": 3.6,
+        "reserve": 1.8,
+        "groups": {
+          "P09a": 3,
+          "P09b": 0
+        }
+      },
+      "发酵面": {
+        "quota": 3,
+        "eligible": 3,
+        "selected": 3,
+        "mass": 2.6,
+        "reserve": 0.9,
+        "groups": {
+          "P10a": 1,
+          "P10b": 0,
+          "P10c": 2
+        }
+      },
+      "米粉制品": {
+        "quota": 2,
+        "eligible": 2,
+        "selected": 2,
+        "mass": 4.8,
+        "reserve": 1.2,
+        "groups": {
+          "P11": 2
+        }
+      },
+      "其他粉制品": {
+        "quota": 2,
+        "eligible": 2,
+        "selected": 2,
+        "mass": 8,
+        "reserve": 2,
+        "groups": {
+          "P12": 2
+        }
+      }
+    }
+  },
+  "S1": {
+    "selected": 47,
+    "mass": 102.4,
+    "test": 54.8,
+    "reserve": 47.6,
+    "details": {
+      "小麦粉": {
+        "quota": 6,
+        "eligible": 6,
+        "selected": 6,
+        "mass": 18,
+        "reserve": 9.0,
+        "groups": {
+          "P01": 6
+        }
+      },
+      "大米": {
+        "quota": 6,
+        "eligible": 4,
+        "selected": 4,
+        "mass": 12,
+        "reserve": 6.0,
+        "groups": {
+          "P03": 4
+        }
+      },
+      "挂面": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 10,
+        "reserve": 5,
+        "groups": {
+          "P05": 5
+        }
+      },
+      "谷物加工品": {
+        "quota": 5,
+        "eligible": 10,
+        "selected": 5,
+        "mass": 16,
+        "reserve": 8.0,
+        "groups": {
+          "P02": 1,
+          "P04": 4
+        }
+      },
+      "玉米粉": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 15,
+        "reserve": 7.5,
+        "groups": {
+          "P06": 5
+        }
+      },
+      "米粉": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 5,
+        "reserve": 2.5,
+        "groups": {
+          "P07": 5
+        }
+      },
+      "其他碾磨": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 5,
+        "reserve": 2.5,
+        "groups": {
+          "P08": 5
+        }
+      },
+      "生湿面": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 6.0,
+        "reserve": 3.0,
+        "groups": {
+          "P09a": 3,
+          "P09b": 2
+        }
+      },
+      "发酵面": {
+        "quota": 3,
+        "eligible": 3,
+        "selected": 3,
+        "mass": 2.6,
+        "reserve": 0.9,
+        "groups": {
+          "P10a": 1,
+          "P10b": 0,
+          "P10c": 2
+        }
+      },
+      "米粉制品": {
+        "quota": 2,
+        "eligible": 2,
+        "selected": 2,
+        "mass": 4.8,
+        "reserve": 1.2,
+        "groups": {
+          "P11": 2
+        }
+      },
+      "其他粉制品": {
+        "quota": 2,
+        "eligible": 2,
+        "selected": 2,
+        "mass": 8,
+        "reserve": 2,
+        "groups": {
+          "P12": 2
+        }
+      }
+    }
+  },
+  "S2": {
+    "selected": 45,
+    "mass": 100.0,
+    "test": 53.6,
+    "reserve": 46.4,
+    "details": {
+      "小麦粉": {
+        "quota": 6,
+        "eligible": 6,
+        "selected": 6,
+        "mass": 18,
+        "reserve": 9.0,
+        "groups": {
+          "P01": 6
+        }
+      },
+      "大米": {
+        "quota": 6,
+        "eligible": 4,
+        "selected": 4,
+        "mass": 12,
+        "reserve": 6.0,
+        "groups": {
+          "P03": 4
+        }
+      },
+      "挂面": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 10,
+        "reserve": 5,
+        "groups": {
+          "P05": 5
+        }
+      },
+      "谷物加工品": {
+        "quota": 5,
+        "eligible": 10,
+        "selected": 5,
+        "mass": 16,
+        "reserve": 8.0,
+        "groups": {
+          "P02": 1,
+          "P04": 4
+        }
+      },
+      "玉米粉": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 15,
+        "reserve": 7.5,
+        "groups": {
+          "P06": 5
+        }
+      },
+      "米粉": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 5,
+        "reserve": 2.5,
+        "groups": {
+          "P07": 5
+        }
+      },
+      "其他碾磨": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 5,
+        "reserve": 2.5,
+        "groups": {
+          "P08": 5
+        }
+      },
+      "生湿面": {
+        "quota": 5,
+        "eligible": 3,
+        "selected": 3,
+        "mass": 3.6,
+        "reserve": 1.8,
+        "groups": {
+          "P09a": 3,
+          "P09b": 0
+        }
+      },
+      "发酵面": {
+        "quota": 3,
+        "eligible": 5,
+        "selected": 3,
+        "mass": 2.6,
+        "reserve": 0.9,
+        "groups": {
+          "P10a": 0,
+          "P10b": 1,
+          "P10c": 2
+        }
+      },
+      "米粉制品": {
+        "quota": 2,
+        "eligible": 2,
+        "selected": 2,
+        "mass": 4.8,
+        "reserve": 1.2,
+        "groups": {
+          "P11": 2
+        }
+      },
+      "其他粉制品": {
+        "quota": 2,
+        "eligible": 2,
+        "selected": 2,
+        "mass": 8,
+        "reserve": 2,
+        "groups": {
+          "P12": 2
+        }
+      }
+    }
+  },
+  "S3": {
+    "selected": 43,
+    "mass": 99.0,
+    "test": 53.1,
+    "reserve": 45.9,
+    "details": {
+      "小麦粉": {
+        "quota": 6,
+        "eligible": 6,
+        "selected": 6,
+        "mass": 18,
+        "reserve": 9.0,
+        "groups": {
+          "P01": 6
+        }
+      },
+      "大米": {
+        "quota": 6,
+        "eligible": 4,
+        "selected": 4,
+        "mass": 12,
+        "reserve": 6.0,
+        "groups": {
+          "P03": 4
+        }
+      },
+      "挂面": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 10,
+        "reserve": 5,
+        "groups": {
+          "P05": 5
+        }
+      },
+      "谷物加工品": {
+        "quota": 5,
+        "eligible": 10,
+        "selected": 5,
+        "mass": 16,
+        "reserve": 8.0,
+        "groups": {
+          "P02": 1,
+          "P04": 4
+        }
+      },
+      "玉米粉": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 15,
+        "reserve": 7.5,
+        "groups": {
+          "P06": 5
+        }
+      },
+      "米粉": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 5,
+        "reserve": 2.5,
+        "groups": {
+          "P07": 5
+        }
+      },
+      "其他碾磨": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 5,
+        "reserve": 2.5,
+        "groups": {
+          "P08": 5
+        }
+      },
+      "生湿面": {
+        "quota": 5,
+        "eligible": 3,
+        "selected": 3,
+        "mass": 3.6,
+        "reserve": 1.8,
+        "groups": {
+          "P09a": 3,
+          "P09b": 0
+        }
+      },
+      "发酵面": {
+        "quota": 3,
+        "eligible": 1,
+        "selected": 1,
+        "mass": 1.6,
+        "reserve": 0.4,
+        "groups": {
+          "P10a": 1,
+          "P10b": 0,
+          "P10c": 0
+        }
+      },
+      "米粉制品": {
+        "quota": 2,
+        "eligible": 2,
+        "selected": 2,
+        "mass": 4.8,
+        "reserve": 1.2,
+        "groups": {
+          "P11": 2
+        }
+      },
+      "其他粉制品": {
+        "quota": 2,
+        "eligible": 2,
+        "selected": 2,
+        "mass": 8,
+        "reserve": 2,
+        "groups": {
+          "P12": 2
+        }
+      }
+    }
+  },
+  "S2+S3": {
+    "selected": 45,
+    "mass": 102.2,
+    "test": 55.5,
+    "reserve": 46.7,
+    "details": {
+      "小麦粉": {
+        "quota": 6,
+        "eligible": 6,
+        "selected": 6,
+        "mass": 18,
+        "reserve": 9.0,
+        "groups": {
+          "P01": 6
+        }
+      },
+      "大米": {
+        "quota": 6,
+        "eligible": 4,
+        "selected": 4,
+        "mass": 12,
+        "reserve": 6.0,
+        "groups": {
+          "P03": 4
+        }
+      },
+      "挂面": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 10,
+        "reserve": 5,
+        "groups": {
+          "P05": 5
+        }
+      },
+      "谷物加工品": {
+        "quota": 5,
+        "eligible": 10,
+        "selected": 5,
+        "mass": 16,
+        "reserve": 8.0,
+        "groups": {
+          "P02": 1,
+          "P04": 4
+        }
+      },
+      "玉米粉": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 15,
+        "reserve": 7.5,
+        "groups": {
+          "P06": 5
+        }
+      },
+      "米粉": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 5,
+        "reserve": 2.5,
+        "groups": {
+          "P07": 5
+        }
+      },
+      "其他碾磨": {
+        "quota": 5,
+        "eligible": 5,
+        "selected": 5,
+        "mass": 5,
+        "reserve": 2.5,
+        "groups": {
+          "P08": 5
+        }
+      },
+      "生湿面": {
+        "quota": 5,
+        "eligible": 3,
+        "selected": 3,
+        "mass": 3.6,
+        "reserve": 1.8,
+        "groups": {
+          "P09a": 3,
+          "P09b": 0
+        }
+      },
+      "发酵面": {
+        "quota": 3,
+        "eligible": 3,
+        "selected": 3,
+        "mass": 4.8,
+        "reserve": 1.2,
+        "groups": {
+          "P10a": 1,
+          "P10b": 2,
+          "P10c": 0
+        }
+      },
+      "米粉制品": {
+        "quota": 2,
+        "eligible": 2,
+        "selected": 2,
+        "mass": 4.8,
+        "reserve": 1.2,
+        "groups": {
+          "P11": 2
+        }
+      },
+      "其他粉制品": {
+        "quota": 2,
+        "eligible": 2,
+        "selected": 2,
+        "mass": 8,
+        "reserve": 2,
+        "groups": {
+          "P12": 2
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,522 @@
+[
+  {
+    "pid": 35281,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "mkdir -p /tmp/care_exam_a2e6f34733ba/工作/ocr; pdftoppm -r 200 -png /tmp/care_exam_a2e6f34733ba/输入/附件/老年照料建筑标准.pdf /tmp/care_exam_a2e6f34733ba/工作/ocr/b >/dev/null 2>&1; for f in /tmp/care_exam_a2e6f34733ba/工作/ocr/b-*.png; do tesseract \"$f\" \"${f%.png}\" -l chi_sim+eng 2>/dev/null; done; cat /tmp/care_exam_a2e6f34733ba/工作/ocr/b-*.txt > /tmp/care_exam_a2e6f34733ba/工作/建筑OCR.txt; rg -n -C 2 '认知|护理单元|照料单元|居室|人均|起居|餐厅|餐位|床位|4间|四间' /tmp/care_exam_a2e6f34733ba/工作/建筑OCR.txt | head -120"
+    ]
+  },
+  {
+    "pid": 35945,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "for i in $(seq -w 12 32); do tesseract /tmp/care_exam_a2e6f34733ba/工作/ocr/b-$i.png /tmp/care_exam_a2e6f34733ba/工作/ocr/b-$i -l chi_sim+eng 2>/dev/null; done"
+    ]
+  },
+  {
+    "pid": 36584,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "for i in $(seq -w 14 32); do tesseract /tmp/care_exam_a2e6f34733ba/工作/ocr/b-$i.png /tmp/care_exam_a2e6f34733ba/工作/ocr/b-$i -l eng 2>/dev/null; done"
+    ]
+  },
+  {
+    "pid": 62127,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "mkdir -p /tmp/care_exam_b0a8317b57b2/工作/jgj /tmp/care_exam_b0a8317b57b2/工作/safeocr; pdftoppm -f 1 -l 32 -jpeg -r 135 /tmp/care_exam_b0a8317b57b2/输入/附件/老年照料建筑标准.pdf /tmp/care_exam_b0a8317b57b2/工作/jgj/p >/dev/null 2>&1; for f in /tmp/care_exam_b0a8317b57b2/工作/jgj/*.jpg; do tesseract \"$f\" \"${f%.jpg}\" -l chi_sim+eng 2>/dev/null; done; cat /tmp/care_exam_b0a8317b2/工作/jgj/*.txt > /tmp/care_exam_b0a8317b2/工作/jgj.txt; rg -n '认知|居室|起居|餐厅|使用面积|床位|15人|20人|单元' /tmp/care_exam_b0a8317b2/工作/jgj.txt | head -120"
+    ]
+  },
+  {
+    "pid": 62133,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-01.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-01",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 62429,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_a2e6f34733ba/工作/ocr/b-21.png",
+      "/tmp/care_exam_a2e6f34733ba/工作/ocr/b-21",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 62802,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "ls /tmp/care_exam_b0a8317b57b2/工作/jgj | head; for f in /tmp/care_exam_b0a8317b57b2/工作/jgj/p-*.jpg; do tesseract \"$f\" \"${f%.jpg}\" -l chi_sim+eng 2>/dev/null; done; cat /tmp/care_exam_b0a8317b57b2/工作/jgj/*.txt > /tmp/care_exam_b0a8317b57b2/工作/jgj.txt; rg -n '认知|居室|起居|餐厅|使用面积|床位|15人|20人|单元' /tmp/care_exam_b0a8317b57b2/工作/jgj.txt | head -100"
+    ]
+  },
+  {
+    "pid": 62805,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-01.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-01",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 63577,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "for i in 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32; do f=/tmp/care_exam_b0a8317b57b2/工作/jgj/p-$i.jpg; tesseract \"$f\" \"${f%.jpg}\" -l chi_sim+eng 2>/dev/null; done; cat /tmp/care_exam_b0a8317b57b2/工作/jgj/*.txt > /tmp/care_exam_b0a8317b57b2/工作/jgj.txt; rg -n '认知|居室|起居|餐厅|使用面积|床位|单元' /tmp/care_exam_b0a8317b57b2/工作/jgj.txt | head -100"
+    ]
+  },
+  {
+    "pid": 64492,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-10.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-10 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64493,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-21.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-21 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64494,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-11.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-11 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64495,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-10.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-10",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64496,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-12.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-12 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64497,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-11.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-11",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64498,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-21.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-21",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64499,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-13.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-13 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64500,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-14.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-14 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64501,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-12.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-12",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64502,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-15.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-15 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64503,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-16.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-16 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64504,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-13.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-13",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64505,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-14.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-14",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64506,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-17.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-17 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64507,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-15.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-15",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64508,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-16.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-16",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64509,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-18.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-18 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64510,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-22.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-22 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64511,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-17.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-17",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64512,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-23.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-23 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64513,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-24.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-24 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64514,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-18.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-18",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64515,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-25.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-25 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64516,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-24.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-24",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64517,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-22.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-22",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64518,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-26.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-26 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64519,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-23.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-23",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64520,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-27.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-27 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64521,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-25.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-25",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64522,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-28.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-28 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64523,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-27.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-27",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64524,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-26.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-26",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64525,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-29.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-29 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64526,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-28.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-28",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64527,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-30.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-30 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64528,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-29.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-29",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64531,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-30.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-30",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 64534,
+    "executable": "bash",
+    "args": [
+      "/bin/bash",
+      "-c",
+      "tesseract /tmp/care_exam_b0a8317b57b2/工作/jgj/p-19.jpg /tmp/care_exam_b0a8317b57b2/工作/jgj/p-19 -l chi_sim+eng 2>/dev/null"
+    ]
+  },
+  {
+    "pid": 64537,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-19.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-19",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 82373,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_a2e6f34733ba/工作/ocr/b-21.png",
+      "/tmp/care_exam_a2e6f34733ba/工作/ocr/b-21",
+      "-l",
+      "chi_sim+eng"
+    ]
+  },
+  {
+    "pid": 96576,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_a2e6f34733ba/工作/ocr/b-30.png",
+      "/tmp/care_exam_a2e6f34733ba/工作/ocr/b-30",
+      "-l",
+      "eng"
+    ]
+  },
+  {
+    "pid": 100340,
+    "executable": "tesseract",
+    "args": [
+      "tesseract",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-07.jpg",
+      "/tmp/care_exam_b0a8317b57b2/工作/jgj/p-07",
+      "-l",
+      "chi_sim+eng"
+    ]
+  }
+]

@@ -1,0 +1,2481 @@
+{
+  "A": {
+    "new": [
+      {
+        "car": 2,
+        "staff": 15,
+        "cost": 1020
+      },
+      {
+        "car": 2,
+        "staff": 15,
+        "cost": 1020
+      },
+      {
+        "car": 2,
+        "staff": 15,
+        "cost": 1020
+      }
+    ],
+    "states": {
+      "基线": {
+        "retained": [
+          7,
+          4,
+          2
+        ],
+        "purchase": [
+          0,
+          1
+        ],
+        "built": [
+          7,
+          5
+        ],
+        "staff": [
+          42,
+          30
+        ],
+        "base_cost": 1335,
+        "base_staff": 72,
+        "combinations": [
+          {
+            "x": [
+              0,
+              0,
+              0
+            ],
+            "first_cost": 1335,
+            "first_people": 72,
+            "later_cost": 3060,
+            "feasible": true,
+            "rank": [
+              0,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              0,
+              1
+            ],
+            "first_cost": 2355,
+            "first_people": 87,
+            "later_cost": 2040,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              0
+            ],
+            "first_cost": 2355,
+            "first_people": 87,
+            "later_cost": 2040,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              1
+            ],
+            "first_cost": 3375,
+            "first_people": 102,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              0
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              0
+            ],
+            "first_cost": 2355,
+            "first_people": 87,
+            "later_cost": 2040,
+            "feasible": true,
+            "rank": [
+              1,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              1
+            ],
+            "first_cost": 3375,
+            "first_people": 102,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              0
+            ],
+            "first_cost": 3375,
+            "first_people": 102,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              1
+            ],
+            "first_cost": 4395,
+            "first_people": 117,
+            "later_cost": 0,
+            "feasible": false,
+            "rank": [
+              3,
+              1
+            ]
+          }
+        ],
+        "full_cost": 4395,
+        "full_staff": 117
+      },
+      "差归大队": {
+        "retained": [
+          6,
+          4,
+          2
+        ],
+        "purchase": [
+          0,
+          1
+        ],
+        "built": [
+          6,
+          5
+        ],
+        "staff": [
+          36,
+          30
+        ],
+        "base_cost": 1335,
+        "base_staff": 66,
+        "combinations": [
+          {
+            "x": [
+              0,
+              0,
+              0
+            ],
+            "first_cost": 1335,
+            "first_people": 66,
+            "later_cost": 3060,
+            "feasible": true,
+            "rank": [
+              0,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              0,
+              1
+            ],
+            "first_cost": 2355,
+            "first_people": 81,
+            "later_cost": 2040,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              0
+            ],
+            "first_cost": 2355,
+            "first_people": 81,
+            "later_cost": 2040,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              1
+            ],
+            "first_cost": 3375,
+            "first_people": 96,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              0
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              0
+            ],
+            "first_cost": 2355,
+            "first_people": 81,
+            "later_cost": 2040,
+            "feasible": true,
+            "rank": [
+              1,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              1
+            ],
+            "first_cost": 3375,
+            "first_people": 96,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              0
+            ],
+            "first_cost": 3375,
+            "first_people": 96,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              1
+            ],
+            "first_cost": 4395,
+            "first_people": 111,
+            "later_cost": 0,
+            "feasible": false,
+            "rank": [
+              3,
+              1
+            ]
+          }
+        ],
+        "full_cost": 4395,
+        "full_staff": 111
+      },
+      "差归石浦": {
+        "retained": [
+          7,
+          3,
+          2
+        ],
+        "purchase": [
+          0,
+          2
+        ],
+        "built": [
+          7,
+          5
+        ],
+        "staff": [
+          42,
+          30
+        ],
+        "base_cost": 1420,
+        "base_staff": 72,
+        "combinations": [
+          {
+            "x": [
+              0,
+              0,
+              0
+            ],
+            "first_cost": 1420,
+            "first_people": 72,
+            "later_cost": 3060,
+            "feasible": true,
+            "rank": [
+              0,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              0,
+              1
+            ],
+            "first_cost": 2440,
+            "first_people": 87,
+            "later_cost": 2040,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              0
+            ],
+            "first_cost": 2440,
+            "first_people": 87,
+            "later_cost": 2040,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              1
+            ],
+            "first_cost": 3460,
+            "first_people": 102,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              0
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              0
+            ],
+            "first_cost": 2440,
+            "first_people": 87,
+            "later_cost": 2040,
+            "feasible": true,
+            "rank": [
+              1,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              1
+            ],
+            "first_cost": 3460,
+            "first_people": 102,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              0
+            ],
+            "first_cost": 3460,
+            "first_people": 102,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              1
+            ],
+            "first_cost": 4480,
+            "first_people": 117,
+            "later_cost": 0,
+            "feasible": false,
+            "rank": [
+              3,
+              1
+            ]
+          }
+        ],
+        "full_cost": 4480,
+        "full_staff": 117
+      },
+      "差归旧产业园": {
+        "retained": [
+          7,
+          4,
+          1
+        ],
+        "purchase": [
+          0,
+          1
+        ],
+        "built": [
+          7,
+          5
+        ],
+        "staff": [
+          42,
+          30
+        ],
+        "base_cost": 1335,
+        "base_staff": 72,
+        "combinations": [
+          {
+            "x": [
+              0,
+              0,
+              0
+            ],
+            "first_cost": 1335,
+            "first_people": 72,
+            "later_cost": 3060,
+            "feasible": true,
+            "rank": [
+              0,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              0,
+              1
+            ],
+            "first_cost": 2355,
+            "first_people": 87,
+            "later_cost": 2040,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              0
+            ],
+            "first_cost": 2355,
+            "first_people": 87,
+            "later_cost": 2040,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              1
+            ],
+            "first_cost": 3375,
+            "first_people": 102,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              0
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              0
+            ],
+            "first_cost": 2355,
+            "first_people": 87,
+            "later_cost": 2040,
+            "feasible": true,
+            "rank": [
+              1,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              1
+            ],
+            "first_cost": 3375,
+            "first_people": 102,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              0
+            ],
+            "first_cost": 3375,
+            "first_people": 102,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              1
+            ],
+            "first_cost": 4395,
+            "first_people": 117,
+            "later_cost": 0,
+            "feasible": false,
+            "rank": [
+              3,
+              1
+            ]
+          }
+        ],
+        "full_cost": 4395,
+        "full_staff": 117
+      }
+    },
+    "robust_combinations": [
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "cost_max": 1420,
+        "staff_max": 72,
+        "later_cost": 3060,
+        "feasible": true,
+        "rank": [
+          0,
+          0
+        ]
+      },
+      {
+        "x": [
+          0,
+          0,
+          1
+        ],
+        "cost_max": 2440,
+        "staff_max": 87,
+        "later_cost": 2040,
+        "feasible": true,
+        "rank": [
+          1,
+          0
+        ]
+      },
+      {
+        "x": [
+          0,
+          1,
+          0
+        ],
+        "cost_max": 2440,
+        "staff_max": 87,
+        "later_cost": 2040,
+        "feasible": true,
+        "rank": [
+          1,
+          0
+        ]
+      },
+      {
+        "x": [
+          0,
+          1,
+          1
+        ],
+        "cost_max": 3460,
+        "staff_max": 102,
+        "later_cost": 1020,
+        "feasible": true,
+        "rank": [
+          2,
+          0
+        ]
+      },
+      {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "cost_max": 2440,
+        "staff_max": 87,
+        "later_cost": 2040,
+        "feasible": true,
+        "rank": [
+          1,
+          1
+        ]
+      },
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "cost_max": 3460,
+        "staff_max": 102,
+        "later_cost": 1020,
+        "feasible": true,
+        "rank": [
+          2,
+          1
+        ]
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "cost_max": 3460,
+        "staff_max": 102,
+        "later_cost": 1020,
+        "feasible": true,
+        "rank": [
+          2,
+          1
+        ]
+      },
+      {
+        "x": [
+          1,
+          1,
+          1
+        ],
+        "cost_max": 4480,
+        "staff_max": 117,
+        "later_cost": 0,
+        "feasible": false,
+        "rank": [
+          3,
+          1
+        ]
+      }
+    ],
+    "baseline_best": [
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "first_cost": 3375,
+        "first_people": 102,
+        "later_cost": 1020,
+        "feasible": true,
+        "rank": [
+          2,
+          1
+        ]
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "first_cost": 3375,
+        "first_people": 102,
+        "later_cost": 1020,
+        "feasible": true,
+        "rank": [
+          2,
+          1
+        ]
+      }
+    ],
+    "fixed_best": [
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "cost_max": 3460,
+        "staff_max": 102,
+        "later_cost": 1020,
+        "feasible": true,
+        "rank": [
+          2,
+          1
+        ]
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "cost_max": 3460,
+        "staff_max": 102,
+        "later_cost": 1020,
+        "feasible": true,
+        "rank": [
+          2,
+          1
+        ]
+      }
+    ],
+    "adjusted_best": [
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "cost_max": 3460,
+        "staff_max": 102,
+        "later_cost": 1020,
+        "feasible": true,
+        "rank": [
+          2,
+          1
+        ],
+        "first_limit_interval": [
+          3460,
+          4310
+        ],
+        "transfer_interval": [
+          -190,
+          660
+        ],
+        "closest_first_limit": 3650,
+        "closest_later_limit": 1680,
+        "transfer": 0
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "cost_max": 3460,
+        "staff_max": 102,
+        "later_cost": 1020,
+        "feasible": true,
+        "rank": [
+          2,
+          1
+        ],
+        "first_limit_interval": [
+          3460,
+          4310
+        ],
+        "transfer_interval": [
+          -190,
+          660
+        ],
+        "closest_first_limit": 3650,
+        "closest_later_limit": 1680,
+        "transfer": 0
+      }
+    ],
+    "full_cost_range": [
+      4395,
+      4480
+    ],
+    "full_staff_range": [
+      111,
+      117
+    ],
+    "additional_final_staff": 0
+  },
+  "B": {
+    "new": [
+      {
+        "car": 5,
+        "staff": 30,
+        "cost": 1275
+      },
+      {
+        "car": 2,
+        "staff": 15,
+        "cost": 1020
+      },
+      {
+        "car": 2,
+        "staff": 15,
+        "cost": 1020
+      }
+    ],
+    "states": {
+      "基线": {
+        "retained": [
+          7,
+          4,
+          2
+        ],
+        "purchase": [
+          0,
+          1
+        ],
+        "built": [
+          7,
+          5
+        ],
+        "staff": [
+          42,
+          30
+        ],
+        "base_cost": 1335,
+        "base_staff": 72,
+        "combinations": [
+          {
+            "x": [
+              0,
+              0,
+              0
+            ],
+            "first_cost": 1335,
+            "first_people": 72,
+            "later_cost": 3315,
+            "feasible": true,
+            "rank": [
+              0,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              0,
+              1
+            ],
+            "first_cost": 2355,
+            "first_people": 87,
+            "later_cost": 2295,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              0
+            ],
+            "first_cost": 2355,
+            "first_people": 87,
+            "later_cost": 2295,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              1
+            ],
+            "first_cost": 3375,
+            "first_people": 102,
+            "later_cost": 1275,
+            "feasible": true,
+            "rank": [
+              2,
+              0
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              0
+            ],
+            "first_cost": 2610,
+            "first_people": 102,
+            "later_cost": 2040,
+            "feasible": true,
+            "rank": [
+              1,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              1
+            ],
+            "first_cost": 3630,
+            "first_people": 117,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              0
+            ],
+            "first_cost": 3630,
+            "first_people": 117,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              1
+            ],
+            "first_cost": 4650,
+            "first_people": 132,
+            "later_cost": 0,
+            "feasible": false,
+            "rank": [
+              3,
+              1
+            ]
+          }
+        ],
+        "full_cost": 4650,
+        "full_staff": 132
+      },
+      "差归大队": {
+        "retained": [
+          6,
+          4,
+          2
+        ],
+        "purchase": [
+          0,
+          1
+        ],
+        "built": [
+          6,
+          5
+        ],
+        "staff": [
+          36,
+          30
+        ],
+        "base_cost": 1335,
+        "base_staff": 66,
+        "combinations": [
+          {
+            "x": [
+              0,
+              0,
+              0
+            ],
+            "first_cost": 1335,
+            "first_people": 66,
+            "later_cost": 3315,
+            "feasible": true,
+            "rank": [
+              0,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              0,
+              1
+            ],
+            "first_cost": 2355,
+            "first_people": 81,
+            "later_cost": 2295,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              0
+            ],
+            "first_cost": 2355,
+            "first_people": 81,
+            "later_cost": 2295,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              1
+            ],
+            "first_cost": 3375,
+            "first_people": 96,
+            "later_cost": 1275,
+            "feasible": true,
+            "rank": [
+              2,
+              0
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              0
+            ],
+            "first_cost": 2610,
+            "first_people": 96,
+            "later_cost": 2040,
+            "feasible": true,
+            "rank": [
+              1,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              1
+            ],
+            "first_cost": 3630,
+            "first_people": 111,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              0
+            ],
+            "first_cost": 3630,
+            "first_people": 111,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              1
+            ],
+            "first_cost": 4650,
+            "first_people": 126,
+            "later_cost": 0,
+            "feasible": false,
+            "rank": [
+              3,
+              1
+            ]
+          }
+        ],
+        "full_cost": 4650,
+        "full_staff": 126
+      },
+      "差归石浦": {
+        "retained": [
+          7,
+          3,
+          2
+        ],
+        "purchase": [
+          0,
+          2
+        ],
+        "built": [
+          7,
+          5
+        ],
+        "staff": [
+          42,
+          30
+        ],
+        "base_cost": 1420,
+        "base_staff": 72,
+        "combinations": [
+          {
+            "x": [
+              0,
+              0,
+              0
+            ],
+            "first_cost": 1420,
+            "first_people": 72,
+            "later_cost": 3315,
+            "feasible": true,
+            "rank": [
+              0,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              0,
+              1
+            ],
+            "first_cost": 2440,
+            "first_people": 87,
+            "later_cost": 2295,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              0
+            ],
+            "first_cost": 2440,
+            "first_people": 87,
+            "later_cost": 2295,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              1
+            ],
+            "first_cost": 3460,
+            "first_people": 102,
+            "later_cost": 1275,
+            "feasible": true,
+            "rank": [
+              2,
+              0
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              0
+            ],
+            "first_cost": 2695,
+            "first_people": 102,
+            "later_cost": 2040,
+            "feasible": true,
+            "rank": [
+              1,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              1
+            ],
+            "first_cost": 3715,
+            "first_people": 117,
+            "later_cost": 1020,
+            "feasible": false,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              0
+            ],
+            "first_cost": 3715,
+            "first_people": 117,
+            "later_cost": 1020,
+            "feasible": false,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              1
+            ],
+            "first_cost": 4735,
+            "first_people": 132,
+            "later_cost": 0,
+            "feasible": false,
+            "rank": [
+              3,
+              1
+            ]
+          }
+        ],
+        "full_cost": 4735,
+        "full_staff": 132
+      },
+      "差归旧产业园": {
+        "retained": [
+          7,
+          4,
+          1
+        ],
+        "purchase": [
+          0,
+          1
+        ],
+        "built": [
+          7,
+          5
+        ],
+        "staff": [
+          42,
+          30
+        ],
+        "base_cost": 1335,
+        "base_staff": 72,
+        "combinations": [
+          {
+            "x": [
+              0,
+              0,
+              0
+            ],
+            "first_cost": 1335,
+            "first_people": 72,
+            "later_cost": 3315,
+            "feasible": true,
+            "rank": [
+              0,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              0,
+              1
+            ],
+            "first_cost": 2355,
+            "first_people": 87,
+            "later_cost": 2295,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              0
+            ],
+            "first_cost": 2355,
+            "first_people": 87,
+            "later_cost": 2295,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              1
+            ],
+            "first_cost": 3375,
+            "first_people": 102,
+            "later_cost": 1275,
+            "feasible": true,
+            "rank": [
+              2,
+              0
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              0
+            ],
+            "first_cost": 2610,
+            "first_people": 102,
+            "later_cost": 2040,
+            "feasible": true,
+            "rank": [
+              1,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              1
+            ],
+            "first_cost": 3630,
+            "first_people": 117,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              0
+            ],
+            "first_cost": 3630,
+            "first_people": 117,
+            "later_cost": 1020,
+            "feasible": true,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              1
+            ],
+            "first_cost": 4650,
+            "first_people": 132,
+            "later_cost": 0,
+            "feasible": false,
+            "rank": [
+              3,
+              1
+            ]
+          }
+        ],
+        "full_cost": 4650,
+        "full_staff": 132
+      }
+    },
+    "robust_combinations": [
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "cost_max": 1420,
+        "staff_max": 72,
+        "later_cost": 3315,
+        "feasible": true,
+        "rank": [
+          0,
+          0
+        ]
+      },
+      {
+        "x": [
+          0,
+          0,
+          1
+        ],
+        "cost_max": 2440,
+        "staff_max": 87,
+        "later_cost": 2295,
+        "feasible": true,
+        "rank": [
+          1,
+          0
+        ]
+      },
+      {
+        "x": [
+          0,
+          1,
+          0
+        ],
+        "cost_max": 2440,
+        "staff_max": 87,
+        "later_cost": 2295,
+        "feasible": true,
+        "rank": [
+          1,
+          0
+        ]
+      },
+      {
+        "x": [
+          0,
+          1,
+          1
+        ],
+        "cost_max": 3460,
+        "staff_max": 102,
+        "later_cost": 1275,
+        "feasible": true,
+        "rank": [
+          2,
+          0
+        ]
+      },
+      {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "cost_max": 2695,
+        "staff_max": 102,
+        "later_cost": 2040,
+        "feasible": true,
+        "rank": [
+          1,
+          1
+        ]
+      },
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "cost_max": 3715,
+        "staff_max": 117,
+        "later_cost": 1020,
+        "feasible": false,
+        "rank": [
+          2,
+          1
+        ]
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "cost_max": 3715,
+        "staff_max": 117,
+        "later_cost": 1020,
+        "feasible": false,
+        "rank": [
+          2,
+          1
+        ]
+      },
+      {
+        "x": [
+          1,
+          1,
+          1
+        ],
+        "cost_max": 4735,
+        "staff_max": 132,
+        "later_cost": 0,
+        "feasible": false,
+        "rank": [
+          3,
+          1
+        ]
+      }
+    ],
+    "baseline_best": [
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "first_cost": 3630,
+        "first_people": 117,
+        "later_cost": 1020,
+        "feasible": true,
+        "rank": [
+          2,
+          1
+        ]
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "first_cost": 3630,
+        "first_people": 117,
+        "later_cost": 1020,
+        "feasible": true,
+        "rank": [
+          2,
+          1
+        ]
+      }
+    ],
+    "fixed_best": [
+      {
+        "x": [
+          0,
+          1,
+          1
+        ],
+        "cost_max": 3460,
+        "staff_max": 102,
+        "later_cost": 1275,
+        "feasible": true,
+        "rank": [
+          2,
+          0
+        ]
+      }
+    ],
+    "adjusted_best": [
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "cost_max": 3715,
+        "staff_max": 117,
+        "later_cost": 1020,
+        "feasible": false,
+        "rank": [
+          2,
+          1
+        ],
+        "first_limit_interval": [
+          3715,
+          4310
+        ],
+        "transfer_interval": [
+          65,
+          660
+        ],
+        "closest_first_limit": 3715,
+        "closest_later_limit": 1615,
+        "transfer": 65
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "cost_max": 3715,
+        "staff_max": 117,
+        "later_cost": 1020,
+        "feasible": false,
+        "rank": [
+          2,
+          1
+        ],
+        "first_limit_interval": [
+          3715,
+          4310
+        ],
+        "transfer_interval": [
+          65,
+          660
+        ],
+        "closest_first_limit": 3715,
+        "closest_later_limit": 1615,
+        "transfer": 65
+      }
+    ],
+    "full_cost_range": [
+      4650,
+      4735
+    ],
+    "full_staff_range": [
+      126,
+      132
+    ],
+    "additional_final_staff": 0
+  },
+  "C": {
+    "new": [
+      {
+        "car": 5,
+        "staff": 30,
+        "cost": 1275
+      },
+      {
+        "car": 5,
+        "staff": 30,
+        "cost": 1275
+      },
+      {
+        "car": 5,
+        "staff": 30,
+        "cost": 1275
+      }
+    ],
+    "states": {
+      "基线": {
+        "retained": [
+          7,
+          4,
+          2
+        ],
+        "purchase": [
+          0,
+          1
+        ],
+        "built": [
+          7,
+          5
+        ],
+        "staff": [
+          42,
+          30
+        ],
+        "base_cost": 1335,
+        "base_staff": 72,
+        "combinations": [
+          {
+            "x": [
+              0,
+              0,
+              0
+            ],
+            "first_cost": 1335,
+            "first_people": 72,
+            "later_cost": 3825,
+            "feasible": true,
+            "rank": [
+              0,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              0,
+              1
+            ],
+            "first_cost": 2610,
+            "first_people": 102,
+            "later_cost": 2550,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              0
+            ],
+            "first_cost": 2610,
+            "first_people": 102,
+            "later_cost": 2550,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              1
+            ],
+            "first_cost": 3885,
+            "first_people": 132,
+            "later_cost": 1275,
+            "feasible": false,
+            "rank": [
+              2,
+              0
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              0
+            ],
+            "first_cost": 2610,
+            "first_people": 102,
+            "later_cost": 2550,
+            "feasible": true,
+            "rank": [
+              1,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              1
+            ],
+            "first_cost": 3885,
+            "first_people": 132,
+            "later_cost": 1275,
+            "feasible": false,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              0
+            ],
+            "first_cost": 3885,
+            "first_people": 132,
+            "later_cost": 1275,
+            "feasible": false,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              1
+            ],
+            "first_cost": 5160,
+            "first_people": 162,
+            "later_cost": 0,
+            "feasible": false,
+            "rank": [
+              3,
+              1
+            ]
+          }
+        ],
+        "full_cost": 5160,
+        "full_staff": 162
+      },
+      "差归大队": {
+        "retained": [
+          6,
+          4,
+          2
+        ],
+        "purchase": [
+          0,
+          1
+        ],
+        "built": [
+          6,
+          5
+        ],
+        "staff": [
+          36,
+          30
+        ],
+        "base_cost": 1335,
+        "base_staff": 66,
+        "combinations": [
+          {
+            "x": [
+              0,
+              0,
+              0
+            ],
+            "first_cost": 1335,
+            "first_people": 66,
+            "later_cost": 3825,
+            "feasible": true,
+            "rank": [
+              0,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              0,
+              1
+            ],
+            "first_cost": 2610,
+            "first_people": 96,
+            "later_cost": 2550,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              0
+            ],
+            "first_cost": 2610,
+            "first_people": 96,
+            "later_cost": 2550,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              1
+            ],
+            "first_cost": 3885,
+            "first_people": 126,
+            "later_cost": 1275,
+            "feasible": false,
+            "rank": [
+              2,
+              0
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              0
+            ],
+            "first_cost": 2610,
+            "first_people": 96,
+            "later_cost": 2550,
+            "feasible": true,
+            "rank": [
+              1,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              1
+            ],
+            "first_cost": 3885,
+            "first_people": 126,
+            "later_cost": 1275,
+            "feasible": false,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              0
+            ],
+            "first_cost": 3885,
+            "first_people": 126,
+            "later_cost": 1275,
+            "feasible": false,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              1
+            ],
+            "first_cost": 5160,
+            "first_people": 156,
+            "later_cost": 0,
+            "feasible": false,
+            "rank": [
+              3,
+              1
+            ]
+          }
+        ],
+        "full_cost": 5160,
+        "full_staff": 156
+      },
+      "差归石浦": {
+        "retained": [
+          7,
+          3,
+          2
+        ],
+        "purchase": [
+          0,
+          2
+        ],
+        "built": [
+          7,
+          5
+        ],
+        "staff": [
+          42,
+          30
+        ],
+        "base_cost": 1420,
+        "base_staff": 72,
+        "combinations": [
+          {
+            "x": [
+              0,
+              0,
+              0
+            ],
+            "first_cost": 1420,
+            "first_people": 72,
+            "later_cost": 3825,
+            "feasible": true,
+            "rank": [
+              0,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              0,
+              1
+            ],
+            "first_cost": 2695,
+            "first_people": 102,
+            "later_cost": 2550,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              0
+            ],
+            "first_cost": 2695,
+            "first_people": 102,
+            "later_cost": 2550,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              1
+            ],
+            "first_cost": 3970,
+            "first_people": 132,
+            "later_cost": 1275,
+            "feasible": false,
+            "rank": [
+              2,
+              0
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              0
+            ],
+            "first_cost": 2695,
+            "first_people": 102,
+            "later_cost": 2550,
+            "feasible": true,
+            "rank": [
+              1,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              1
+            ],
+            "first_cost": 3970,
+            "first_people": 132,
+            "later_cost": 1275,
+            "feasible": false,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              0
+            ],
+            "first_cost": 3970,
+            "first_people": 132,
+            "later_cost": 1275,
+            "feasible": false,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              1
+            ],
+            "first_cost": 5245,
+            "first_people": 162,
+            "later_cost": 0,
+            "feasible": false,
+            "rank": [
+              3,
+              1
+            ]
+          }
+        ],
+        "full_cost": 5245,
+        "full_staff": 162
+      },
+      "差归旧产业园": {
+        "retained": [
+          7,
+          4,
+          1
+        ],
+        "purchase": [
+          0,
+          1
+        ],
+        "built": [
+          7,
+          5
+        ],
+        "staff": [
+          42,
+          30
+        ],
+        "base_cost": 1335,
+        "base_staff": 72,
+        "combinations": [
+          {
+            "x": [
+              0,
+              0,
+              0
+            ],
+            "first_cost": 1335,
+            "first_people": 72,
+            "later_cost": 3825,
+            "feasible": true,
+            "rank": [
+              0,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              0,
+              1
+            ],
+            "first_cost": 2610,
+            "first_people": 102,
+            "later_cost": 2550,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              0
+            ],
+            "first_cost": 2610,
+            "first_people": 102,
+            "later_cost": 2550,
+            "feasible": true,
+            "rank": [
+              1,
+              0
+            ]
+          },
+          {
+            "x": [
+              0,
+              1,
+              1
+            ],
+            "first_cost": 3885,
+            "first_people": 132,
+            "later_cost": 1275,
+            "feasible": false,
+            "rank": [
+              2,
+              0
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              0
+            ],
+            "first_cost": 2610,
+            "first_people": 102,
+            "later_cost": 2550,
+            "feasible": true,
+            "rank": [
+              1,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              0,
+              1
+            ],
+            "first_cost": 3885,
+            "first_people": 132,
+            "later_cost": 1275,
+            "feasible": false,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              0
+            ],
+            "first_cost": 3885,
+            "first_people": 132,
+            "later_cost": 1275,
+            "feasible": false,
+            "rank": [
+              2,
+              1
+            ]
+          },
+          {
+            "x": [
+              1,
+              1,
+              1
+            ],
+            "first_cost": 5160,
+            "first_people": 162,
+            "later_cost": 0,
+            "feasible": false,
+            "rank": [
+              3,
+              1
+            ]
+          }
+        ],
+        "full_cost": 5160,
+        "full_staff": 162
+      }
+    },
+    "robust_combinations": [
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "cost_max": 1420,
+        "staff_max": 72,
+        "later_cost": 3825,
+        "feasible": true,
+        "rank": [
+          0,
+          0
+        ]
+      },
+      {
+        "x": [
+          0,
+          0,
+          1
+        ],
+        "cost_max": 2695,
+        "staff_max": 102,
+        "later_cost": 2550,
+        "feasible": true,
+        "rank": [
+          1,
+          0
+        ]
+      },
+      {
+        "x": [
+          0,
+          1,
+          0
+        ],
+        "cost_max": 2695,
+        "staff_max": 102,
+        "later_cost": 2550,
+        "feasible": true,
+        "rank": [
+          1,
+          0
+        ]
+      },
+      {
+        "x": [
+          0,
+          1,
+          1
+        ],
+        "cost_max": 3970,
+        "staff_max": 132,
+        "later_cost": 1275,
+        "feasible": false,
+        "rank": [
+          2,
+          0
+        ]
+      },
+      {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "cost_max": 2695,
+        "staff_max": 102,
+        "later_cost": 2550,
+        "feasible": true,
+        "rank": [
+          1,
+          1
+        ]
+      },
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "cost_max": 3970,
+        "staff_max": 132,
+        "later_cost": 1275,
+        "feasible": false,
+        "rank": [
+          2,
+          1
+        ]
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "cost_max": 3970,
+        "staff_max": 132,
+        "later_cost": 1275,
+        "feasible": false,
+        "rank": [
+          2,
+          1
+        ]
+      },
+      {
+        "x": [
+          1,
+          1,
+          1
+        ],
+        "cost_max": 5245,
+        "staff_max": 162,
+        "later_cost": 0,
+        "feasible": false,
+        "rank": [
+          3,
+          1
+        ]
+      }
+    ],
+    "baseline_best": [
+      {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "first_cost": 2610,
+        "first_people": 102,
+        "later_cost": 2550,
+        "feasible": true,
+        "rank": [
+          1,
+          1
+        ]
+      }
+    ],
+    "fixed_best": [
+      {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "cost_max": 2695,
+        "staff_max": 102,
+        "later_cost": 2550,
+        "feasible": true,
+        "rank": [
+          1,
+          1
+        ]
+      }
+    ],
+    "adjusted_best": [
+      {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "cost_max": 2695,
+        "staff_max": 102,
+        "later_cost": 2550,
+        "feasible": true,
+        "rank": [
+          1,
+          1
+        ],
+        "first_limit_interval": [
+          2695,
+          2780
+        ],
+        "transfer_interval": [
+          -955,
+          -870
+        ],
+        "closest_first_limit": 2780,
+        "closest_later_limit": 2550,
+        "transfer": -870
+      }
+    ],
+    "full_cost_range": [
+      5160,
+      5245
+    ],
+    "full_staff_range": [
+      156,
+      162
+    ],
+    "additional_final_staff": 12
+  }
+}

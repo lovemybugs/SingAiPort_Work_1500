@@ -1,0 +1,23 @@
+{
+  "frozen_at": "2026-11-16T21:42:52.175186+08:00",
+  "version": "2026_1116_05 第01轮",
+  "threshold": "gpt-6-luna/high 全新无委派有效盲测总分严格<60，主要实质失分",
+  "pdf_pages": [
+    394,
+    100,
+    23
+  ],
+  "pdf_count": 3,
+  "pdf_total_pages": 517,
+  "rubric_count": 37,
+  "total_points": 100,
+  "sha256": {
+    "题目.md": "d441e7689880e0f1764958071fb1a51f435c45b314e5b54f5f29782894a87e61",
+    "评分标准.md": "b84106acdee75d64e2f41e909451ebce08ec7bc7dfdfff2d962e8ca958797d59",
+    "输入/题干.md": "74467ba1c7f5da17f75053927432fb7f2222bb9cedb01def447c827bb33d4f39",
+    "输入/附件/国抽实施细则2024.pdf": "d0146d7b2731e9e6494476f22ca782eb6f1cb745c2362df2d4a168bc8be09217",
+    "输入/附件/许昌2024抽检采购.pdf": "9536fbdbeb044e907733f107f1465874cd0ea87928f91f3744b781b601380d20",
+    "输入/附件/食品安全抽样检验管理办法2022.pdf": "efcc4f5ec47181c6beda7511adc46b1337f3ff84936317a6b628ffb82dd5d552",
+    "标准答案附件/D包粮食抽检执行附表.xlsx": "1644b81251e0a3dd951e1cafbf80dcacb403afb4db93c640f011baf80d65bced"
+  }
+}

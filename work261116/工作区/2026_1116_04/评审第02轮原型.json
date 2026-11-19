@@ -1,0 +1,134 @@
+{
+  "scenarios": {
+    "49单元": {
+      "best": [
+        20,
+        38
+      ],
+      "hosts": [
+        5
+      ],
+      "witness": {
+        "host": 5,
+        "extra_after_base": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        "cognitive": 20,
+        "total": 38,
+        "capacity": [
+          0,
+          4,
+          3,
+          3,
+          21,
+          7
+        ]
+      }
+    },
+    "49两单元": {
+      "best": [
+        21,
+        38
+      ],
+      "hosts": [
+        5
+      ],
+      "witness": {
+        "host": 5,
+        "extra_after_base": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        "cognitive": 21,
+        "total": 38,
+        "capacity": [
+          0,
+          4,
+          3,
+          3,
+          21,
+          7
+        ]
+      }
+    },
+    "50两单元": {
+      "best": [
+        22,
+        42
+      ],
+      "hosts": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "witness": {
+        "host": 5,
+        "extra_after_base": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        "cognitive": 22,
+        "total": 42,
+        "capacity": [
+          0,
+          4,
+          3,
+          3,
+          26,
+          7
+        ]
+      }
+    },
+    "50追加空间": {
+      "best": [
+        23,
+        43
+      ],
+      "hosts": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "witness": {
+        "host": 5,
+        "extra_after_base": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        "cognitive": 23,
+        "total": 43,
+        "capacity": [
+          0,
+          4,
+          3,
+          3,
+          26,
+          7
+        ]
+      }
+    }
+  },
+  "space_maxima": {
+    "(132, 44, 36)": 22,
+    "(138, 46, 40)": 23
+  }
+}

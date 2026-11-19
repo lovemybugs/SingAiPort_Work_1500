@@ -1,0 +1,30 @@
+[
+  {
+    "file": "永嘉候选.pdf",
+    "bytes": 18525798,
+    "pages": 275,
+    "sha256": "0337ec68aeca11b16a035e240d165633762ef45a878456b02bd1a198021fda40",
+    "all_pages_rendered": true
+  },
+  {
+    "file": "永嘉批复.pdf",
+    "bytes": 193735,
+    "pages": 4,
+    "sha256": "4e0c04a748f92d4cf3e495c792a3dab4fb104c79c3cb1a2b78de08cc4e289119",
+    "all_pages_rendered": true
+  },
+  {
+    "file": "内燃机标准_转载.pdf",
+    "bytes": 241410,
+    "pages": 10,
+    "sha256": "2828ddd492348f5cefd2a3fe6040800d83056cd40bd6e1fdf422d72a415afaea",
+    "all_pages_rendered": true
+  },
+  {
+    "file": "锅炉标准.pdf",
+    "bytes": 267035,
+    "pages": 9,
+    "sha256": "06a894f018ace6f3d3b204ed46256ced635eeaa1fbe7c5280270cb699eb4fe02",
+    "all_pages_rendered": true
+  }
+]

@@ -1,0 +1,4 @@
+Warning: failed to launch javaldx - java may not function correctly
+convert /tmp/shaxi-review-c731/答卷/复核簿.xlsx as a Calc document -> /tmp/shaxi-review-c731/答卷/复核簿.xlsx using filter : Calc MS Excel 2007 XML
+Overwriting: /tmp/shaxi-review-c731/答卷/复核簿.xlsx
+Error: Please verify input parameters... (SfxBaseModel::impl_store <file:///tmp/shaxi-review-c731/%E7%AD%94%E5%8D%B7/%E5%A4%8D%E6%A0%B8%E7%B0%BF.xlsx> failed: 0x4c0c(Error Area:Sfx Class:Write Code:12) at ./sfx2/source/doc/sfxbasemodel.cxx:3274 at ./sfx2/source/doc/sfxbasemodel.cxx:1822)
